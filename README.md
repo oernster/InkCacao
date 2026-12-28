@@ -2,11 +2,10 @@
 
 From the cacao tree to the chocolate bar, for the eInk reMarkable Paper Pro device
 
-![The front page in landscape: the chocolate of the day beside the eleven subjects](cmd/screenshot/testdata/inkcacao-front-landscape.png)
+![The front page in landscape: the chocolate of the day beside the eleven subjects](docs/inkcacao-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
-tablet shows the [portrait page](cmd/screenshot/testdata/inkcacao-front-portrait.png).
-Grey boxes stand where the app shows photographs.*
+tablet shows the [portrait page](docs/inkcacao-front-portrait.png).*
 
 It goes from a flower on the trunk to a bar that snaps: the harvest, the heap where the beans ferment, the machines of the factory,
 the six ways cocoa butter sets, the drinks that are older than any bar and a history told plainly. Everything but the
