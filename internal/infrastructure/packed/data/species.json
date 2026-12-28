@@ -1,0 +1,1164 @@
+[
+ {
+  "ID": "albiflorum",
+  "Native": [
+   "VE",
+   "CO"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Colombia"
+   }
+  ]
+ },
+ {
+  "ID": "angustifolium",
+  "Native": [
+   "MX",
+   "CR",
+   "NI",
+   "PA"
+  ],
+  "Introduced": [
+   "SV",
+   "TT"
+  ],
+  "Areas": [
+   {
+    "Name": "Mexico Southeast"
+   },
+   {
+    "Name": "Costa Rica"
+   },
+   {
+    "Name": "El Salvador",
+    "Introduced": true
+   },
+   {
+    "Name": "Nicaragua"
+   },
+   {
+    "Name": "Panamá"
+   },
+   {
+    "Name": "Trinidad-Tobago",
+    "Introduced": true
+   }
+  ]
+ },
+ {
+  "ID": "asperum",
+  "Native": [
+   "VE",
+   "CO",
+   "EC",
+   "PE",
+   "BR"
+  ],
+  "Introduced": [
+   "TT"
+  ],
+  "Areas": [
+   {
+    "Name": "Trinidad-Tobago",
+    "Introduced": true
+   },
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   },
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "balaense",
+  "Native": [
+   "CO",
+   "EC"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   }
+  ]
+ },
+ {
+  "ID": "bernoullii",
+  "Native": [
+   "PA",
+   "CO"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Panamá"
+   },
+   {
+    "Name": "Colombia"
+   }
+  ]
+ },
+ {
+  "ID": "bicolor",
+  "Native": [
+   "VE",
+   "CO",
+   "PE",
+   "BR"
+  ],
+  "Introduced": [
+   "MX",
+   "BZ",
+   "CR",
+   "SV",
+   "HN",
+   "JM",
+   "TT"
+  ],
+  "Areas": [
+   {
+    "Name": "Mexico Gulf",
+    "Introduced": true
+   },
+   {
+    "Name": "Mexico Southwest",
+    "Introduced": true
+   },
+   {
+    "Name": "Mexico Southeast",
+    "Introduced": true
+   },
+   {
+    "Name": "Belize",
+    "Introduced": true
+   },
+   {
+    "Name": "Costa Rica",
+    "Introduced": true
+   },
+   {
+    "Name": "El Salvador",
+    "Introduced": true
+   },
+   {
+    "Name": "Honduras",
+    "Introduced": true
+   },
+   {
+    "Name": "Jamaica",
+    "Introduced": true
+   },
+   {
+    "Name": "Trinidad-Tobago",
+    "Introduced": true
+   },
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "breviligulatum",
+  "Native": [
+   "CO",
+   "EC"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   }
+  ]
+ },
+ {
+  "ID": "cacao",
+  "Native": [
+   "CR",
+   "GF",
+   "GY",
+   "SR",
+   "VE",
+   "CO",
+   "EC",
+   "PE",
+   "BR"
+  ],
+  "Introduced": [
+   "GH",
+   "GN",
+   "CI",
+   "NG",
+   "TG",
+   "CM",
+   "ST",
+   "GQ",
+   "CD",
+   "KM",
+   "SC",
+   "CN",
+   "LK",
+   "IN",
+   "LA",
+   "VN",
+   "FJ",
+   "VU",
+   "CK",
+   "PF",
+   "FM",
+   "PW",
+   "MP",
+   "GU",
+   "MX",
+   "BZ",
+   "SV",
+   "GT",
+   "HN",
+   "KY",
+   "CU",
+   "DO",
+   "HT",
+   "JM",
+   "AG",
+   "KN",
+   "MS",
+   "PR",
+   "TT",
+   "DM",
+   "GD",
+   "LC",
+   "VC",
+   "BO"
+  ],
+  "Areas": [
+   {
+    "Name": "Ghana",
+    "Introduced": true
+   },
+   {
+    "Name": "Guinea",
+    "Introduced": true
+   },
+   {
+    "Name": "Ivory Coast",
+    "Introduced": true
+   },
+   {
+    "Name": "Nigeria",
+    "Introduced": true
+   },
+   {
+    "Name": "Togo",
+    "Introduced": true
+   },
+   {
+    "Name": "Cameroon",
+    "Introduced": true
+   },
+   {
+    "Name": "Gulf of Guinea Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "DR Congo",
+    "Introduced": true
+   },
+   {
+    "Name": "Comoros",
+    "Introduced": true
+   },
+   {
+    "Name": "Seychelles",
+    "Introduced": true
+   },
+   {
+    "Name": "China South-Central",
+    "Introduced": true
+   },
+   {
+    "Name": "Hainan",
+    "Introduced": true
+   },
+   {
+    "Name": "Sri Lanka",
+    "Introduced": true
+   },
+   {
+    "Name": "Andaman Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "Laos",
+    "Introduced": true
+   },
+   {
+    "Name": "Nicobar Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "Vietnam",
+    "Introduced": true
+   },
+   {
+    "Name": "Fiji",
+    "Introduced": true
+   },
+   {
+    "Name": "Vanuatu",
+    "Introduced": true
+   },
+   {
+    "Name": "Cook Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "Society Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "Caroline Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "Marianas",
+    "Introduced": true
+   },
+   {
+    "Name": "Mexico Southwest",
+    "Introduced": true
+   },
+   {
+    "Name": "Mexico Southeast",
+    "Introduced": true
+   },
+   {
+    "Name": "Belize",
+    "Introduced": true
+   },
+   {
+    "Name": "Costa Rica"
+   },
+   {
+    "Name": "Central American Pacific Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "El Salvador",
+    "Introduced": true
+   },
+   {
+    "Name": "Guatemala",
+    "Introduced": true
+   },
+   {
+    "Name": "Honduras",
+    "Introduced": true
+   },
+   {
+    "Name": "Cayman Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "Cuba",
+    "Introduced": true
+   },
+   {
+    "Name": "Dominican Republic",
+    "Introduced": true
+   },
+   {
+    "Name": "Haiti",
+    "Introduced": true
+   },
+   {
+    "Name": "Jamaica",
+    "Introduced": true
+   },
+   {
+    "Name": "Leeward Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "Puerto Rico",
+    "Introduced": true
+   },
+   {
+    "Name": "Trinidad-Tobago",
+    "Introduced": true
+   },
+   {
+    "Name": "Windward Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "French Guiana"
+   },
+   {
+    "Name": "Guyana"
+   },
+   {
+    "Name": "Suriname"
+   },
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Bolivia",
+    "Introduced": true
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   },
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil Northeast",
+    "Introduced": true
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "camargoanum",
+  "Native": [
+   "VE",
+   "CO",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "canumanense",
+  "Native": [
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "cirmolinae",
+  "Native": [
+   "CO"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   }
+  ]
+ },
+ {
+  "ID": "cuatrecasasianum",
+  "Native": [
+   "CO",
+   "EC"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   }
+  ]
+ },
+ {
+  "ID": "dugandii",
+  "Native": [
+   "CO",
+   "EC"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   }
+  ]
+ },
+ {
+  "ID": "flaviflorum",
+  "Native": [
+   "CR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Costa Rica"
+   }
+  ]
+ },
+ {
+  "ID": "gileri",
+  "Native": [
+   "CO",
+   "EC"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   }
+  ]
+ },
+ {
+  "ID": "glaucum",
+  "Native": [
+   "CO",
+   "EC",
+   "PE",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   },
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "globosum",
+  "Native": [
+   "PE",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "grandiflorum",
+  "Native": [
+   "HN",
+   "GY",
+   "VE",
+   "BO",
+   "BR"
+  ],
+  "Introduced": [
+   "TT",
+   "DM",
+   "GD",
+   "LC",
+   "VC"
+  ],
+  "Areas": [
+   {
+    "Name": "Honduras"
+   },
+   {
+    "Name": "Trinidad-Tobago",
+    "Introduced": true
+   },
+   {
+    "Name": "Windward Is.",
+    "Introduced": true
+   },
+   {
+    "Name": "Guyana"
+   },
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Bolivia"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "guianense",
+  "Native": [
+   "GF",
+   "GY",
+   "SR",
+   "VE",
+   "BO",
+   "CO",
+   "EC",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "French Guiana"
+   },
+   {
+    "Name": "Guyana"
+   },
+   {
+    "Name": "Suriname"
+   },
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Bolivia"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   },
+   {
+    "Name": "Brazil West-Central"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "hylaeum",
+  "Native": [
+   "PA",
+   "CO"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Panamá"
+   },
+   {
+    "Name": "Colombia"
+   }
+  ]
+ },
+ {
+  "ID": "kanukuense",
+  "Native": [
+   "GF",
+   "GY",
+   "SR",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "French Guiana"
+   },
+   {
+    "Name": "Guyana"
+   },
+   {
+    "Name": "Suriname"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "kofanorum",
+  "Native": [
+   "CO",
+   "EC"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   }
+  ]
+ },
+ {
+  "ID": "laciniifolium",
+  "Native": [
+   "CO"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   }
+  ]
+ },
+ {
+  "ID": "lemniscatum",
+  "Native": [
+   "GY",
+   "SR",
+   "VE",
+   "CO",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Guyana"
+   },
+   {
+    "Name": "Suriname"
+   },
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "mammosum",
+  "Native": [
+   "CR",
+   "NI"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Costa Rica"
+   },
+   {
+    "Name": "Nicaragua"
+   }
+  ]
+ },
+ {
+  "ID": "mariae",
+  "Native": [
+   "CO",
+   "EC",
+   "PE",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   },
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "microcarpum",
+  "Native": [
+   "VE",
+   "BO",
+   "CO",
+   "BR"
+  ],
+  "Introduced": [
+   "TT"
+  ],
+  "Areas": [
+   {
+    "Name": "Trinidad-Tobago",
+    "Introduced": true
+   },
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Bolivia"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Brazil West-Central"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "nemorale",
+  "Native": [
+   "CO"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   }
+  ]
+ },
+ {
+  "ID": "nervosum",
+  "Native": [
+   "CO",
+   "EC"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   }
+  ]
+ },
+ {
+  "ID": "nycterodendron",
+  "Native": [
+   "BO",
+   "CO",
+   "EC",
+   "PE",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Bolivia"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   },
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "obovatum",
+  "Native": [
+   "GY",
+   "VE",
+   "BO",
+   "CO",
+   "PE",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Guyana"
+   },
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Bolivia"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "pulcherrimum",
+  "Native": [
+   "PA",
+   "CO",
+   "EC"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Panamá"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   }
+  ]
+ },
+ {
+  "ID": "purpureum",
+  "Native": [
+   "CR",
+   "NI",
+   "PA",
+   "VE",
+   "CO",
+   "EC"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Costa Rica"
+   },
+   {
+    "Name": "Nicaragua"
+   },
+   {
+    "Name": "Panamá"
+   },
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   }
+  ]
+ },
+ {
+  "ID": "schultesii",
+  "Native": [
+   "CO",
+   "EC",
+   "PE"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   },
+   {
+    "Name": "Peru"
+   }
+  ]
+ },
+ {
+  "ID": "simiarum",
+  "Native": [
+   "CR",
+   "NI",
+   "PA",
+   "CO",
+   "EC"
+  ],
+  "Introduced": [
+   "SR",
+   "BR"
+  ],
+  "Areas": [
+   {
+    "Name": "Costa Rica"
+   },
+   {
+    "Name": "Nicaragua"
+   },
+   {
+    "Name": "Panamá"
+   },
+   {
+    "Name": "Suriname",
+    "Introduced": true
+   },
+   {
+    "Name": "Colombia"
+   },
+   {
+    "Name": "Ecuador"
+   },
+   {
+    "Name": "Brazil North",
+    "Introduced": true
+   }
+  ]
+ },
+ {
+  "ID": "sinuosum",
+  "Native": [
+   "PE",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "speciosum",
+  "Native": [
+   "VE",
+   "BO",
+   "PE",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Venezuela"
+   },
+   {
+    "Name": "Bolivia"
+   },
+   {
+    "Name": "Peru"
+   },
+   {
+    "Name": "Brazil West-Central"
+   },
+   {
+    "Name": "Brazil Northeast"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "sylvestre",
+  "Native": [
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Brazil West-Central"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ },
+ {
+  "ID": "tomentellum",
+  "Native": [
+   "CO"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   }
+  ]
+ },
+ {
+  "ID": "umbraticum",
+  "Native": [
+   "CO"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "Colombia"
+   }
+  ]
+ },
+ {
+  "ID": "velutinum",
+  "Native": [
+   "GF",
+   "SR",
+   "BR"
+  ],
+  "Introduced": [],
+  "Areas": [
+   {
+    "Name": "French Guiana"
+   },
+   {
+    "Name": "Suriname"
+   },
+   {
+    "Name": "Brazil West-Central"
+   },
+   {
+    "Name": "Brazil Northeast"
+   },
+   {
+    "Name": "Brazil North"
+   }
+  ]
+ }
+]

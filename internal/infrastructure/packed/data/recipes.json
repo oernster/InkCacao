@@ -1,0 +1,2699 @@
+[
+ {
+  "ID": "truffles",
+  "Name": "Chocolate truffles",
+  "Of": "sweet/truffle",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate Truffles",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517468",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "8 oz (227 g) bittersweet/plain chocolate, chopped into small pieces",
+   "6 imperial tablespoons (7.2 US tablespoons / 108 ml) double cream (48% fat)",
+   "Cocoa powder",
+   "Icing sugar"
+  ],
+  "Steps": [
+   "Put the chocolate in a bowl and set over (a double boiler).",
+   "Heat until melted and smooth, stirring occasionally.",
+   "Remove from the pot of hot water.",
+   "Add the cream and stir well. Leave to cool.",
+   "Cover and refrigerate for 35 minutes or until the mixture is just firm enough to hold its shape.",
+   "Sift a layer of cocoa powder and icing sugar together onto a plate. The icing sugar is to make sure the cocoa powder isn't too bitter.",
+   "Take a heaped teaspoonful of the chocolate mixture and shape it into a ball.",
+   "Roll each truffle in the cocoa powder/icing sugar to coat all over in an even layer. Shake off the excess and set on a tray.",
+   "Continue shaping and coating the remaining truffles. Set on a tray, making sure they don't touch each other.",
+   "Cover and refrigerate. Remove 15 minutes before serving."
+  ],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "handrolled-swiss-chocolate-ganache-truffles-coated-with-toas"
+  ]
+ },
+ {
+  "ID": "jalapenotruffles",
+  "Name": "Chocolate-jalapeno truffles",
+  "Of": "sweet/truffle",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate-Jalapeno Truffles",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523969",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 tablespoon instant coffee powder",
+   "¼ cup boiling water",
+   "10 ounces best-quality semisweet chocolate, in small pieces or chips",
+   "10 tablespoons (1¼ sticks) best-quality unsalted butter, cold and cut into small pieces",
+   "2–3 jalapeños, roasted, peeled, seeded, and finely chopped (wear rubber gloves)",
+   "½ cup unsweetened cocoa powder, sift onto a plate"
+  ],
+  "Steps": [
+   "In a metal 1-quart mixing bowl, dissolve coffee in water.",
+   "Add the chocolate and set on top of a pan of gently simmering water.",
+   "When the chocolate has softened completely but is not hot, remove from heat and stir until smooth.",
+   "Beat in the cold butter a small piece at a time, adding a new piece as soon as the previous one is almost absorbed.",
+   "Beat with a hand-held electric mixer until creamy, about 10 minutes.",
+   "Continue beating for a few minutes to cool. This can also be done in a stand mixer, fitted with the whip attachment.",
+   "Add half of the jalapeños and taste. Add more jalapeño to your taste; remember that the heat will intensify with time. Try for a balance of sweet and heat.",
+   "Scrape into a small, deep container, press a piece of plastic wrap on the surface, and chill overnight, until completely firm.",
+   "Scoop out small balls and roll in the cocoa powder.",
+   "Keep refrigerated until ready to serve."
+  ],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "handrolled-swiss-chocolate-ganache-truffles-coated-with-toas"
+  ]
+ },
+ {
+  "ID": "rumtruffles",
+  "Name": "Rum truffles",
+  "Of": "sweet/truffle",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Rum Truffles",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587374",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "8 oz semi-sweet chocolate",
+   "½ cup powdered sugar",
+   "¾ stick of butter",
+   "2 egg yolks",
+   "3 tbsp rum"
+  ],
+  "Steps": [
+   "Mix by hand. Cream butter with sugar then add egg yolks and finally the rum. Soften the chocolate in a double boiler (don't let the inner pan touch the water in the outer pan) or a microwave.",
+   "Combine the melted chocolate with butter mixture, and beat with a spoon for about 5 minutes.",
+   "Refrigerate overnight.",
+   "Form into balls using a plastic bag as a mitt. Roll the balls in chopped nuts or chocolate sprinkles, powdered sugar, or anything else."
+  ],
+  "Warns": [
+   "eggs",
+   "chill"
+  ],
+  "Photographs": [
+   "handrolled-swiss-chocolate-ganache-truffles-coated-with-toas"
+  ]
+ },
+ {
+  "ID": "rumballs",
+  "Name": "Rum balls",
+  "Of": "sweet/rumball",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Rum Balls",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517498",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 cup ground vanilla wafer cookies",
+   "1 cup pecan crumbs",
+   "1 cup powdered sugar",
+   "2 tbsp Dutch-processed cocoa powder",
+   "1½ tbsp light corn syrup",
+   "¼ cup apple juice",
+   "Powdered sugar and pecan crumbs, for coating"
+  ],
+  "Steps": [
+   "Combine ingredients.",
+   "Shape approximately 1 tbsp of dough into balls, approximately 1 inch in diameter.",
+   "Coat in powdered sugar or pecan crumbs. For best results, let age for a week or so in a tin."
+  ],
+  "Photographs": [
+   "rum-ball-cookies"
+  ]
+ },
+ {
+  "ID": "brigadeiro",
+  "Name": "Brigadeiro",
+  "Of": "sweet/brigadeiro",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Brigadeiro (Brazilian Chocolate Fudge)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4639766",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 can (395 g) of sweetened condensed milk",
+   "1 tablespoon of butter",
+   "3 tablespoons of cocoa powder",
+   "1 box (482 g) of chocolate sprinkles"
+  ],
+  "Steps": [
+   "In a heavy saucepan, combine the milk, cocoa powder, and butter. Stir to dissolve the chocolate.",
+   "Put over low heat and stir constantly to avoid formation of lumps.",
+   "Continue stirring for 10–12 minutes, or until you are able to see the bottom of the pot for one second when you scratch it side-to-side with the spoon. The more you cook, the harder the resulting candy will be—it may vary from liquid fudge to hard candy.",
+   "Allow mixture to cool.",
+   "Butter your hands, and roll the mixture into small balls (around 2 cm in diameter). Alternatively, you can use two metal spoons to shape the candies. Roll them in the chocolate sprinkles."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "brigadeiro"
+  ]
+ },
+ {
+  "ID": "buckeyes",
+  "Name": "Buckeyes",
+  "Of": "sweet/buckeye",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Buckeyes",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517463",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 cup (320 g/11 oz) peanut butter",
+   "2 tablespoons melted butter",
+   "1 teaspoon vanilla",
+   "3 cups (375 g/13.2 oz) powdered sugar",
+   "1 small bag (100 g/3.5 oz) semi-sweet chocolate chips",
+   "25 toothpicks"
+  ],
+  "Steps": [
+   "Mix peanut butter, melted butter, vanilla, and powdered sugar in a bowl.",
+   "Form the mixture into 1-inch balls.",
+   "Place a toothpick into each ball.",
+   "Refrigerate or freeze for an hour.",
+   "Melt the semi-sweet chocolate chips in a double boiler.",
+   "Dip the balls in the melted chocolate, leaving a small exposed circle at the top.",
+   "Place on wax paper and remove toothpick.",
+   "Refrigerate or freeze."
+  ],
+  "Photographs": [
+   "buckeyes-peanut-butter-balls-cropped"
+  ]
+ },
+ {
+  "ID": "chocolateballs",
+  "Name": "Chocolate balls",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate Balls",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517465",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 cup (300 g / 11 oz) peanut butter",
+   "1 cup (60 g / 2.1 oz) puffed rice cereal",
+   "2 tablespoons melted butter",
+   "½ cup (50 g / 1.8 oz) chopped nuts",
+   "2 tablespoons vanilla",
+   "1 cup (125 g / 4.4 oz) icing sugar",
+   "1 cup (125 g / 4.4 oz) fine coconut",
+   "1 small bag (50 g / 1.8 oz) semi-sweet chocolate chips"
+  ],
+  "Steps": [
+   "Melt the semi-sweet chocolate chips in a double boiler.",
+   "Put all other ingredients into a bowl. Mix.",
+   "Form the mixture into small balls, about half the size of a golf ball.",
+   "If desired, refrigerate or freeze the peanut butter balls for easier dipping.",
+   "Dip the balls in the melted chocolate and place on wax paper.",
+   "Allow the chocolate balls to cool in the freezer or fridge before consumption."
+  ]
+ },
+ {
+  "ID": "spread",
+  "Name": "Chocolate spread",
+  "Of": "product/spread",
+  "Group": "Sauces",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate Spread",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4511682",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "100 g white granulated sugar",
+   "20 g cocoa powder",
+   "2 g salt",
+   "200 g milk",
+   "100 g dark chocolate (60% cocoa)",
+   "250 g raw tahini or 200 g natural peanut butter"
+  ],
+  "Steps": [
+   "Combine the sugar, cocoa powder, and salt in a saucepan.",
+   "Stir in part of the milk, then add the rest.",
+   "Heat the mixture on the stove, stirring often until the sugar dissolves into the milk.",
+   "Add the chocolate, and mix until dissolved.",
+   "Turn off the stove, add the tahini/peanut butter, and mix well."
+  ],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "schockelasbotterschmir"
+  ]
+ },
+ {
+  "ID": "modelling",
+  "Name": "Modeling chocolate",
+  "Of": "kind/modelling",
+  "Group": "Old proportions",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Modeling Chocolate",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4510417",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "450 g (1 lb) chocolate",
+   "Glucose, corn, or golden syrup as indicated by the below table, plus more as needed",
+   "Type of chocolate Chocolate-to-syrup ratio Syrup amount",
+   "White chocolate 4:1 ⅓ cup (110 g)",
+   "Milk chocolate 3:1 ½ cup (150 g)",
+   "Dark chocolate (50% cocoa solids) 2.5:1 ⅝ cup (180 g)",
+   "Dark chocolate (70%+ cocoa solids) 2:1 ⅔ cup (210 g)",
+   "Candy melts 5:1 ¼ cup (90 g)"
+  ],
+  "Steps": [
+   "Melt chocolate in a bowl using a microwave in 30-second intervals, stirring between each interval until fully melting.",
+   "Leave to cool slightly to temperature around 35 °C (95 °F).",
+   "Combine in syrup, slowly mixing well to thicken the mixture.",
+   "Transfer to a cling film, wrap and flatten, and leave to cool completely.",
+   "Knead the modeling chocolate until pliable and smooth."
+  ]
+ },
+ {
+  "ID": "floedeboller",
+  "Name": "Chocolate-coated marshmallow treats",
+  "Of": "sweet/marshmallow",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate-coated Marshmallow Treats (Flødeboller)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517469",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "100 g icing sugar",
+   "2 ea. (60 g) pasteurized egg whites",
+   "300 g marzipan (pure)",
+   "250 g white granulated sugar",
+   "75 g water",
+   "110 g glucose syrup",
+   "4 ea. (140 g) pasteurized egg whites",
+   "15 g sugar",
+   "½ vanilla pod/bean",
+   "1 teaspoon icing sugar",
+   "Concentrated or dry flavoring (optional)",
+   "500 g dark (58–64%) chocolate"
+  ],
+  "Steps": [
+   "Mix icing sugar and egg whites in a bowl",
+   "Mix the egg-sugar mixture into the marzipan in several stages until the dough is uniform.",
+   "Use a pastry bag to make flat, round biscuits, approximately 5 cm in diameter.",
+   "Bake in oven at 190°C until golden (approximately 10 min).",
+   "Cool to ambient temperature.",
+   "Mix 250 g of sugar, the water and glucose syrup in a saucepan, and heat to exactly 117°C.",
+   "Meanwhile, beat the egg whites lightly with 15 g of sugar.",
+   "Gradually pour the hot sugar mixture directly into the egg whites, while still beating.",
+   "Whip the egg white mixture until very stiff.",
+   "Split open vanilla bean and scrape out the seeds, mix these with the icing sugar. Add this to the egg white mixture along with any flavoring, and stir slowly until uniform in appearance. Avoid deflating the meringue.",
+   "Use a pastry bag to pipe 5 cm tall meringue tops on the marzipan biscuits. Make sure the foam adheres to the biscuit, otherwise it will fall off while coating.",
+   "Leave at room temperature or put in refrigerator while preparing chocolate coating.",
+   "Finely chop the chocolate.",
+   "Melt half the chocolate carefully in a bain-marie (or a pot floating in water in a bigger pot). Aim for 48–50°C.",
+   "Dip the meringue tops into the chocolate. Make sure all the meringue is covered. The biscuit is up to you.",
+   "Sprinkle or roll in desiccated coconut, then leave to set. Do not reheat the chocolate if it starts to set, use instead some of the warm melted chocolate."
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "schaumkuss-1"
+  ]
+ },
+ {
+  "ID": "strawberries",
+  "Name": "Chocolate and nut covered strawberries",
+  "Of": "sweet/fruit",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate and Nut Covered Strawberries",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4516814",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "4 ounces semisweet chocolate, melted using a double boiler",
+   "¼ cup hazelnut-flavored syrup",
+   "¼ cup white granulated sugar",
+   "2 tbsp pure vanilla extract",
+   "1 pinch of salt",
+   "50 strawberries, hulled",
+   "50 bamboo or wooden toothpicks",
+   "Chopped hazelnuts, pecans, walnuts, or almonds (optional)",
+   "Crushed gingersnap cookies (optional)"
+  ],
+  "Steps": [
+   "Combine melted chocolate, syrup, sugar, and salt in a large bowl.",
+   "If using cookies or nuts, place them in a pie plate.",
+   "Add strawberries to chocolate mixture and toss to coat. If using nuts or cookies, roll strawberries in them.",
+   "Insert a toothpick into the side of each fruit and refrigerate until coating sets.",
+   "Serve chilled."
+  ]
+ },
+ {
+  "ID": "rockyroad1",
+  "Name": "Rocky road confectionery I",
+  "Of": "sweet/rockyroad",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Rocky Road Confectionery I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523409",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "12 oz chocolate morsels",
+   "2 tbsp milk",
+   "2 tbsp butter",
+   "3 cup mini marshmallows",
+   "¾ cup walnut meats, shelled and chopped",
+   "1 tsp vanilla extract"
+  ],
+  "Steps": [
+   "Measure all ingredients.",
+   "Butter an 8x8x2-inch square pan. Reserve.",
+   "Place chocolate morsels, milk and butter into a heavy-bottomed pot. Set heat control dial at 350°F (175°C).",
+   "Begin stirring immediately. Stir constantly until chocolate is melted and milk and butter are incorporated. Stir in remaining ingredients.",
+   "Spread the mixture into the prepared pan.",
+   "Refrigerate until firm, about 2 hours."
+  ],
+  "Photographs": [
+   "rocky-road-dessert"
+  ]
+ },
+ {
+  "ID": "rockyroad2",
+  "Name": "Rocky road confectionery II",
+  "Of": "sweet/rockyroad",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Rocky Road Confectionery II",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517495",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "375 g milk chocolate",
+   "30 g coconut oil",
+   "350 g marshmallows"
+  ],
+  "Steps": [
+   "Put the chocolate in the bowl and microwave until melted. Then, once the chocolate is melted, stir in the coconut oil, which will get melted by the chocolate.",
+   "Let cool slightly, then fold in the marshmallows.",
+   "Spread mixture in a greased and parchment-lined pan. Let set.",
+   "Unmold and cut into pieces."
+  ],
+  "Photographs": [
+   "rocky-road-dessert"
+  ]
+ },
+ {
+  "ID": "chokladboll",
+  "Name": "Chokladboll",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chokladboll (Swedish Chocolate Balls)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4618912",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "3 ¼ cups (500 g / 1.1 lb) quick oats",
+   "1 ¼ cups (275 g / 9.7 oz) white granulated sugar",
+   "6 Tbsp (75 g / 2.6 oz) cocoa",
+   "1 Tbsp (15 ml / 14 g / 0.49 oz) vanilla sugar OR 1 tsp (5 ml / 0.17 oz) vanilla extract, added with the coffee",
+   "⅔ cup (160 g / 5.6 oz) butter or margarine, softened",
+   "6 Tbsp (90 ml / 3 oz) cold coffee",
+   "Flaked coconut or pearl sugar"
+  ],
+  "Steps": [
+   "Mix oats, sugar, vanilla sugar, and cocoa in a large bowl.",
+   "Using your hands or a potato masher, incorporate the butter into the dry ingredients until the dough has an even consistency.",
+   "Add the coffee and mix until incorporated.",
+   "Fill a small bowl with flaked coconut or pearl sugar.",
+   "With your hands, roll the dough into 1-inch (3 cm) diameter balls.",
+   "Roll each ball in the coconut or pearl sugar and place on a tray.",
+   "Chill chocolate balls for at least one hour before serving."
+  ],
+  "Warns": [
+   "chill"
+  ]
+ },
+ {
+  "ID": "hotchocolate",
+  "Name": "Hot chocolate",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Hot Chocolate",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4524021",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 cup (240 ml / 8.1 oz) milk or water",
+   "1 teaspoon cocoa powder",
+   "1 teaspoon sugar"
+  ],
+  "Steps": [
+   "Heat the milk.",
+   "While heating the milk/water put the other ingredients in a mug and mix them very well. It's best if you try to grind it a bit using a spoon.",
+   "Fill half the mug with hot milk and stir very well.",
+   "Add the remaining milk to the mixture."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "cayenne",
+  "Name": "Hot chocolate with cayenne",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Hot Chocolate with Cayenne",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4522209",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 cup (250 ml / 8.5 oz) whole milk",
+   "½ bar (50 g / 1.8 oz) dark chocolate bar of at least 60% cocoa (but no higher than 80%)",
+   "Splash vanilla extract",
+   "Marshmallows",
+   "Dash dried ground cayenne pepper"
+  ],
+  "Steps": [
+   "Fill the saucepan with about 2–3 inches (5.1–7.6 cm) of water, and place it on high heat. Set a heatproof bowl on top of the saucepan to create an improvised double boiler. Then drop bits of the chocolate bar into the bowl. The steam from the water will melt the chocolate.",
+   "Stir until it melts completely. Stir in a dash of cayenne pepper until you no longer see any specks of red.",
+   "Add a handful of marshmallows and stir until they are completely melted. Add a few more if you'd rather have a sweeter cup.",
+   "Once the mixture is smooth, stir in just a bit of milk until the mixture is again smooth. Repeat this process until you have used all the milk. Do this slowly over the course of about 4 minutes.",
+   "Turn off the heat and immediately (but carefully) pour into a large mug. Top with marshmallows."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "hotcocoa",
+  "Name": "Hot cocoa",
+  "Of": "product/powder",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Hot Cocoa",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4610751",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "4–5 tablespoons malted chocolate mix or Ovaltine (Ovomaltine), or dry malt extract",
+   "1 teaspoon cocoa powder",
+   "1 cups (236 ml) hot water"
+  ],
+  "Steps": [
+   "Mix the Ovaltine and cocoa powder together.",
+   "Pound with a spoon until very fine—this will help reduce stirring time.",
+   "Shake the Ovaltine and cocoa powder for 10 seconds.",
+   "Pour the mix into the hot water. Stir well.",
+   "Top with whipped cream if desired and serve, sprinkled with cinnamon or chocolate powder, if desired."
+  ],
+  "Photographs": [
+   "cocoa-powder-1883108"
+  ]
+ },
+ {
+  "ID": "cocoamix",
+  "Name": "Cocoa mix",
+  "Of": "product/powder",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Cocoa Mix",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523307",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "4 cups nonfat dry milk powder",
+   "1 cup cocoa powder",
+   "1 cup white sugar",
+   "½ tsp salt"
+  ],
+  "Steps": [
+   "Combine all ingredients.",
+   "Mix thoroughly."
+  ],
+  "Photographs": [
+   "cocoa-powder-1883108"
+  ]
+ },
+ {
+  "ID": "xocolatl",
+  "Name": "Xocolatl",
+  "Of": "drink/mexican",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Xocolatl (Aztec Chocolate Beverage)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4513154",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "2 oz extra-dark chocolate (should be 85% cocoa or more)",
+   "½ cup cornmeal",
+   "Very spicy chile peppers (e.g. habaneros)",
+   "Vanilla extract (or vanilla beans, but extract is more convenient)",
+   "Spices such as cloves, cinnamon, or annatto",
+   "Honey or sugar",
+   "Lots of ice"
+  ],
+  "Steps": [
+   "Toast cornmeal in dry skillet over medium-high heat, stirring frequently. When cornmeal turns a dark tan or light brown color, add 2 cups water, stir, and remove from heat. Let cornmeal soak in water overnight.",
+   "Grind cornmeal in blender until it forms a smooth paste. Filter or strain the paste to remove the coarse corn mush. The goal is to make a smooth but thick gel to be used as an emulsifier and thickener. It may be possible to substitute something made of cornstarch instead. Discard the mush and set aside the strained gel.",
+   "Bring 2 cups of water to a boil in a saucepan. Meanwhile, cut open the chili peppers and remove the seeds. Add the peppers to the boiling water and boil them until the amount of liquid is reduced to 1 cup. The liquid should be pale yellow and taste very spicy. Discard peppers and set aside liquid.",
+   "Add chocolate and 1 cup water to saucepan. Stir frequently over medium heat until chocolate is melted. Slowly add cornmeal gel (you might want to decant it so that any settled lumps or grit remain at the bottom). Add vanilla, spices, and sweetener if desired. Slowly add pepper liquid until the desired spiciness is reached.",
+   "Transfer mixture to blender, add lots of ice cubes, and blend until smooth and frothy."
+  ]
+ },
+ {
+  "ID": "champorado",
+  "Name": "Champorado",
+  "Of": "drink/champorado",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Champorado (Chocolate Rice Porridge)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517854",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "½ kg glutinous rice",
+   "Water (about 4–6 times the rice volume)",
+   "½ kg white granulated sugar",
+   "2 spoons cocoa powder",
+   "1 can (12 oz) evaporated milk"
+  ],
+  "Steps": [
+   "Wash the rice twice.",
+   "Combine the rice and water in a pot. Place the pot over medium heat, cover, and bring to a boil.",
+   "Uncover the pot and stir in the sugar and cocoa powder until well mixed.",
+   "Simmer over low heat, stirring regularly, until the rice is cooked and the porridge is thickened as desired.",
+   "Stir in the evaporated milk and serve."
+  ],
+  "Photographs": [
+   "champorado-with-tuyo-and-milk-cropped-top-view"
+  ]
+ },
+ {
+  "ID": "milkshake",
+  "Name": "Chocolate milkshake",
+  "Of": "drink/chocolatemilk",
+  "Group": "Drinks",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate Milkshake",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587159",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "3 cups vanilla ice cream",
+   "1 cup chocolate milk",
+   "2–3 heaping tablespoons chocolate powder",
+   "2 medium-sized chocolates"
+  ],
+  "Steps": [
+   "Pour all ingredients into the blender and blend until well mixed.",
+   "Adjust the consistency as desired with ice cream and chocolate milk.",
+   "Stir in crushed Oreo cookies if desired."
+  ],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "chocolate-milk"
+  ]
+ },
+ {
+  "ID": "sauce",
+  "Name": "Chocolate sauce",
+  "Of": "product/syrup",
+  "Group": "Sauces",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate Sauce",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518889",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1½ oz butter",
+   "1½ oz caster sugar",
+   "1½ fluid oz (70 ml) double cream",
+   "1½ oz plain chocolate"
+  ],
+  "Steps": [
+   "Melt all the ingredients in a saucepan and allow to bubble for a while until the mixture darkens in colour slightly. Be careful not to let the chocolate burn.",
+   "Remove from the heat and allow to cool until it thickens."
+  ],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "chocolate-syrup-topping-on-ice-cream"
+  ]
+ },
+ {
+  "ID": "hotfudge",
+  "Name": "Hot fudge sauce",
+  "Of": "product/syrup",
+  "Group": "Sauces",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Hot Fudge Sauce",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587263",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "½ cup (120 ml) milk",
+   "1 ½ cups (350 g) white granulated sugar",
+   "1 ½ tablespoons cocoa",
+   "1 dash salt",
+   "¾ tablespoon butter",
+   "½ teaspoon vanilla"
+  ],
+  "Steps": [
+   "Mix milk, sugar, cocoa and salt in a saucepan and bring to a full rolling boil.",
+   "Turn off heat and add butter and vanilla.",
+   "Let rest for a couple minutes until butter is melted. Beat with a spoon and serve."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "chocolate-syrup-topping-on-ice-cream"
+  ]
+ },
+ {
+  "ID": "cremefraichesauce",
+  "Name": "Crème fraîche chocolate sauce",
+  "Of": "product/syrup",
+  "Group": "Sauces",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Crème Fraîche Chocolate Sauce",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518898",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1½ oz low-fat butter",
+   "1½ oz caster sugar",
+   "1½ fluid oz (70 ml) crème fraîche",
+   "1½ oz plain chocolate"
+  ],
+  "Steps": [
+   "Melt all the ingredients together in a saucepan and allow to bubble for a while until the mixture darkens in colour slightly. Be careful not to let the chocolate burn.",
+   "Remove from the heat and allow to cool until it thickens."
+  ],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "chocolate-syrup-topping-on-ice-cream"
+  ]
+ },
+ {
+  "ID": "mascarponesauce",
+  "Name": "Mascarpone chocolate sauce",
+  "Of": "product/syrup",
+  "Group": "Sauces",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Mascarpone Chocolate Sauce",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4518970",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 cup (300 g/11 oz) mascarpone cheese",
+   "½ cup (125 g/4.4 oz) chocolate syrup",
+   "2 tablespoons white granulated sugar",
+   "1–2 pinches of salt"
+  ],
+  "Steps": [
+   "Whisk together all ingredients in your serving bowl.",
+   "Serve as a dipping sauce with beignets or fruit; or, serve over ice cream."
+  ],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "chocolate-syrup-topping-on-ice-cream"
+  ]
+ },
+ {
+  "ID": "mousse",
+  "Name": "Chocolate mousse",
+  "Of": "sweet/mousse",
+  "Group": "Desserts",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate Mousse",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587252",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "200 g (8 oz) bittersweet chocolate, chopped (see notes)",
+   "3 eggs (see notes)",
+   "250 ml (1 cup) cream",
+   "40 g white granulated sugar",
+   "30 ml (2 tablespoons) hot water"
+  ],
+  "Steps": [
+   "Melt the chocolate in a double boiler.",
+   "Separate the eggs.",
+   "Whip the egg whites and cream separately until very firm. Put both in the refrigerator.",
+   "Combine the egg yolks and hot water in a mixing bowl; maximum tap water temperature is enough, approx. 50–60°C (120–140°F). Using a mixer, beat slowly while adding the sugar, then speed up the mixer until the mixture is thick and becomes a light yellow color.",
+   "Stir the melted chocolate into the yolk mixture (the chocolate should have cooled enough that it does not hurt if you insert your finger). Mix immediately, otherwise this will cook the egg yolks, and you'll have chocolate scrambled eggs!",
+   "With a whisk (from now on do not use the mixer) add the egg whites in three parts to the chocolate mixture, followed by the whipped cream.",
+   "The finished mousse should be light brown and very fluffy. While it is still liquid, divide it into individual serving dishes. Allow to chill in the refrigerator for 4–6 hours before serving. The mousse will be quite firm when ready."
+  ],
+  "Warns": [
+   "eggs",
+   "chill"
+  ],
+  "Photographs": [
+   "chocolate-coffee-mousse"
+  ]
+ },
+ {
+  "ID": "kekbatik",
+  "Name": "Kek batik",
+  "Of": "sweet/batik",
+  "Group": "Desserts",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Kek Batik (Malaysian Tiffin)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587515",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "250 g butter, cut into chunks",
+   "1 cup Milo chocolate drink powder",
+   "1 cup cocoa powder",
+   "1 cup sweetened condensed milk",
+   "3 eggs",
+   "About 1 cup water",
+   "2 packets Marie Biscuits, broken into quarters",
+   "1 cup Nestum Cereal flakes"
+  ],
+  "Steps": [
+   "Melt the butter in a saucepan over low heat. Whisk in the Milo chocolate powder, cocoa powder, and condensed milk.",
+   "Mix in the eggs and water. Cook, stirring, until thickened.",
+   "Remove from the heat, and stir in the biscuit pieces and cereal flakes so everything is well coated with the chocolate mixture.",
+   "Transfer the mixture into a mold (e.g. cake pan, aluminum tin, tupperware) that has been lined with parchment or plastic.",
+   "Tap the mold a few times on a hard surface to even everything out.",
+   "Let cool completely, then unmold and cut into slices."
+  ],
+  "Warns": [
+   "chill",
+   "eggs"
+  ],
+  "Photographs": [
+   "kek-batik-chocolate-indulgence"
+  ]
+ },
+ {
+  "ID": "sandesh",
+  "Name": "Chocolate sandesh",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate Sandesh",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523968",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 cup freshly-made low-fat paneer",
+   "1 tbsp sugar substitute",
+   "2 tbsp fresh cream",
+   "1 tbsp cocoa powder",
+   "½ tsp vanilla essence"
+  ],
+  "Steps": [
+   "Combine paneer and sugar substitute, and mash together well.",
+   "Add cream, cocoa powder, and vanilla essence. Mix well.",
+   "Divide into 8 equal parts and shape into balls.",
+   "Refrigerate for at least 1 hour and serve."
+  ],
+  "Warns": [
+   "chill"
+  ]
+ },
+ {
+  "ID": "crunchbites",
+  "Name": "Choco-crunch bites",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Choco-Crunch Bites",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523948",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "1 cup (100 g / 3.5 oz) sunflower seeds",
+   "1 cup (80 g / 2.8 oz) raisins, chopped",
+   "1 cup (80 g / 2.8 oz) mini-chocolate chips",
+   "¼ cup (15 g / 0.5 oz) puffed rice cereal",
+   "¾ cup (225 g / 7.9 oz) peanut butter",
+   "½ cup (60 g / 2.1 oz) powdered sugar or 1 cup (80 g / 2.8 oz) coconut"
+  ],
+  "Steps": [
+   "Mix all ingredients except the topping together.",
+   "Form into 1-inch balls by pressing the mixture firmly together with clean hands.",
+   "Gently roll in either the powdered sugar or coconut.",
+   "Cover and refrigerate any leftovers."
+  ]
+ },
+ {
+  "ID": "coconutbites",
+  "Name": "Cocoa-coconut bites",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Cocoa-Coconut Bites",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4511686",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "⅓ cup (45 g) coconut oil",
+   "¼ cup (25 g) unsweetened cocoa powder",
+   "⅛ cup + 1 tsp (30 ml + 1 tsp) maple syrup",
+   "1 pinch salt"
+  ],
+  "Steps": [
+   "Melt the coconut oil in a small saucepan over low heat. Once melted, transfer to a bowl and whisk in unsweetened cacao powder, maple syrup, and salt until smooth and lump-free.",
+   "Pour the chocolate mix into small chocolate molds. You can also use a regular baking tray.",
+   "Place them in the freezer/fridge to harden for a few hours. If using a regular baking tray, cut the chocolate into pieces with a sharp knife."
+  ]
+ },
+ {
+  "ID": "icing",
+  "Name": "Chocolate icing",
+  "Group": "Sauces",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate Icing",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523953",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "¼ pound (110 g) sweet chocolate",
+   "2 tablespoons cream",
+   "sifted confectioner's sugar"
+  ],
+  "Steps": [
+   "Melt chocolate over hot water.",
+   "Add the cream.",
+   "Gradually beat in sugar until icing is creamy and thick enough to spread."
+  ],
+  "Warns": [
+   "chill"
+  ]
+ },
+ {
+  "ID": "macaroonsnobake",
+  "Name": "Chocolate macaroons",
+  "Group": "Sweets, today",
+  "Book": "Wikibooks Cookbook",
+  "From": {
+   "Name": "Wikibooks Cookbook: Chocolate Macaroons (no-bake)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587306",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Amounts": [
+   "2 cups (480 g) white sugar",
+   "½ cup (120 g) margarine or butter",
+   "1 cup (240 ml) milk",
+   "1 teaspoon (5 ml) vanilla",
+   "½ cup (60 g) cocoa",
+   "3 cups (300 g) oatmeal",
+   "1 cup (75 g) coconut"
+  ],
+  "Steps": [
+   "Place the bottom half of a double boiler on the stove to heat.",
+   "Place a large metal mixing bowl on top of the boiler. Melt the margarine/butter in this bowl.",
+   "Add the white sugar, and whisk until dissolved.",
+   "Whisk in the milk.",
+   "Whisk in the cocoa, breaking up lumps first.",
+   "Remove from heat, take to preparation area.",
+   "Using a rubber spatula, thoroughly mix in coconut and oatmeal. There should be no dry sections.",
+   "Portion onto pan and let set."
+  ]
+ },
+ {
+  "ID": "parloa-plain",
+  "Name": "Plain chocolate",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "For six people, use one quart of milk, two ounces of Walter Baker & Co.'s Premium No. 1 Chocolate, one tablespoonful of cornstarch, three tablespoonfuls of sugar, and two tablespoonfuls of hot water.",
+   "Mix the cornstarch with one gill of the milk.",
+   "Put the remainder of the milk on to heat in the double-boiler.",
+   "When the milk comes to the boiling point, stir in the cornstarch and cook for ten minutes.",
+   "Have the chocolate cut in fine bits, and put it in a small iron or granite-ware pan; add the sugar and water, and place the pan over a hot fire.",
+   "Stir constantly until the mixture is smooth and glossy.",
+   "Add this to the hot milk, and beat the mixture with a whisk until it is frothy.",
+   "Or, the chocolate may be poured back and forth from the boiler to a pitcher, holding high the vessel from which you pour.",
+   "This will give a thick froth.",
+   "Serve at once.",
+   "If you prefer not to have the chocolate thick, omit the cornstarch.",
+   "If condensed milk is used, substitute water for the milk named above and add three tablespoonfuls of condensed milk when the chocolate is added."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "parloa-vienna",
+  "Name": "Chocolate, vienna style",
+  "Of": "drink/wiener",
+  "Group": "Drinks",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Use four ounces of Walter Baker & Co.'s Vanilla Chocolate, one quart of milk, three tablespoonfuls of hot water, and one tablespoonful of sugar.",
+   "Cut the chocolate in fine bits.",
+   "Put the milk on the stove in the double-boiler, and when it has been heated to the boiling point, put the chocolate, sugar and water in a small iron or granite-ware pan, and stir over a hot fire until smooth and glossy.",
+   "Stir this mixture into the hot milk, and beat well with a whisk.",
+   "Serve at once, putting a tablespoonful of whipped cream in each cup and then filling up with the chocolate.",
+   "The plain chocolate may be used instead of the vanilla, but in that case use a teaspoonful of vanilla extract and three generous tablespoonfuls of sugar instead of one."
+  ]
+ },
+ {
+  "ID": "parloa-cocoa",
+  "Name": "Breakfast cocoa",
+  "Of": "product/powder",
+  "Group": "Drinks",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Walter Baker & Co.'s Breakfast Cocoa is powdered so fine that it can be dissolved by pouring boiling water on it.",
+   "For this reason it is often prepared at the table.",
+   "A small teaspoonful of the powder is put in the cup with a teaspoonful of sugar; on this is poured two-thirds of a cup of boiling water, and milk or cream is added to suit the individual taste.",
+   "This is very convenient; but cocoa is not nearly so good when prepared in this manner as when it is boiled.",
+   "For six cupfuls of cocoa use two tablespoonfuls of the powder, two tablespoonfuls of sugar, half a pint of boiling water, and a pint and a half of milk.",
+   "Put the milk on the stove in the double-boiler.",
+   "Put the cocoa and sugar in a saucepan, and gradually pour the hot water upon them, stirring all the time.",
+   "Place the saucepan on the fire and stir until the contents boil.",
+   "Let this mixture boil for five minutes; then add the boiling milk and serve.",
+   "A gill of cream is a great addition to this cocoa.",
+   "Scalded milk may be used in place of boiled milk, if preferred.",
+   "For flavoring, a few grains of salt and half a teaspoonful of vanilla extract may be added."
+  ],
+  "Photographs": [
+   "cocoa-powder-1883108"
+  ]
+ },
+ {
+  "ID": "parloa-mousse",
+  "Name": "Chocolate mousse",
+  "Of": "sweet/mousse",
+  "Group": "Desserts",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Put a three-quart mould in a wooden pail, first lining the bottom with fine ice and a thin layer of coarse salt.",
+   "Pack the space between the mould and the pail solidly with fine ice and coarse salt, using two quarts of salt and ice enough to fill the space.",
+   "Whip one quart of cream, and drain it in a sieve.",
+   "Whip again all the cream that drains through.",
+   "Put in a small pan one ounce of Walter Baker & Co.'s Premium No. 1 Chocolate, three tablespoonfuls of sugar and one of boiling water, and stir over a hot fire until smooth and glossy.",
+   "Add three tablespoonfuls of cream.",
+   "Sprinkle a cupful of powdered sugar over the whipped cream.",
+   "Pour the chocolate in a thin stream into the cream, and stir gently until well mixed.",
+   "Wipe out the chilled mould, and turn the cream into it.",
+   "Cover, and then place a little ice lightly on top.",
+   "Wet a piece of carpet in water, and cover the top of the pail.",
+   "Set away for three or four hours; then take the mould from the ice, dip it in cold water, wipe, and then turn the mousse out on a flat dish."
+  ],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "chocolate-coffee-mousse"
+  ]
+ },
+ {
+  "ID": "parloa-sauce",
+  "Name": "Chocolate sauce",
+  "Of": "product/syrup",
+  "Group": "Sauces",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Put one pint of milk in the double-boiler, and on the fire.",
+   "Shave two ounces of Walter Baker and Co.'s Chocolate, and put it in a small pan with four tablespoonfuls of sugar and two of boiling water.",
+   "Stir over the fire until smooth and glossy, and add to the hot milk.",
+   "Beat together for eight minutes the yolks of four eggs, three tablespoonfuls of sugar, and a saltspoonful of salt, and then add one gill of cold milk.",
+   "Pour the boiling milk on this, stirring well.",
+   "Return to the double-boiler, and cook for five minutes, stirring all the time.",
+   "Pour into a cold bowl and set the bowl in cold water.",
+   "Stir for a few minutes, and then occasionally until the sauce is cold.",
+   "This sauce is nice for cold or hot cornstarch pudding, bread pudding, cold cabinet pudding, snow pudding, etc.",
+   "It will also answer for a dessert.",
+   "Fill custard glasses with it, and serve the same as soft custard; or have the glasses two-thirds full, and heap up with whipped cream."
+  ],
+  "Warns": [
+   "chill",
+   "eggs"
+  ],
+  "Photographs": [
+   "chocolate-syrup-topping-on-ice-cream"
+  ]
+ },
+ {
+  "ID": "parloa-candy",
+  "Name": "Chocolate candy",
+  "Group": "Sweets, old books",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "One cupful of molasses, two cupfuls of sugar, one cupful of milk, one-half pound of chocolate, a piece of butter half the size of an egg.",
+   "Boil the milk and molasses together, scrape the chocolate fine, and mix with just enough of the boiling milk and molasses to moisten; rub it perfectly smooth, then, with the sugar, stir into the boiling liquid; add the butter, and boil twenty minutes.",
+   "Try as molasses candy, and if it hardens, pour into a buttered dish.",
+   "Cut the same as nut candy."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "parloa-caramels",
+  "Name": "Cream chocolate caramels",
+  "Group": "Sweets, old books",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Mix together in a granite-ware saucepan half a pint of sugar, half a pint of molasses, half a pint of thick cream, one generous tablespoonful of butter, and four ounces of Walter Baker & Co.'s Premium No. 1 Chocolate.",
+   "Place on the fire and stir until the mixture boils.",
+   "Cook until a few drops of it will harden if dropped into ice-water; then pour into well-buttered pans, having the mixture about three-fourths of an inch deep.",
+   "When nearly cold, mark into squares.",
+   "It will take almost an hour to boil this in a granite-ware pan, but not half so long if cooked in an iron frying-pan.",
+   "Stir frequently while boiling.",
+   "The caramels must be put in a very cold place to harden."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "parloa-sugarcaramels",
+  "Name": "Sugar chocolate caramels",
+  "Group": "Sweets, old books",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Mix two cupfuls of sugar, three-fourths of a cupful of milk or cream, one generous tablespoonful of butter, and three ounces of Walter Baker & Co.'s Premium No. 1 Chocolate.",
+   "Place on the fire and cook, stirring often, until a little of the mixture, when dropped in ice-water, will harden; then stir in one-fourth of a cupful of sugar and one tablespoonful of vanilla, and pour into a well-buttered pan, having the mixture about three-fourths of an inch deep.",
+   "When nearly cold, mark it off in squares, and put in a cold place to harden.",
+   "These caramels are sugary and brittle, and can be made in the hottest weather without trouble.",
+   "If a deep granite-ware saucepan be used for the boiling, it will take nearly an hour to cook the mixture; but if with an iron frying-pan, twenty or thirty minutes will suffice."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "parloa-creams1",
+  "Name": "Chocolate creams, No. 1",
+  "Group": "Sweets, old books",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Beat the whites of two eggs to a stiff froth.",
+   "Gradually beat into this two cupfuls of confectioners' sugar.",
+   "If the eggs be large, it may take a little more sugar.",
+   "Flavor with half a teaspoonful of vanilla, and work well.",
+   "Now roll into little balls, and drop on a slightly buttered platter.",
+   "Let the balls stand for an hour or more.",
+   "Shave five ounces of Walter Baker & Co.'s Premium No. 1 Chocolate and put into a small bowl, which place on the fire in a saucepan containing boiling water.",
+   "When the chocolate is melted, take the saucepan to the table, and drop the creams into the chocolate one at a time, taking them out with a fork and dropping them gently on the buttered dish.",
+   "It will take half an hour or more to harden the chocolate."
+  ],
+  "Warns": [
+   "eggs"
+  ]
+ },
+ {
+  "ID": "parloa-creams2",
+  "Name": "Chocolate creams, No. 2",
+  "Group": "Sweets, old books",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "For these creams you should make a fondant in this way: put into a granite-ware saucepan one cupful of water and two of granulated sugar--or a pound of loaf sugar.",
+   "Stir until the sugar is nearly melted, then place on the fire and heat slowly, but do not stir the mixture.",
+   "Watch carefully and note when it begins to boil.",
+   "When the sugar has been boiling for ten minutes, take up a little of it and drop in ice-water.",
+   "If it hardens enough to form a soft ball when rolled between the thumb and finger, it is cooked enough.",
+   "Take the saucepan from the fire instantly, and set in a cool, dry place.",
+   "When the syrup is so cool that the finger can be held in it comfortably, pour it into a bowl, and stir with a wooden spoon until it becomes thick and white.",
+   "When it begins to look dry, and a little hard, take out the spoon, and work with the hand until the cream is soft and smooth.",
+   "Flavor with a few drops of vanilla, and, after shaping, cover with chocolate, as directed in the preceding recipe.",
+   "Caution.--Do not stir the syrup while it is cooking, and be careful not to jar or shake the saucepan."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "parloa-cones",
+  "Name": "Chocolate cones",
+  "Group": "Sweets, old books",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Boil the sugar as directed for fondant in the recipe for Chocolate Creams, No. 2, but not quite so long--say about eleven minutes.",
+   "The syrup, when tested, should be too soft to ball.",
+   "When cold, pour into a bowl, and beat until thick and creamy.",
+   "If properly boiled, it will not become thick enough to work with the hands.",
+   "Have six ounces of Walter Baker & Co.'s Premium No. 1 Chocolate melted in a bowl.",
+   "Pour half of the creamed sugar into another bowl, and, after flavoring with a few drops of vanilla, add to it about one-third of the dissolved chocolate.",
+   "Stir until thick and rather dry; then make into small cones, and drop on a slightly buttered platter.",
+   "Put half of the remaining creamed sugar in a cup, and set in a saucepan containing boiling water.",
+   "Flavor with vanilla, and stir over the fire until melted so much that it will pour from the spoon.",
+   "Take the saucepan to the table and dip one-half the cones in, one at a time, just as the Chocolate Creams, No. 1, were dipped in the melted chocolate.",
+   "If liked, a second coating may be given the cones.",
+   "Now put the remainder of the creamed sugar on to melt, and add two tablespoonfuls of hot water to it.",
+   "Stir the remainder of the melted chocolate into this, and if too thick to dip the candy in, add hot water, a few drops at a time, until the mixture is of the right consistency; then dip the rest of the cones in this."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "parloa-syrup",
+  "Name": "Chocolate syrup",
+  "Of": "product/syrup",
+  "Group": "Sauces",
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Maria Parloa, Chocolate and Cocoa Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Into a granite-ware saucepan put one ounce--three tablespoonfuls--of Walter Baker & Co.'s Soluble Chocolate, and gradually pour on it half a pint of boiling water, stirring all the time.",
+   "Place on the fire, and stir until all the chocolate is dissolved.",
+   "Now add one pint of granulated sugar, and stir until it begins to boil.",
+   "Cook for three minutes longer, then strain and cool.",
+   "When cool, add one tablespoonful of vanilla extract."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "chocolate-syrup-topping-on-ice-cream"
+  ]
+ },
+ {
+  "ID": "hill-mints",
+  "Name": "Chocolate mints",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "(Uncooked Fondant)",
+   "White of 1 egg, 2 tablespoonfuls of cold water, Sifted confectioner's sugar, 1/2 teaspoonful of essence of peppermint or a few drops of oil of peppermint, 1 or 2 squares of Baker's Chocolate, Green color paste, Pink color paste.",
+   "Beat the egg on a plate, add the cold water and gradually work in sugar enough to make a firm paste.",
+   "Divide the sugar paste into three parts.",
+   "To one part add the peppermint and a very little of the green color paste.",
+   "Take the paste from the jar with a wooden tooth pick, add but a little.",
+   "Work and knead the mixture until the paste is evenly distributed throughout.",
+   "Roll the candy into a sheet one-fourth an inch thick, then cut out into small rounds or other shape with any utensil that is convenient.",
+   "Color the second part a very delicate pink, flavor with rose extract and cut out in the same manner as the first.",
+   "To the last part add one or two squares of Baker's Chocolate, melted over hot water, and flavor with peppermint.",
+   "Add also a little water, as the chocolate will make the mixture thick and crumbly.",
+   "Begin by adding a tablespoonful of water, then add more if necessary, knead and cut these as the others."
+  ],
+  "Warns": [
+   "eggs"
+  ]
+ },
+ {
+  "ID": "hill-caramelwalnuts",
+  "Name": "Chocolate caramel walnuts",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "(Uncooked Fondant)",
+   "White of 1 egg, 3 tablespoonfuls of maple or caramel syrup, 1 tablespoonful of water, Sifted confectioner's sugar, 1 teaspoonful of vanilla extract, 2 or more squares of Baker's Chocolate, English walnuts.",
+   "Beat the white of egg slightly, add the syrup, water, sugar as needed, the chocolate, melted over hot water, and the vanilla, also more water if necessary.",
+   "Work with a silver plated knife and knead until thoroughly mixed, then break off small pieces of uniform size and roll them into balls, in the hollow of the hand, flatten the balls a little, set the half of an English walnut upon each, pressing the nut into the candy and thus flattening it still more.",
+   "The caramel gives the chocolate a particularly nice flavor."
+  ],
+  "Warns": [
+   "eggs"
+  ]
+ },
+ {
+  "ID": "hill-coating",
+  "Name": "How to coat candies, &c., with baker's \"DOT\" chocolate",
+  "Of": "technique/t-enrobe",
+  "Group": "Old proportions",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Half a pound of \"Dot\" Chocolate will coat quite a number of candy or other \"centers,\" but as depth of chocolate and an even temperature during the whole time one is at work are essential, it is well, when convenient, to melt a larger quantity of chocolate.",
+   "When cold, the unused chocolate may be cut from the dish and set aside for use at a future time.",
+   "If the chocolate be at the proper temperature when the centers are dipped in it, it will give a rich, glossy coating free from spots, and the candies will not have a spreading base.",
+   "After a few centers have been dipped set them in a cool place to harden.",
+   "The necessary utensils are a wire fork and a very small double boiler.",
+   "The inner dish of the boiler should be of such size that the melted chocolate will come nearly to the top of it.",
+   "Break the chocolate in small pieces and surround with warm water, stir occasionally while melting.",
+   "When the melted chocolate has cooled to about 80° F. it is ready to use.",
+   "Drop whatever is to be coated into the chocolate, with the fork push it below the chocolate, lift out, draw across the edge of the dish and drop onto a piece of table oil cloth or onto waxed paper.",
+   "Do not let a drop of water get into the chocolate."
+  ]
+ },
+ {
+  "ID": "hill-peppermints",
+  "Name": "Chocolate dipped peppermints",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "(Uncooked Fondant)",
+   "Prepare green, white, pink and chocolate colored mints by the first recipe.",
+   "After they have dried off a little run a spatula under each and turn to dry the other side.",
+   "Coat with Baker's \"Dot\" Chocolate."
+  ]
+ },
+ {
+  "ID": "hill-peanutclusters",
+  "Name": "Chocolate peanut clusters",
+  "Of": "sweet/peanuts",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Shell a quart of freshly-roasted peanuts and remove the skins.",
+   "Drop the peanuts, one by one, into the center of a dish of \"Dot\" Chocolate made ready for use; lift out onto oil cloth with a dipping fork (a wire fork comes for the purpose, but a silver oyster fork answers nicely) to make groups of three nuts,--two below, side by side, and one above and between the others."
+  ]
+ },
+ {
+  "ID": "hill-almonds",
+  "Name": "Chocolate coated almonds",
+  "Of": "sweet/almonds",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Select nuts that are plump at the ends.",
+   "Use them without blanching.",
+   "Brush, to remove dust.",
+   "Melt \"Dot\" Chocolate and when cooled properly drop the nuts, one at a time, into the center of it; push the nuts under with the fork, then drop onto waxed paper or oil cloth.",
+   "In removing the fork make a design on the top of each nut.",
+   "These are easily prepared and are particularly good."
+  ]
+ },
+ {
+  "ID": "hill-parisian",
+  "Name": "Plain and chocolate dipped parisian sweets",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "1/2 a cup of Sultana raisins, 5 figs, 1 cup of dates, 2 ounces citron, 2/3 a cup of nut meats, (almonds, filberts, pecans or walnuts, one variety or a mixture), 1-1/2 ounces of Baker's Chocolate, 1/3 a cup of confectioner's sugar, 1/4 a teaspoonful of salt, Chocolate Fondant or Baker's \"Dot\" Chocolate.",
+   "Pour boiling water over the figs and dates, let boil up once, then drain as dry as possible; remove stones from the dates, the stem ends from the figs; chop the fruit and nut meats (almonds should be blanched) in a food chopper; add the salt; and the sugar and work the whole to a smooth paste; add the chocolate, melted, and work it evenly through the mass.",
+   "Add more sugar if it is needed and roll the mixture into a sheet one-fourth an inch thick.",
+   "Cut into strips an inch wide.",
+   "Cut the strips into diamond-shaped pieces (or squares); roll these in confectioner's sugar or dip them in chocolate fondant or in Baker's \"Dot\" Chocolate, and sprinkle a little fine-chopped pistachio nut meats on the top of the dipped pieces.",
+   "When rolling the mixture use confectioner's sugar on board and rolling pin."
+  ]
+ },
+ {
+  "ID": "hill-dates",
+  "Name": "Stuffed dates, chocolate dipped",
+  "Of": "sweet/fruit",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Cut choice dates open on one side and remove the seeds."
+  ]
+ },
+ {
+  "ID": "hill-turkishpaste",
+  "Name": "Turkish paste with french fruit, chocolate flavored",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "3 level tablespoonfuls of granulated gelatine, 1/2 a cup of cold water, 2 cups of sugar, 2/3 a cup of cold water, 1 teaspoonful of ground cinnamon, 2 squares of Baker's Chocolate, 1 teaspoonful of vanilla extract, 1 cup of French candied fruit, cherries, angelica, citron, etc., chopped fine.",
+   "Let the gelatine stand in the half cup of cold water until it has taken up all of the water.",
+   "Stir the sugar and the two-thirds a cup of cold water over the fire until the sugar is dissolved and the syrup is boiling, then add the gelatine and let cook twenty minutes; add the cinnamon, the chocolate, melted over hot water, and beat all together, then add the vanilla and the fruit; let stand in a cool place for a time, then when it thickens a little turn into an unbuttered bread pan and set aside until the next day.",
+   "To unmold separate the paste from the pan--at the edge--with a sharp-pointed knife.",
+   "Sift confectioner's sugar over the top, then with the tips of the fingers gently pull the paste from the pan to a board dredged with confectioner's sugar; cut into strips, then into small squares.",
+   "Roll each square in confectioner's sugar.",
+   "In cutting keep sugar between the knife and the paste."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "hill-pralines",
+  "Name": "Choice chocolate pecan pralines",
+  "Of": "sweet/praline",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Amounts": [
+   "3 cups of granulated sugar",
+   "1 cup of cream",
+   "1 cup of sugar cooked to caramel",
+   "2 squares of Baker's Chocolate",
+   "3 cups of pecan nut meats"
+  ],
+  "Printed": [
+   "Stir the sugar and cream over the fire until the sugar is melted, then let boil to the soft ball degree, or to 236° F. Add the chocolate, melted or shaved fine, and beat it in, then pour the mixture onto the cup of sugar cooked to caramel; let the mixture boil up once, then remove from the fire; add the nut meats and beat until the mass begins to thicken.",
+   "When cold enough to hold its shape drop onto an oil cloth or marble, a teaspoonful in a place, and at once set a half nut meat on each.",
+   "Two persons are needed to make these pralines, one to drop the mixture, the other to decorate with the halves of the nuts.",
+   "The mixture becomes smooth and firm almost instantly.",
+   "Maple or brown sugar may be used in place of all or a part of the quantity of granulated sugar designated."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "almond-praline-paste"
+  ]
+ },
+ {
+  "ID": "hill-plaincaramels",
+  "Name": "Plain chocolate caramels",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "2-1/2 cups of sugar, 3/4 cup of glucose, (pure corn syrup), 1/2 a cup of butter, 1/8 a teaspoonful of cream of tartar, 2-1/2 cups of whole milk, (not skimmed), 2-1/2 squares of Baker's Chocolate, 1 teaspoonful of vanilla extract.",
+   "Put the sugar, glucose, butter, cream of tartar and one cup of the milk over the fire, stir constantly, and when the mass has boiled a few moments, gradually stir in the rest of the milk.",
+   "Do not let the mixture stop boiling while the milk is being added.",
+   "Stir every few moments and cook to 248° F., or, until when tested in cold water, a hard ball may be formed; add the chocolate and vanilla and beat them thoroughly through the candy, then turn it into two bread pans.",
+   "When nearly cold cut into squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "hill-ribboncaramels",
+  "Name": "Ribbon caramels",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "CHOCOLATE LAYERS",
+   "1-1/4 cups of granulated sugar, 1/2 cup of glucose (pure corn syrup) scant measure, 1/4 a cup of butter, 1/16 a teaspoonful of cream of tartar, 1-1/4 cups of rich milk, 1-1/4 squares of Baker's Premium Chocolate, 1 teaspoonful of vanilla extract.",
+   "WHITE LAYER",
+   "2/3 a cup of granulated sugar, 1/4 (scant) a cup of water, 1 cup, less one tablespoonful, of glucose (pure corn syrup), 1/3 a pound of dessicated cocoanut.",
+   "Put the sugar, glucose, butter, cream of tartar and the fourth a cup of milk over the fire, stir until the mixture boils, then very gradually stir in the rest of the milk.",
+   "Let cook, stirring occasionally, to 248° F., or until, when tested in water or on a cold marble, a pretty firm ball may be formed.",
+   "Add the chocolate and vanilla, mix thoroughly and turn into two well-buttered shallow pans.",
+   "For the white layer, put the sugar, water and glucose over the fire, stir until boiling, then add the cocoanut and stir occasionally until a soft ball may be formed when a little of the mixture is dropped upon a cold marble.",
+   "Put this mixture over the fire, to dissolve the sugar, but do not let it begin to boil until the chocolate layers are turned into the pans.",
+   "When the white mixture is ready, turn enough of it onto one of the chocolate layers to make a layer about one-third an inch thick.",
+   "Have the other chocolate layer cooled, by standing in cold water; remove it from the pan and dispose above the cocoanut layer.",
+   "Let stand until cold and firm, then cut in cubes; wrap each cube in waxed paper."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "hill-almondcreams",
+  "Name": "Almond chocolate creams",
+  "Of": "sweet/bonbon",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "CENTERS",
+   "1/4 a cup of blanched almonds, chopped fine, 1/2 a cup of fondant, 1/4 a teaspoonful of vanilla, Confectioner's sugar for kneading and shaping.",
+   "CHOCOLATE COATING",
+   "About 1 cup of fondant, 2 squares of Baker's Chocolate, 1 teaspoonful of vanilla extract, Few drops of water, as needed, Halves of blanched almonds.",
+   "Mix the chopped almonds with the fondant and vanilla; add confectioner's sugar, a little at a time, and knead the mass thoroughly, on a marble or large platter; shape into a long roll, then cut into small pieces of the same size.",
+   "Shape these into balls a generous half inch in diameter and leave them about an hour to harden on the outside.",
+   "Put the fondant for the coating and the chocolate (shaved or broken in pieces) in a double boiler (with hot water in the lower receptacle); add the vanilla and the water and heat until melted; take out the spoon and put in a dipping fork (a wire fork costing about ten cents) beat the fondant, to keep it from crusting and drop in a \"center;\" with the fork cover it with fondant; put the fork under it and lift it out, scrape the fork lightly on the edge of the dish, to remove superfluous candy, turn the fork over and drop the bon-bon onto waxed paper.",
+   "Make a design with the fork in taking it from the candy.",
+   "At once press half of a blanched almond on the top of the candy, or the design made with the fork will suffice.",
+   "If at any time the coating be too thick, add a few drops of water.",
+   "If any be left over, use it to coat whole nuts or cherries."
+  ],
+  "Photographs": [
+   "bandeja-bombones-2011"
+  ]
+ },
+ {
+  "ID": "hill-cherrycreams",
+  "Name": "Cherry chocolate creams",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "CENTERS",
+   "1/4 a cup of candied cherries, chopped fine, 1/2 a cup of fondant.",
+   "CHOCOLATE COATING",
+   "About one cup of fondant, 2 squares of Baker's Chocolate, 1 teaspoonful of vanilla extract, Bits of cherry.",
+   "Prepare the centers and coat in the same manner as the almond creams."
+  ]
+ },
+ {
+  "ID": "hill-choc-peppermints",
+  "Name": "Chocolate peppermints",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Melt a little fondant and flavor it to taste with essence of peppermint; leave the mixture white or tint very delicately with green or pink color-paste.",
+   "With a teaspoon drop the mixture onto waxed paper to make rounds of the same size--about one inch and a quarter in diameter--let these stand in a cool place about one hour.",
+   "Put about a cup of fondant in a double boiler, add two ounces of chocolate and a teaspoonful of boiling water, then stir (over hot water) until the fondant and chocolate are melted and evenly mixed together; then drop the peppermints, one by one, into the chocolate mixture, and remove them with the fork to a piece of oil cloth; let stand until the chocolate is set, when they are ready to use."
+  ]
+ },
+ {
+  "ID": "hill-figandnut",
+  "Name": "Fig-and-nut chocolates",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Amounts": [
+   "5 figs",
+   "3 or 4 tablespoonfuls of water or sherry wine",
+   "1/2 a cup of English walnut meats",
+   "Powdered sugar",
+   "Fondant",
+   "3 or 4 ounces of Baker's Chocolate",
+   "1 teaspoonful of vanilla"
+  ],
+  "Printed": [
+   "Remove the stem and hard place around the blossom end of the figs, and let steam, with the water or wine, in a double boiler until softened, then add the nuts and chop very fine.",
+   "Add powdered sugar as is needed to shape the mixture into balls.",
+   "Melt the chocolate, using enough to secure the shade of brown desired in the coating and add to the fondant with the vanilla.",
+   "Coat the fig-and-nut balls and drop them with the fork onto a piece of oil cloth or waxed paper in the same manner as the cherry bon-bons.",
+   "These may be dipped in \"Dot\" Chocolate instead of fondant."
+  ]
+ },
+ {
+  "ID": "hill-marshmallows",
+  "Name": "Chocolate marshmallows",
+  "Of": "sweet/marshmallow",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Cut the marshmallows in halves, and put them, one by one, cut side down, in chocolate fondant (as prepared for almond and cherry chocolate creams), melted over hot water and flavored to taste with vanilla.",
+   "Beat the chocolate with the fork, that it may not crust over, lift out the marshmallow, turn it and, in removing the fork, leave its imprint in the chocolate; sprinkle at once with a little fine-chopped pistachio nut meat.",
+   "To prepare the nuts, set them over the fire in tepid water to cover, heat to the boiling point, drain, cover with cold water, then take them up, one by one, and with the thumb and finger push the meat from the skin."
+  ],
+  "Photographs": [
+   "schaumkuss-1"
+  ]
+ },
+ {
+  "ID": "hill-walnutcreams",
+  "Name": "Walnut cream-chocolates",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "2-1/2 cups of granulated sugar, 1/2 a cup of condensed milk, 1/2 a cup of water, 3 or 4 tablespoonfuls of thick caramel syrup, A little water, 1 teaspoonful of vanilla, 1/2 a pound of Baker's \"Dot\" Chocolate.",
+   "Put the sugar, condensed milk and water over the fire to boil, stir gently but often, and let cook to the soft ball stage, or to 238°F. Pour on a damp marble and let stand undisturbed until cold; turn to a cream, then gather into a compact mass; cover with a bowl and let stand for thirty minutes; then knead the cream; put it into a double boiler; add the caramel syrup and the vanilla; stir constantly while the mixture becomes warm and thin; add a tablespoonful or two of water, if necessary, and drop the cream mixture into impressions made in cornstarch.",
+   "Use two teaspoons to drop the cream.",
+   "When the candy is cold, pick it from the starch.",
+   "With a small brush remove the starch that sticks to the candy shapes.",
+   "Coat each piece with \"Dot\" Chocolate.",
+   "As each piece is coated and dropped onto the oil cloth, set half an English walnut meat upon the top."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "hill-starch",
+  "Name": "To mold candy in starch impressions",
+  "Of": "machine/mogul",
+  "Group": "Old proportions",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Many candies, especially such as are of some variety of fondant, are thin when warm and solidify on the outside when cold, so that they may be \"dipped\" or coated with chocolate.",
+   "To shape candy of this sort, fill a low pan with cornstarch, making it smooth upon the top.",
+   "Have ready molds made of plaster paris, glued to a thin strip of wood, press these into the cornstarch; lift from the starch and repeat the impressions as many times as the space allows.",
+   "If molds are not available a thimble, round piece of wood, or the stopper of an oil or vinegar cruet will answer the purpose, though the impressions must be made one at a time."
+  ]
+ },
+ {
+  "ID": "hill-buttercreams",
+  "Name": "Chocolate butter creams",
+  "Of": "sweet/bonbon",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Amounts": [
+   "2-1/2 cups of sugar",
+   "1/2 a cup of water",
+   "1/4 a cup of glucose",
+   "1/4 a cup of butter",
+   "2-1/2 ozs of Baker's Premium Chocolate",
+   "2 teaspoonfuls of vanilla",
+   "1/2 a pound of Baker's \"Dot\" Chocolate"
+  ],
+  "Printed": [
+   "Put the sugar, water, glucose and butter over the fire; stir until the sugar is melted, then cook to the soft ball degree, or 236° F.; pour on a damp marble and leave until cold; then pour on the Premium Chocolate, melted over hot water, and with a spatula turn to a cream.",
+   "This process is longer than with the ordinary fondant.",
+   "Cover the chocolate fondant with a bowl and let stand for thirty minutes; knead well and set over the fire in a double boiler; add the vanilla and stir until melted.",
+   "The mixture is now ready to be dropped into small impressions in starch; when cold and brushed free of starch dip in \"Dot\" Chocolate.",
+   "When dropping the chocolate mixture into the starch it should be just soft enough to run level on the top.",
+   "If too soft it will not hold its shape in coating."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "bandeja-bombones-2011"
+  ]
+ },
+ {
+  "ID": "hill-softfondant",
+  "Name": "Fondant for soft chocolate creams",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Amounts": [
+   "2-1/2 cups of sugar",
+   "1/3 a cup of glucose (pure corn syrup)",
+   "1 cup of water"
+  ],
+  "Printed": [
+   "Put the sugar, glucose and water over the fire and stir until boiling, then wash down the sides of the saucepan, cover and finish cooking as in making ordinary fondant.",
+   "Let cook to 238° F. Turn the syrup onto a damp marble or platter and before it becomes cold turn to a cream with a wooden spatula.",
+   "When the fondant begins to stiffen, scrape at once into a bowl and cover with a damp cloth, but do not let the cloth touch the fondant.",
+   "Use this fondant in the following recipes."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "hill-rosecreams",
+  "Name": "Rose chocolate creams",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Fondant, Damask rose color-paste, 1/2 to 1 whole teaspoonful of rose extract, 1/2 a pound of Baker's \"Dot\" Chocolate.",
+   "Put a part or the whole of the fondant into a double boiler over boiling water.",
+   "With the point of a toothpick take up a little of the color-paste and add to the fondant; add the extract and stir until the mixture is hot, thin and evenly tinted.",
+   "With two teaspoons drop the mixture into impressions made in starch; it should be hot and thin enough to run level on top.",
+   "When the shapes are cold, remove from the starch, brush carefully and coat with \"Dot\" Chocolate."
+  ]
+ },
+ {
+  "ID": "hill-pistachiocreams",
+  "Name": "Pistachio chocolate creams",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Fondant, Green color-paste, 1 teaspoonful of vanilla extract, 1/8 a teaspoonful of almond extract, Pistachio nuts in slices and halves, 1/2 a pound of Baker's \"Dot\" Chocolate.",
+   "Using green color-paste, vanilla and almond extract mold the fondant in long shapes.",
+   "Put a bit of nut in each impression, before filling it with fondant.",
+   "When firm coat with \"Dot\" Chocolate and set half a pistachio nut on top."
+  ]
+ },
+ {
+  "ID": "hill-surprisecreams",
+  "Name": "Surprise chocolate creams",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "Fondant, Candied or Maraschino cherries, Flavoring of almond or vanilla, Chopped peanuts, 1/2 a pound of Baker's \"Dot\" Chocolate.",
+   "Melt the fondant over hot water and add the flavoring.",
+   "Put a bit of cherry in the bottom of each starch impression, then turn in the melted fondant, to fill the impressions and have them level on the top.",
+   "Let the chocolate, broken in bits, be melted over warm water, then add as many chopped peanuts as can be well stirred into it; let cool to about 80° F. and in it drop the creams, one at a time; as coated dispose them on table oil cloth or waxed paper."
+  ]
+ },
+ {
+  "ID": "hill-brittle",
+  "Name": "Chocolate peanut brittle",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "1-1/2 cups of sugar, 2/3 a cup of water, 1/2 a cup of glucose (pure corn syrup), 2 level tablespoonfuls of butter, 1/2 a pound of raw shelled peanuts, 1 teaspoonful of vanilla extract, 1 level teaspoonful of soda, 1 tablespoonful of cold water, 1/2 a pound or more of Baker's \"Dot\" Chocolate.",
+   "Put the sugar, water and glucose over the fire; stir till the sugar is dissolved; wash down the sides of the saucepan with a cloth or the fingers dipped in cold water, cover and let boil three or four minutes, then uncover and let cook to 275° F. (when a little is cooled and chewed it clings but does not stick to the teeth) add the butter and peanuts and stir constantly until the peanuts are nicely browned (or are of the color of well roasted peanuts).",
+   "Dissolve the soda in the cold water, add the vanilla and the soda and stir vigorously.",
+   "When the candy is through foaming, turn it onto a warm and well-oiled marble or platter.",
+   "As soon as it has cooled a little on the edges, take hold of it at the edge and pull out as thin as possible.",
+   "Loosen it from the receptacle at the center by running a spatula under it, then turn the whole sheet upside down, and again pull as thin as possible.",
+   "Break into small pieces and when cold coat with \"Dot\" Chocolate prepared as in previous recipes.",
+   "Half of a roasted peanut may be set upon each piece as coated.",
+   "Note that the peanuts used in the brittle are raw.",
+   "The small Spanish peanuts are the best for this purpose.",
+   "After the peanuts are shelled, cover them with boiling water, let boil up once, then skim out and push off the skin, when they are ready to use."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "hill-popcorn",
+  "Name": "Chocolate pop corn balls",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "1-1/2 cups of sugar, 1/3 a cup of glucose, 2/3 a cup of water, 1/3 a cup of molasses, 3 tablespoonfuls of butter, 3 squares of Baker's Premium Chocolate, 1 teaspoonful of vanilla extract, About 4 quarts of popped corn, well salted.",
+   "Set the sugar, glucose and water over the fire, stir until the sugar is melted, then wash down the sides of the saucepan, cover and let boil three or four minutes, then remove the cover and let cook without stirring to the hard ball degree; add the molasses and butter and stir constantly until brittle in cold water; remove from the fire and, as soon as the bubbling ceases, add the chocolate, melted over hot water, and the vanilla; stir, to mix the chocolate evenly through the candy, then pour onto the popped corn, mixing the two together meanwhile.",
+   "With buttered hands lightly roll the mixture into small balls.",
+   "Press the mixture together only just enough to hold it in shape.",
+   "Discard all the hard kernels in the corn.",
+   "Have the corn warm and in a warm bowl."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "hill-kisses",
+  "Name": "Chocolate molasses kisses",
+  "Group": "Sweets, old books",
+  "Book": "Home Made Candy Recipes",
+  "Old": true,
+  "From": {
+   "Name": "Janet McKenzie Hill, Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Year": 1909,
+  "Printed": [
+   "2 cups of coffee A sugar, 1/3 a cup of glucose, (pure corn syrup), 2/3 a cup of water, 1 cup of molasses, 2 tablespoonfuls of butter, 1/4 a teaspoonful of salt, 4 ounces of Baker's Premium Chocolate, 1 tablespoonful of vanilla extract, or 1 teaspoonful of essence of peppermint.",
+   "Put all the ingredients, save the salt, chocolate and flavoring, over the fire; let boil rapidly to 260°F., or until brittle when tested in cold water.",
+   "During the last of the cooking the candy must be stirred constantly.",
+   "Pour onto an oiled platter or marble; pour the chocolate, melted over hot water, above the candy; as the candy cools on the edges, with a spatula or the fingers, turn the edges towards the center; continue this until the candy is cold enough to pull; pull over a hook until cold; add the flavoring, a little at a time, during the pulling, cut in short lengths and wrap in waxed paper."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "farmer-shells",
+  "Name": "Cocoa shells",
+  "Of": "product/nibs",
+  "Group": "Drinks",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "1 cup cocoa shells",
+   "6 cups boiling water"
+  ],
+  "Printed": [
+   "Boil shells and water three hours; as water boils away it will be necessary to add more.",
+   "Strain, and serve with milk and sugar.",
+   "By adding one-third cup cocoa nibs, a much more satisfactory drink is obtained."
+  ]
+ },
+ {
+  "ID": "farmer-cracked",
+  "Name": "Cracked cocoa",
+  "Of": "product/nibs",
+  "Group": "Drinks",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "½ cup cracked cocoa",
+   "3 pints boiling water"
+  ],
+  "Printed": [
+   "Boil cracked cocoa and water two hours.",
+   "Strain, and serve with milk and sugar.",
+   "If cocoa is pounded in a mortar and soaked over night in three pints water, it will require but one hour’s boiling."
+  ]
+ },
+ {
+  "ID": "farmer-breakfast",
+  "Name": "Breakfast cocoa",
+  "Of": "product/powder",
+  "Group": "Drinks",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "1½ tablespoons prepared cocoa",
+   "2 tablespoons sugar",
+   "2 cups boiling water",
+   "2 cups milk",
+   "Few grains salt"
+  ],
+  "Printed": [
+   "Scald milk.",
+   "Mix cocoa, sugar, and salt, dilute with one-half cup boiling water to make smooth paste, add remaining water, and boil one minute; turn into scalded milk and beat two minutes, using Dover egg-beater, when froth will form, preventing scum, which is so unsightly; this is known as milling."
+  ],
+  "Photographs": [
+   "cocoa-powder-1883108"
+  ]
+ },
+ {
+  "ID": "farmer-reception",
+  "Name": "Reception cocoa",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "3 tablespoons cocoa",
+   "¼ cup sugar",
+   "A few grains salt",
+   "4 cups milk",
+   "¾ cup boiling water"
+  ],
+  "Printed": [
+   "Scald milk.",
+   "Mix cocoa, sugar, and salt, adding enough boiling water to make a smooth paste; add remaining water and boil one minute; pour into scalded milk.",
+   "Beat two minutes, using Dover egg-beater."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "farmer-brandy",
+  "Name": "Brandy cocoa",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "3 tablespoons cocoa",
+   "¼ cup sugar",
+   "1½ cups boiling water",
+   "4 cups milk",
+   "3 teaspoons cooking brandy"
+  ],
+  "Printed": [
+   "Prepare as Reception Cocoa, and add brandy before milling."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "farmer-choc1",
+  "Name": "Chocolate I",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "1½ squares Baker’s chocolate",
+   "¼ cup sugar",
+   "Few grains salt",
+   "1 cup boiling water",
+   "3 cups milk"
+  ],
+  "Printed": [
+   "Scald milk.",
+   "Melt chocolate in small saucepan placed over hot water, add sugar, salt, and gradually boiling water; when smooth, place on range and boil one minute; add to scalded milk, mill, and serve in chocolate cups with whipped cream.",
+   "One and one-half ounces vanilla chocolate may be substitute for Baker’s chocolate; being sweetened, less sugar is required."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "farmer-choc2",
+  "Name": "Chocolate II",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Printed": [
+   "Prepare same as Chocolate I., substituting one can evaporated cream or condensed milk diluted with two cups boiling water in place of three cups milk.",
+   "If sweetened condensed milk is used, omit sugar."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "farmer-choc3",
+  "Name": "Chocolate III",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "2 ozs. sweetened chocolate",
+   "4 cups milk",
+   "Few grains salt",
+   "Whipped cream"
+  ],
+  "Printed": [
+   "Scald milk, add chocolate, and stir until chocolate is melted.",
+   "Bring to boiling-point, mill, and serve in chocolate cups with whipped cream sweetened and flavored."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "farmer-caramels",
+  "Name": "Chocolate caramels",
+  "Group": "Sweets, old books",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "2½ tablespoons butter",
+   "2 cups molasses",
+   "1 cup brown sugar",
+   "½ cup milk",
+   "3 squares chocolate",
+   "1 teaspoon vanilla"
+  ],
+  "Printed": [
+   "Put butter into kettle; when melted, add molasses, sugar, and milk.",
+   "Stir until sugar is dissolved, and when boiling-point is reached, add chocolate, stirring constantly until chocolate is melted.",
+   "Boil until, when tried in cold water, a firm ball may be formed in the fingers.",
+   "Add vanilla just after taking from fire.",
+   "Turn into a buttered pan, cool, and mark in small squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "farmer-richcaramels",
+  "Name": "Rich chocolate caramels",
+  "Group": "Sweets, old books",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "2 tablespoons butter",
+   "½ cup milk",
+   "½ cup sugar",
+   "1 cup molasses",
+   "4 squares chocolate",
+   "1 cup walnut meats, broken in pieces",
+   "2 teaspoons vanilla"
+  ],
+  "Printed": [
+   "Put butter in saucepan and when melted add milk, sugar and molasses.",
+   "When boiling-point is reached add chocolate, and cook until brittle when tried in cold water, stirring occasionally to prevent mixture from adhering to pan.",
+   "Remove from fire, beat three minutes, add nut meats and vanilla, and turn into a buttered pan.",
+   "When cold cut in squares and wrap in paraffine paper."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "farmer-nougat",
+  "Name": "French nougat",
+  "Group": "Sweets, old books",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "½ lb. confectioners’ sugar",
+   "¼ lb. almonds, blanched and finely chopped",
+   "Confectioners’ chocolate"
+  ],
+  "Printed": [
+   "Put sugar in a saucepan, place on range, and stir constantly until melted; add almonds, and pour on an oiled marble.",
+   "Fold mixture as it spreads with a broad-bladed knife, keeping it constantly in motion.",
+   "Divide in four parts, and as soon as cool enough to handle shape in long rolls about one-third inch in diameter, keeping rolls in motion until almost cold.",
+   "When cold, snap in pieces one and one-half inches long.",
+   "This is done by holding roll at point to be snapped over the sharp edge of a broad-bladed knife and snapping.",
+   "Melt confectioners’ chocolate over hot water, beat with a fork until light and smooth, and when slightly cooled dip pieces in chocolate and with a two-tined fork or bonbon dipper remove from chocolate to oiled paper, drawing dipper through top of each the entire length, thus leaving a ridge.",
+   "Chocolate best adapted for dipping bonbons and confections must be bought where confectioners’ supplies are kept."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "farmer-sauce1",
+  "Name": "Chocolate sauce I",
+  "Of": "product/syrup",
+  "Group": "Sauces",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Printed": [
+   "(To be served with Vanilla Ice Cream)",
+   "1½ cups water ½ cup sugar 6 tablespoons grated chocolate 1 tablespoon arrowroot ½ cup cold water Few grains salt ½ teaspoon vanilla",
+   "Boil water and sugar five minutes.",
+   "Mix chocolate with arrowroot to which water has been added.",
+   "Combine mixtures, add salt, and boil three minutes.",
+   "Flavor with vanilla, and serve hot."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "chocolate-syrup-topping-on-ice-cream"
+  ]
+ },
+ {
+  "ID": "farmer-sauce2",
+  "Name": "Chocolate sauce II",
+  "Of": "product/syrup",
+  "Group": "Sauces",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "1 square Baker’s chocolate",
+   "1 cup sugar",
+   "1 tablespoon butter",
+   "⅓ cup water",
+   "½ teaspoon vanilla"
+  ],
+  "Printed": [
+   "Melt chocolate; add butter, sugar, and water.",
+   "Let boil fifteen minutes, cool slightly, and add vanilla."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "chocolate-syrup-topping-on-ice-cream"
+  ]
+ },
+ {
+  "ID": "farmer-mousse",
+  "Name": "Chocolate mousse",
+  "Of": "sweet/mousse",
+  "Group": "Desserts",
+  "Book": "The Boston Cooking-School Cook Book",
+  "Old": true,
+  "From": {
+   "Name": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Year": 1910,
+  "Amounts": [
+   "2 squares Baker’s chocolate",
+   "½ cup powdered sugar",
+   "1 cup cream",
+   "¾ tablespoon granulated gelatine",
+   "3 tablespoons boiling water",
+   "¾ cup sugar",
+   "1 teaspoon vanilla",
+   "1 quart cream"
+  ],
+  "Printed": [
+   "Melt chocolate, add powdered sugar, and gradually one cup cream.",
+   "Stir over fire until boiling-point is reached, then add gelatine dissolved in boiling water, sugar, and vanilla.",
+   "Strain mixture into a bowl, set in a pan of ice-water, stir constantly until mixture thickens, then fold in the whip from remaining cream.",
+   "Mould, pack in salt and ice, and let stand four hours."
+  ],
+  "Warns": [
+   "chill"
+  ],
+  "Photographs": [
+   "chocolate-coffee-mousse"
+  ]
+ },
+ {
+  "ID": "beeton-chocolate",
+  "Name": "To make chocolate",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "The Book of Household Management",
+  "Old": true,
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "Public domain"
+  },
+  "Year": 1861,
+  "Amounts": [
+   "1807. INGREDIENTS.--Allow 1/2 oz. of chocolate to each person; to every",
+   "oz. allow 1/2 pint of water, 1/2 pint of milk"
+  ],
+  "Printed": [
+   "Mode.--Make the milk-and-water hot; scrape the chocolate into it, and stir the mixture constantly and quickly until the chocolate is dissolved; bring it to the boiling-point, stir it well, and serve directly with white sugar.",
+   "Chocolate prepared with in a mill, as shown in the engraving, is made by putting in the scraped chocolate, pouring over it the boiling milk-and-water, and milling it over the fire until hot and frothy.",
+   "Sufficient.--Allow 1/2 oz. of cake chocolate to each person."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "beeton-cream",
+  "Name": "Chocolate cream",
+  "Group": "Desserts",
+  "Book": "The Book of Household Management",
+  "Old": true,
+  "From": {
+   "Name": "Isabella Beeton, The Book of Household Management",
+   "Address": "https://www.gutenberg.org/ebooks/10136",
+   "Licence": "Public domain"
+  },
+  "Year": 1861,
+  "Amounts": [
+   "1430. INGREDIENTS.--3 oz. of grated chocolate, 1/4 lb. of sugar, 1-1/2",
+   "pint of cream, 1/2 oz. of clarified isinglass, the yolks of 6 eggs"
+  ],
+  "Printed": [
+   "Mode.--Beat the yolks of the eggs well; put them into a basin with the grated chocolate, the sugar, and 1 pint of the cream; stir these ingredients well together, pour them into a jug, and set this jug in a saucepan of boiling water; stir it one way until the mixture thickens, but do not allow it to boil, or it will curdle.",
+   "Strain the cream through a sieve into a basin; stir in the isinglass and the other 1/2 pint of cream, which should be well whipped; mix all well together, and pour it into a mould which has been previously oiled with the purest salad-oil, and, if at hand, set it in ice until wanted for table.",
+   "Time.--About 10 minutes to stir the mixture over the fire.",
+   "Average cost, 4s. 6d, with cream at 1s. per pint.",
+   "Sufficient to fill a quart mould. Seasonable at any time."
+  ],
+  "Warns": [
+   "chill",
+   "eggs"
+  ]
+ },
+ {
+  "ID": "eales-almonds",
+  "Name": "Chocolate almonds of 1733",
+  "Of": "sweet/almonds",
+  "Group": "Sweets, old books",
+  "Book": "Mrs. Mary Eales's Receipts",
+  "Old": true,
+  "From": {
+   "Name": "Mary Eales, Mrs. Mary Eales's Receipts",
+   "Address": "https://www.gutenberg.org/ebooks/20735",
+   "Licence": "Public domain"
+  },
+  "Year": 1733,
+  "Printed": [
+   "Take two Pound of fine sifted Sugar, half a Pound of Chocolate grated, and sifted thro' an Hair Sieve, a Grain of Musk, a Grain of Amber, and two Spoonfuls of Ben; make this up to a stiff Paste with Gum-Dragon steep'd well in Orange-Flower-Water; beat it well in a Mortar; make it in a Mould like Almonds; lay them to dry on Papers, but not in a Stove."
+  ]
+ },
+ {
+  "ID": "eales-puffs",
+  "Name": "Chocolate puffs",
+  "Group": "Sweets, old books",
+  "Book": "Mrs. Mary Eales's Receipts",
+  "Old": true,
+  "From": {
+   "Name": "Mary Eales, Mrs. Mary Eales's Receipts",
+   "Address": "https://www.gutenberg.org/ebooks/20735",
+   "Licence": "Public domain"
+  },
+  "Year": 1733,
+  "Printed": [
+   "Take a Pound of fine sifted Sugar, and three Ounces of Chocolate grated, and sifted thro' an Hair Sieve; make it up to a Paste with White of Eggs whip'd to a Froth; then beat it well in a Mortar, and make it up in Loaves, or any Fashion you please.",
+   "Bake it in a cool Oven, on Papers and Tin-Plates."
+  ],
+  "Warns": [
+   "eggs"
+  ]
+ },
+ {
+  "ID": "eales-cream",
+  "Name": "Chocolate cream of 1733",
+  "Group": "Desserts",
+  "Book": "Mrs. Mary Eales's Receipts",
+  "Old": true,
+  "From": {
+   "Name": "Mary Eales, Mrs. Mary Eales's Receipts",
+   "Address": "https://www.gutenberg.org/ebooks/20735",
+   "Licence": "Public domain"
+  },
+  "Year": 1733,
+  "Printed": [
+   "Take a Quarter of a Pound of Chocolate, breaking it into a Quarter of a Pint of boiling Water; mill it and boil it, 'till all the Chocolate is dissolv'd; then put to it a Pint of Cream and two Eggs well-beaten; let it boil, milling it all the while; when it is cold, mill it again, that it may go up with a Froth."
+  ],
+  "Warns": [
+   "chill",
+   "eggs"
+  ]
+ },
+ {
+  "ID": "quelus-paste",
+  "Name": "Chocolate paste with sugar",
+  "Group": "Old proportions",
+  "Book": "The Natural History of Chocolate",
+  "Old": true,
+  "From": {
+   "Name": "D. de Quélus, English by R. Brookes, The Natural History of Chocolate",
+   "Address": "https://www.gutenberg.org/ebooks/24588",
+   "Licence": "Public domain"
+  },
+  "Year": 1730,
+  "Printed": [
+   "When the Chocolate Paste is made pretty fine upon a Stone, as I have already explain'd, they add Sugar powdered and passed through a fine Searce; the true Proportion is the same Weight of Sugar as of Kernels, but it is common to put a quarter part less of the former, that it may not dry the Paste too much, nor make it too susceptible of Impressions from the Air, and more subject to be eaten by Worms.",
+   "But this fourth Part is again supply'd, when it is made into a Liquor to drink.",
+   "The Sugar being well mix'd with the Paste, they add a very fine Powder made of Vanilla and Cinnamon powdred and searced together.",
+   "They mix all over again upon the Stone very well, and then put it in Tin Moulds, of what Form you please, where it grows as hard as before.",
+   "Those that love Perfumes, pour a little Essence of Amber on it before they put it in the Moulds.",
+   "When the Chocolate is made without Vanilla, the Proportion of Cinnamon is two Drams to a Pound of Paste; but when Vanilla is used, it should be less by one half.",
+   "As for the Vanilla, the Proportion is arbitrary; one, two, or three Cods, and sometimes more, to a Pound, according to every one's Fancy."
+  ]
+ },
+ {
+  "ID": "quelus-cup",
+  "Name": "A cup of chocolate, beaten",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "The Natural History of Chocolate",
+  "Old": true,
+  "From": {
+   "Name": "D. de Quélus, English by R. Brookes, The Natural History of Chocolate",
+   "Address": "https://www.gutenberg.org/ebooks/24588",
+   "Licence": "Public domain"
+  },
+  "Year": 1730,
+  "Printed": [
+   "They scrape off with a Knife from these Cakes aforesaid[1], what Quantity they please, (for Instance, four large Spoonfuls, which weigh about an Ounce) and mix with it two or three Pinches of powder'd Cinnamon finely searced, and about two large Spoonfuls of Sugar in Powder[2].",
+   "They put this Mixture into a Chocolate-Pot with a new-laid Egg[3], both White and Yolk; then mix all well together with the Mill, and bring it to the Consistence of Liquid Honey, upon which they afterwards pour boiling Liquor[4], (Milk or Water, as is liked best) at the same time using the Mill that they may be well incorporated together.",
+   "Afterwards they put the Chocolate-Pot on the Fire, or in a Kettle of boiling Water; and when the Chocolate rises, they take it off, and having well mill'd it, they pour it into the Dishes."
+  ],
+  "Warns": [
+   "eggs"
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "quelus-egg",
+  "Name": "An egg to bind the butter",
+  "Group": "Old proportions",
+  "Book": "The Natural History of Chocolate",
+  "Old": true,
+  "From": {
+   "Name": "D. de Quélus, English by R. Brookes, The Natural History of Chocolate",
+   "Address": "https://www.gutenberg.org/ebooks/24588",
+   "Licence": "Public domain"
+  },
+  "Year": 1730,
+  "Printed": [
+   "The oily Parts of the Chocolate would not readily unite with the aqueous or watry Parts of the Liquor, without the Intervention of the Egg, which serves as a common Bond, without which this Drink would not have a good Head."
+  ],
+  "Warns": [
+   "eggs"
+  ]
+ },
+ {
+  "ID": "quelus-liquor",
+  "Name": "How much water",
+  "Group": "Drinks",
+  "Book": "The Natural History of Chocolate",
+  "Old": true,
+  "From": {
+   "Name": "D. de Quélus, English by R. Brookes, The Natural History of Chocolate",
+   "Address": "https://www.gutenberg.org/ebooks/24588",
+   "Licence": "Public domain"
+  },
+  "Year": 1730,
+  "Printed": [
+   "The Proportion of Liquor should be about eight Ounces, or half a Pint, to one Ounce of Chocolate."
+  ]
+ },
+ {
+  "ID": "colmenero",
+  "Name": "Marchena's receipt",
+  "Of": "drink/hotchocolate",
+  "Group": "Drinks",
+  "Book": "Chocolate: or, An Indian Drinke",
+  "Old": true,
+  "From": {
+   "Name": "Antonio Colmenero de Ledesma, English by James Wadsworth, Chocolate: or, An Indian Drinke",
+   "Address": "https://www.gutenberg.org/ebooks/21271",
+   "Licence": "Public domain"
+  },
+  "Year": 1652,
+  "Printed": [
+   "The Receipt of him who wrote at Marchena, is this: Of Cacaos, 700; of white Sugar, one pound and a halfe; Cinnamon, 2. ounces; of long red pepper, 14. of Cloves, halfe an ounce: Three Cods of the Logwood or Campeche tree; or in steade of that, the weight of 2. Reals, or a shilling of Anniseeds; as much of Agiote, as will give the colour, which is about the quantity of a Hasell-nut.",
+   "Some put in Almons, kernells of Nuts, and Orenge-flower-water."
+  ],
+  "Photographs": [
+   "becher-kakao-mit-sahnehaubchen"
+  ]
+ },
+ {
+  "ID": "paper-ganache-ratio",
+  "Name": "Ganache, by weight",
+  "Of": "sweet/ganache",
+  "Group": "Laboratories",
+  "From": {
+   "Name": "Lapčíková and others, 2024",
+   "Address": "https://europepmc.org/article/PMC/PMC11353510",
+   "Licence": "CC BY 4.0"
+  },
+  "Book": "A paper",
+  "Printed": [
+   "A 2:1 ratio of chocolate to cream is optimal for dark and semi-sweet chocolate ganache; 2.5:1 or 3:1 ratios are optimal for producing ganache with milk or white chocolate [2].",
+   "Specifically, cream heated to 40 °C is added to liquid tempered chocolate followed by mixing.",
+   "An alternative method for preparing ganache involves the process of pouring near-boiling cream over solid chocolate at room temperature."
+  ],
+  "Photographs": [
+   "00-ganache-de-chocolate"
+  ]
+ },
+ {
+  "ID": "paper-temper-steps",
+  "Name": "Four steps of tempering",
+  "Of": "step/s-temper",
+  "Group": "Laboratories",
+  "From": {
+   "Name": "Kumbár and others, 2021",
+   "Address": "https://europepmc.org/article/PMC/PMC8621481",
+   "Licence": "CC BY 4.0"
+  },
+  "Book": "A paper",
+  "Printed": [
+   "Tempering has four key steps: melting to completion (at 50 °C), cooling to point of crystallisation (at 32 °C), crystallisation (at 27 °C), and conversion of any unstable crystals (at 29–31 °C)."
+  ],
+  "Photographs": [
+   "tempered-chocolate"
+  ]
+ },
+ {
+  "ID": "paper-beantobar",
+  "Name": "Bean to bar in a laboratory",
+  "Of": "kind/beantobar",
+  "Group": "Laboratories",
+  "From": {
+   "Name": "Clark and others, 2020",
+   "Address": "https://europepmc.org/article/PMC/PMC7483446",
+   "Licence": "CC BY 4.0"
+  },
+  "Book": "A paper",
+  "Printed": [
+   "Beans were roasted for 17 min at 163 °C starting from guidelines suggested for larger volumes by Gibson and Newson (2018) followed by trial roasts to adjust for smaller volumes.",
+   "A total of 350 g of nibs were placed into a Spectra 11 bench-size stone melanger (Spectra, Coimbatore, India), followed immediately by 25 g of liquified cocoa butter and 125 g of superfine cane sugar."
+  ]
+ },
+ {
+  "ID": "paper-dark60",
+  "Name": "Dark chocolate of 60% in a laboratory",
+  "Of": "kind/dark",
+  "Group": "Laboratories",
+  "From": {
+   "Name": "Guckenbiehl and others, 2024",
+   "Address": "https://europepmc.org/article/PMC/PMC11585642",
+   "Licence": "CC BY 4.0"
+  },
+  "Book": "A paper",
+  "Printed": [
+   "Plastic conched masses were produced based on a standard recipe for dark chocolate (60 g/100 g cocoa content) containing 45 g/100 g cocoa liquor, 40 g/100 g sugar, and 15 g/100 g deodorized cocoa butter."
+  ],
+  "Photographs": [
+   "green-and-black-s-dark-chocolate-bar-2"
+  ]
+ },
+ {
+  "ID": "paper-white",
+  "Name": "White chocolate in a laboratory",
+  "Of": "kind/white",
+  "Group": "Laboratories",
+  "From": {
+   "Name": "Laughter and others, 2024",
+   "Address": "https://europepmc.org/article/PMC/PMC11561827",
+   "Licence": "CC BY 4.0"
+  },
+  "Book": "A paper",
+  "Printed": [
+   "The overall objective of this research project was to explore the curing of white chocolate (30% whole milk powder, 44% sucrose, and 26% cocoa butter) to make it heat resistant and able to be picked up at 33 and 55°C."
+  ],
+  "Photographs": [
+   "chopped-white-chocolate-chunks"
+  ]
+ },
+ {
+  "ID": "paper-tabling",
+  "Name": "Tempering on marble in a laboratory",
+  "Of": "technique/t-table",
+  "Group": "Laboratories",
+  "From": {
+   "Name": "Faccinetto-Beltrán and others, 2021",
+   "Address": "https://europepmc.org/article/PMC/PMC7913986",
+   "Licence": "CC BY 4.0"
+  },
+  "Book": "A paper",
+  "Printed": [
+   "Chocolate pellets were melted in a water bath at 43 °C in a stainless-steel container.",
+   "Once it was fully melted and homogenized, the chocolate was tempered to 29 °C using a marble plate.",
+   "The chocolate was then transferred to the stainless-steel container and returned to the water bath until reaching 31 °C."
+  ]
+ },
+ {
+  "ID": "paper-machine-temper",
+  "Name": "Tempering by machine in a laboratory",
+  "Of": "machine/temperer",
+  "Group": "Laboratories",
+  "From": {
+   "Name": "Böhme and others, 2021",
+   "Address": "https://europepmc.org/article/PMC/PMC8151285",
+   "Licence": "CC BY 4.0"
+  },
+  "Book": "A paper",
+  "Printed": [
+   "The chocolate used for this purpose was melted and conditioned to 50 °C overnight and tempered at 31 °C using a Minitemper® Turbo (Sollich KG, Bad Salzuflen, Germany)."
+  ]
+ },
+ {
+  "ID": "paper-nougat-seed",
+  "Name": "Nougat with seed in a laboratory",
+  "Of": "technique/t-seed",
+  "Group": "Laboratories",
+  "From": {
+   "Name": "Böhme and others, 2021",
+   "Address": "https://europepmc.org/article/PMC/PMC8151285",
+   "Licence": "CC BY 4.0"
+  },
+  "Book": "A paper",
+  "Printed": [
+   "(b) For the experimental plates, nougat was melted at 50 °C overnight, mixed, and then cooled to 27 °C under continuous stirring."
+  ]
+ }
+]

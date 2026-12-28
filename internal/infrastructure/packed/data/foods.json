@@ -1,0 +1,1968 @@
+[
+ {
+  "ID": "dark70",
+  "Name": "Dark, 70 to 85%",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 42.63,
+   "sugars": 23.99,
+   "water": 1.37,
+   "protein": 7.79,
+   "fibre": 10.9
+  }
+ },
+ {
+  "ID": "dark60",
+  "Name": "Dark, 60 to 69%",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 38.31,
+   "sugars": 36.71,
+   "water": 1.25,
+   "protein": 6.12,
+   "fibre": 8.0
+  }
+ },
+ {
+  "ID": "dark45",
+  "Name": "Dark, 45 to 59%",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 31.28,
+   "sugars": 47.9,
+   "water": 0.97,
+   "protein": 4.88,
+   "fibre": 7.0
+  }
+ },
+ {
+  "ID": "milk",
+  "Name": "Milk chocolate",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 29.66,
+   "sugars": 51.5,
+   "water": 1.5,
+   "protein": 7.65,
+   "fibre": 3.4
+  }
+ },
+ {
+  "ID": "white",
+  "Name": "White chocolate",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 32.09,
+   "sugars": 59.0,
+   "water": 1.3,
+   "protein": 5.87,
+   "fibre": 0.2
+  }
+ },
+ {
+  "ID": "semisweet",
+  "Name": "Semisweet",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 30.0,
+   "sugars": 54.5,
+   "water": 0.7,
+   "protein": 4.2,
+   "fibre": 5.9
+  }
+ },
+ {
+  "ID": "sweet",
+  "Name": "Sweet chocolate",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 34.2,
+   "sugars": 51.48,
+   "water": 0.5,
+   "protein": 3.9,
+   "fibre": 5.5
+  }
+ },
+ {
+  "ID": "baking",
+  "Name": "Baking chocolate",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 52.31,
+   "sugars": 0.91,
+   "water": 1.34,
+   "protein": 14.32,
+   "fibre": 16.6
+  }
+ },
+ {
+  "ID": "mexican",
+  "Name": "Baking, Mexican",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 15.59,
+   "sugars": 69.4,
+   "water": 1.59,
+   "protein": 3.64,
+   "fibre": 4.0
+  }
+ },
+ {
+  "ID": "cocoa",
+  "Name": "Cocoa powder",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 13.7,
+   "sugars": 1.75,
+   "water": 3.0,
+   "protein": 19.6,
+   "fibre": 37.0
+  }
+ },
+ {
+  "ID": "alkali",
+  "Name": "Cocoa, alkalised",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 13.1,
+   "sugars": 1.76,
+   "water": 2.7,
+   "protein": 18.1,
+   "fibre": 29.8
+  }
+ },
+ {
+  "ID": "breakfast",
+  "Name": "Breakfast cocoa",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 23.71,
+   "sugars": 1.53,
+   "water": 3.0,
+   "protein": 16.8,
+   "fibre": 33.9
+  }
+ },
+ {
+  "ID": "butter",
+  "Name": "Cocoa butter",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 100.0,
+   "sugars": 0.0,
+   "water": 0.0,
+   "protein": 0.0,
+   "fibre": 0.0
+  }
+ },
+ {
+  "ID": "spread",
+  "Name": "Hazelnut spread",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 29.73,
+   "sugars": 54.05,
+   "water": 1.07,
+   "protein": 5.41,
+   "fibre": 5.4
+  }
+ },
+ {
+  "ID": "mix",
+  "Name": "Cocoa mix",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 4.0,
+   "sugars": 65.55,
+   "water": 1.5,
+   "protein": 6.67,
+   "fibre": 3.7
+  }
+ },
+ {
+  "ID": "cream",
+  "Name": "Cream, 36% fat",
+  "Table": "USDA, FoodData Central, SR Legacy",
+  "Holds": {
+   "fat": 36.08,
+   "sugars": 2.92,
+   "water": 57.71,
+   "protein": 2.84
+  }
+ },
+ {
+  "ID": "ciqual-2025-16030",
+  "Name": "Cocoa butter",
+  "Table": "Ciqual 2025",
+  "Holds": {
+   "fat": 100.0,
+   "sugars": 0.0,
+   "water": 0.0,
+   "protein": 0.0,
+   "fibre": 0.0
+  }
+ },
+ {
+  "ID": "swiss-7-1-1121",
+  "Name": "Cappuccino (without chocolate powder), no sugar added",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 2.5,
+   "sugars": 2.9,
+   "water": 92.4,
+   "protein": 2.0,
+   "fibre": 0.1
+  }
+ },
+ {
+  "ID": "swiss-7-1-14214",
+  "Name": "Chocolate drink, with sugar, powder",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 3.4,
+   "sugars": 73.5,
+   "water": 1.4,
+   "protein": 6.5,
+   "fibre": 7.7
+  }
+ },
+ {
+  "ID": "swiss-7-1-14230",
+  "Name": "Chocolate fondant",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 32.8,
+   "sugars": 39.2,
+   "water": 14.8,
+   "protein": 6.3,
+   "fibre": 2.0
+  }
+ },
+ {
+  "ID": "swiss-7-1-960",
+  "Name": "Chocolate powder",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 7.8,
+   "sugars": 70.6,
+   "water": 1.7,
+   "protein": 5.3,
+   "fibre": 10.5
+  }
+ },
+ {
+  "ID": "swiss-7-1-196",
+  "Name": "Chocolate, dark",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 31.8,
+   "sugars": 50.0,
+   "water": 0.7,
+   "protein": 5.7,
+   "fibre": 7.0
+  }
+ },
+ {
+  "ID": "swiss-7-1-197",
+  "Name": "Chocolate, white",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 35.2,
+   "sugars": 55.3,
+   "water": 1.3,
+   "protein": 6.7,
+   "fibre": 0.2
+  }
+ },
+ {
+  "ID": "swiss-7-1-14220",
+  "Name": "Cocoa beverage, with sugar, prepared (with milk)",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 3.0,
+   "sugars": 9.6,
+   "water": 82.8,
+   "protein": 3.4,
+   "fibre": 0.5
+  }
+ },
+ {
+  "ID": "swiss-7-1-978",
+  "Name": "Cocoa powder, deoiled, without sugar",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 12.0,
+   "sugars": 0.0,
+   "water": 5.1,
+   "protein": 24.8,
+   "fibre": 28.9
+  }
+ },
+ {
+  "ID": "swiss-7-1-581",
+  "Name": "Cocoa powder, without sugar",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 20.6,
+   "sugars": 0.9,
+   "water": 3.5,
+   "protein": 22.4,
+   "fibre": 29.5
+  }
+ },
+ {
+  "ID": "swiss-7-1-703",
+  "Name": "Hazelnut-chocolate spread",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 32.8,
+   "sugars": 54.5,
+   "water": 2.8,
+   "protein": 6.0,
+   "fibre": 2.7
+  }
+ },
+ {
+  "ID": "swiss-7-1-13434",
+  "Name": "Malt drink with cocoa, with vitamin and mineral fortified, powder ",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 1.8,
+   "sugars": 47.4,
+   "water": 5.2,
+   "protein": 10.7,
+   "fibre": 3.9
+  }
+ },
+ {
+  "ID": "swiss-7-1-14050",
+  "Name": "Malt drink with cocoa, with vitamin and mineral fortified, prepared (with milk)",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 2.9,
+   "sugars": 7.7,
+   "water": 83.3,
+   "protein": 3.7,
+   "fibre": 0.3
+  }
+ },
+ {
+  "ID": "swiss-7-1-195",
+  "Name": "Milk chocolate",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 31.1,
+   "sugars": 55.2,
+   "water": 1.3,
+   "protein": 6.5,
+   "fibre": 1.9
+  }
+ },
+ {
+  "ID": "swiss-7-1-642",
+  "Name": "Milk chocolate filled with nuts (chocolate bar)",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 35.4,
+   "sugars": 47.3,
+   "water": 4.0,
+   "protein": 8.3,
+   "fibre": 3.5
+  }
+ },
+ {
+  "ID": "swiss-7-1-643",
+  "Name": "Milk chocolate with almond, honey, nougat",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 31.3,
+   "sugars": 54.2,
+   "water": 4.9,
+   "protein": 7.3,
+   "fibre": 1.7
+  }
+ },
+ {
+  "ID": "swiss-7-1-612",
+  "Name": "Milk chocolate with nuts",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 38.1,
+   "sugars": 44.4,
+   "water": 4.4,
+   "protein": 8.7,
+   "fibre": 3.0
+  }
+ },
+ {
+  "ID": "swiss-7-1-641",
+  "Name": "Milk chocolate with raisins, nuts, almonds",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 28.5,
+   "sugars": 50.9,
+   "water": 6.5,
+   "protein": 8.4,
+   "fibre": 4.2
+  }
+ },
+ {
+  "ID": "swiss-7-1-654",
+  "Name": "Milk chocolate, filled with alcohol",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 22.8,
+   "sugars": 58.1,
+   "water": 7.7,
+   "protein": 5.6,
+   "fibre": 2.7
+  }
+ },
+ {
+  "ID": "swiss-7-1-655",
+  "Name": "Milk chocolate, filled with cream (gianduja, nougat)",
+  "Table": "Swiss 7.1",
+  "Holds": {
+   "fat": 38.1,
+   "sugars": 46.4,
+   "water": 3.7,
+   "protein": 7.9,
+   "fibre": 3.2
+  }
+ },
+ {
+  "ID": "bls-4-0-s581100",
+  "Name": "Milk chocolate bar filled with caramel, roasted peanuts and soft nougat",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 25.48,
+   "sugars": 45.54,
+   "water": 5.6,
+   "protein": 9.08,
+   "fibre": 4.22
+  }
+ },
+ {
+  "ID": "bls-4-0-s582500",
+  "Name": "Milk chocolate bar filled with soft nougat/with soft nougat and caramel",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 17.05,
+   "sugars": 60.82,
+   "water": 7.4,
+   "protein": 3.72,
+   "fibre": 0.82
+  }
+ },
+ {
+  "ID": "bls-4-0-s582600",
+  "Name": "Whole milk chocolate bar filled with milk cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 40.26,
+   "sugars": 39.39,
+   "water": 3.8,
+   "protein": 7.51,
+   "fibre": 6.67
+  }
+ },
+ {
+  "ID": "bls-4-0-s711000",
+  "Name": "Cocoa powder lightly deoiled",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 19.8,
+   "sugars": 0.9,
+   "water": 4.62,
+   "protein": 22.61,
+   "fibre": 26.32
+  }
+ },
+ {
+  "ID": "bls-4-0-s531200",
+  "Name": "Milk chocolate filled with almond-caramel",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 25.48,
+   "sugars": 45.54,
+   "water": 5.6,
+   "protein": 9.08,
+   "fibre": 4.22
+  }
+ },
+ {
+  "ID": "bls-4-0-s550000",
+  "Name": "Cream chocolate",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 36.02,
+   "sugars": 51.051,
+   "water": 1.0,
+   "protein": 7.0,
+   "fibre": 3.38
+  }
+ },
+ {
+  "ID": "bls-4-0-s530000",
+  "Name": "Milk chocolate",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 31.34,
+   "sugars": 52.826,
+   "water": 0.94,
+   "protein": 6.83,
+   "fibre": 3.32
+  }
+ },
+ {
+  "ID": "bls-4-0-s580000",
+  "Name": "Chocolate white",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 33.44,
+   "sugars": 56.786,
+   "water": 1.03,
+   "protein": 6.18,
+   "fibre": 0.56
+  }
+ },
+ {
+  "ID": "bls-4-0-s500000",
+  "Name": "Chocolate",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 28.36,
+   "sugars": 55.354,
+   "water": 0.38,
+   "protein": 5.49,
+   "fibre": 6.57
+  }
+ },
+ {
+  "ID": "bls-4-0-s539900",
+  "Name": "Whole milk chocolate",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 35.13,
+   "sugars": 51.38,
+   "water": 0.92,
+   "protein": 6.34,
+   "fibre": 2.52
+  }
+ },
+ {
+  "ID": "bls-4-0-s713000",
+  "Name": "Cocoa powder strongly deoiled",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 11.2,
+   "sugars": 1.015,
+   "water": 5.211,
+   "protein": 25.503,
+   "fibre": 29.688
+  }
+ },
+ {
+  "ID": "bls-4-0-s570000",
+  "Name": "Dark chocolate",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 41.33,
+   "sugars": 30.0,
+   "water": 1.01,
+   "protein": 9.1,
+   "fibre": 10.11
+  }
+ },
+ {
+  "ID": "bls-4-0-s740000",
+  "Name": "Instant hot chocolate powder (for drinking chocolate)",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 5.87,
+   "sugars": 64.954,
+   "water": 1.8,
+   "protein": 7.97,
+   "fibre": 6.57
+  }
+ },
+ {
+  "ID": "bls-4-0-s723000",
+  "Name": "Beverage powder containing cocoa",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 2.36,
+   "sugars": 78.422,
+   "water": 2.62,
+   "protein": 5.2,
+   "fibre": 6.57
+  }
+ },
+ {
+  "ID": "bls-4-0-s672000",
+  "Name": "Chocolate decorations",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 28.36,
+   "sugars": 55.354,
+   "water": 0.38,
+   "protein": 5.49,
+   "fibre": 6.57
+  }
+ },
+ {
+  "ID": "bls-4-0-s560000",
+  "Name": "Bittersweet/semisweet chocolate",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 32.26,
+   "sugars": 46.9,
+   "water": 0.82,
+   "protein": 6.62,
+   "fibre": 9.27
+  }
+ },
+ {
+  "ID": "bls-4-0-p550000",
+  "Name": "Coffee/cocoa liqueur, without milk/cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 0.4,
+   "sugars": 46.0,
+   "water": 36.0,
+   "protein": 0.1,
+   "fibre": 0.0
+  }
+ },
+ {
+  "ID": "bls-4-0-s671000",
+  "Name": "Glazing chocolate, bittersweet/semi-sweet ",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 32.26,
+   "sugars": 46.9,
+   "water": 0.82,
+   "protein": 6.62,
+   "fibre": 9.27
+  }
+ },
+ {
+  "ID": "bls-4-0-s580200",
+  "Name": "Chocolate white, filled with coffee",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 32.8,
+   "sugars": 55.65,
+   "water": 1.1,
+   "protein": 6.4,
+   "fibre": 1.0
+  }
+ },
+ {
+  "ID": "bls-4-0-s352000",
+  "Name": "Fondant confectionery covered with bittersweet chocolate",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 6.0,
+   "sugars": 73.0,
+   "water": 12.0,
+   "protein": 1.3,
+   "fibre": 0.93
+  }
+ },
+ {
+  "ID": "bls-4-0-x471353",
+  "Name": "Cold chocolate-milk soup thickened with starch",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 3.52,
+   "sugars": 7.71,
+   "water": 81.2,
+   "protein": 3.72,
+   "fibre": 0.017
+  }
+ },
+ {
+  "ID": "bls-4-0-s571000",
+  "Name": "Dark chocolate filled with caramel",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 37.6,
+   "sugars": 36.7,
+   "water": 1.0,
+   "protein": 8.1,
+   "fibre": 9.0
+  }
+ },
+ {
+  "ID": "bls-4-0-d034000",
+  "Name": "Chocolate rusk",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 20.2,
+   "sugars": 28.4,
+   "water": 3.9,
+   "protein": 9.1,
+   "fibre": 7.84
+  }
+ },
+ {
+  "ID": "bls-4-0-s560600",
+  "Name": "Bittersweet/semisweet chocolate, filled with coconut cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 37.37,
+   "sugars": 46.6,
+   "water": 1.1,
+   "protein": 5.51,
+   "fibre": 6.43
+  }
+ },
+ {
+  "ID": "bls-4-0-s539100",
+  "Name": "Whole milk chocolate filled with caramel",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 30.37,
+   "sugars": 52.6,
+   "water": 3.6,
+   "protein": 4.57,
+   "fibre": 1.76
+  }
+ },
+ {
+  "ID": "bls-4-0-s530700",
+  "Name": "Milk chocolate filled with fruit cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 34.0,
+   "sugars": 56.7,
+   "water": 1.2,
+   "protein": 3.8,
+   "fibre": 1.6
+  }
+ },
+ {
+  "ID": "bls-4-0-s538300",
+  "Name": "Whole milk chocolate filled with fruit-vanilla cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 36.08,
+   "sugars": 52.1,
+   "water": 1.7,
+   "protein": 5.4,
+   "fibre": 1.7
+  }
+ },
+ {
+  "ID": "bls-4-0-s571400",
+  "Name": "Dark chocolate filled with truffles",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 37.77,
+   "sugars": 32.6,
+   "water": 3.0,
+   "protein": 7.12,
+   "fibre": 8.44
+  }
+ },
+ {
+  "ID": "bls-4-0-s538000",
+  "Name": "Milk chocolate with peanuts",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 30.7,
+   "sugars": 50.8,
+   "water": 1.6,
+   "protein": 8.4,
+   "fibre": 3.3
+  }
+ },
+ {
+  "ID": "bls-4-0-s694000",
+  "Name": "Whole milk chocolate covered dried fruits",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 17.8,
+   "sugars": 57.9,
+   "water": 9.1,
+   "protein": 4.5,
+   "fibre": 3.6
+  }
+ },
+ {
+  "ID": "bls-4-0-s570800",
+  "Name": "Dark chocolate filled with peppermint cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 24.8,
+   "sugars": 30.8,
+   "water": 8.7,
+   "protein": 5.46,
+   "fibre": 6.07
+  }
+ },
+ {
+  "ID": "bls-4-0-s358100",
+  "Name": "Chocolate fondant",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 10.6,
+   "sugars": 56.0,
+   "water": 13.0,
+   "protein": 1.8,
+   "fibre": 1.99
+  }
+ },
+ {
+  "ID": "bls-4-0-m2q4220",
+  "Name": "Milk drink 1.5 % fat, with cocoa/chocolate, sweetened, fortified with vitamins",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 1.6,
+   "sugars": 8.34,
+   "water": 84.3,
+   "protein": 3.61,
+   "fibre": 0.386
+  }
+ },
+ {
+  "ID": "bls-4-0-s539000",
+  "Name": "Whole milk chocolate filled with mocha/coffee cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 33.6,
+   "sugars": 50.7,
+   "water": 3.2,
+   "protein": 6.7,
+   "fibre": 1.7
+  }
+ },
+ {
+  "ID": "bls-4-0-y825043",
+  "Name": "Chocolate casserole",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 16.81,
+   "sugars": 18.78,
+   "water": 46.2,
+   "protein": 7.1,
+   "fibre": 1.6
+  }
+ },
+ {
+  "ID": "bls-4-0-s582300",
+  "Name": "Milk chocolate with almond-nougat",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 28.95,
+   "sugars": 55.331,
+   "water": 1.5,
+   "protein": 6.52,
+   "fibre": 3.1
+  }
+ },
+ {
+  "ID": "bls-4-0-s551200",
+  "Name": "Cream chocolate filled with caramel",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 30.99,
+   "sugars": 52.3,
+   "water": 3.7,
+   "protein": 5.03,
+   "fibre": 2.37
+  }
+ },
+ {
+  "ID": "bls-4-0-m206300",
+  "Name": "Milk drink 3.5 % fat, with cocoa/chocolate, sweetened",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 3.5,
+   "sugars": 7.55,
+   "water": 83.2,
+   "protein": 3.7,
+   "fibre": 0.386
+  }
+ },
+ {
+  "ID": "bls-4-0-s539200",
+  "Name": "Whole milk chocolate filled with fruit cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 35.3,
+   "sugars": 46.9,
+   "water": 5.7,
+   "protein": 4.3,
+   "fibre": 1.57
+  }
+ },
+ {
+  "ID": "bls-4-0-s560700",
+  "Name": "Bittersweet/semisweet chocolate, filled with peppermint cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 19.36,
+   "sugars": 41.0,
+   "water": 8.5,
+   "protein": 3.97,
+   "fibre": 5.56
+  }
+ },
+ {
+  "ID": "bls-4-0-s530300",
+  "Name": "Milk chocolate filled with caramel",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 24.0,
+   "sugars": 51.6,
+   "water": 4.8,
+   "protein": 4.5,
+   "fibre": 1.99
+  }
+ },
+ {
+  "ID": "bls-4-0-m206100",
+  "Name": "Milk drink < 1 % fat, with cocoa/chocolate, sweetened",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 0.2,
+   "sugars": 8.561,
+   "water": 86.0,
+   "protein": 3.557,
+   "fibre": 0.371
+  }
+ },
+ {
+  "ID": "bls-4-0-s141000",
+  "Name": "Chocolate-nut cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 43.397,
+   "sugars": 34.778,
+   "water": 1.9,
+   "protein": 10.686,
+   "fibre": 2.586
+  }
+ },
+ {
+  "ID": "bls-4-0-s580600",
+  "Name": "Chocolate white, with cornflakes",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 29.98,
+   "sugars": 50.63,
+   "water": 1.5,
+   "protein": 6.26,
+   "fibre": 0.84
+  }
+ },
+ {
+  "ID": "bls-4-0-s538900",
+  "Name": "Whole milk chocolate with alcoholic filling",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 23.5,
+   "sugars": 54.42,
+   "water": 6.2,
+   "protein": 8.5,
+   "fibre": 1.69
+  }
+ },
+ {
+  "ID": "bls-4-0-m2q8320",
+  "Name": "Milk drink 3.5 % fat, with cocoa/chocolate, sweetened, fortified with vitamins",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 3.5,
+   "sugars": 7.55,
+   "water": 83.2,
+   "protein": 3.7,
+   "fibre": 0.386
+  }
+ },
+ {
+  "ID": "bls-4-0-s580300",
+  "Name": "Chocolate white, filled with coconut chips",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 36.06,
+   "sugars": 52.643,
+   "water": 1.2,
+   "protein": 6.28,
+   "fibre": 1.73
+  }
+ },
+ {
+  "ID": "bls-4-0-s538800",
+  "Name": "Whole milk chocolate filled with coconut cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 38.94,
+   "sugars": 49.1,
+   "water": 1.1,
+   "protein": 5.36,
+   "fibre": 2.72
+  }
+ },
+ {
+  "ID": "bls-4-0-s537000",
+  "Name": "Whole milk chocolate with almonds",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 38.0,
+   "sugars": 39.44,
+   "water": 1.1,
+   "protein": 10.3,
+   "fibre": 5.3
+  }
+ },
+ {
+  "ID": "bls-4-0-x471443",
+  "Name": "Chocolate-milk soup thickened with starch",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 5.24,
+   "sugars": 10.97,
+   "water": 76.1,
+   "protein": 3.82,
+   "fibre": 0.41
+  }
+ },
+ {
+  "ID": "bls-4-0-s582000",
+  "Name": "Crispy praline with milk chocolate, cornflakes and almond bits",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 24.85,
+   "sugars": 38.5,
+   "water": 2.3,
+   "protein": 7.31,
+   "fibre": 3.8
+  }
+ },
+ {
+  "ID": "bls-4-0-m2a6100",
+  "Name": "Milk drink < 1 % fat, with cocoa/chocolate, sugar and artificial sweeteners",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 0.2,
+   "sugars": 7.116,
+   "water": 88.0,
+   "protein": 3.174,
+   "fibre": 0.356
+  }
+ },
+ {
+  "ID": "bls-4-0-m206200",
+  "Name": "Milk drink 1.5 % fat, with cocoa/chocolate, sweetened",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 1.6,
+   "sugars": 8.34,
+   "water": 84.3,
+   "protein": 3.61,
+   "fibre": 0.386
+  }
+ },
+ {
+  "ID": "bls-4-0-s570900",
+  "Name": "Dark chocolate filled with coffee",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 41.33,
+   "sugars": 30.0,
+   "water": 1.1,
+   "protein": 9.1,
+   "fibre": 10.11
+  }
+ },
+ {
+  "ID": "bls-4-0-p5a5000",
+  "Name": "Coffee/chocolate liqueur, with milk/cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 10.178,
+   "sugars": 18.0,
+   "water": 56.0,
+   "protein": 0.75,
+   "fibre": 0.03153
+  }
+ },
+ {
+  "ID": "bls-4-0-s560500",
+  "Name": "Bittersweet/semisweet chocolate, filled with mocha/coffee",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 31.4,
+   "sugars": 45.6,
+   "water": 1.0,
+   "protein": 7.0,
+   "fibre": 9.6
+  }
+ },
+ {
+  "ID": "bls-4-0-s790000",
+  "Name": "Cocoa mass",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 65.915,
+   "sugars": 0.382,
+   "water": 2.0,
+   "protein": 9.609,
+   "fibre": 11.186
+  }
+ },
+ {
+  "ID": "bls-4-0-s551000",
+  "Name": "Cream chocolate with mocha/coffee",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 35.5,
+   "sugars": 50.285,
+   "water": 1.1,
+   "protein": 7.2,
+   "fibre": 3.7
+  }
+ },
+ {
+  "ID": "bls-4-0-s660000",
+  "Name": "Chocolate sprinkles",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 19.7,
+   "sugars": 66.2,
+   "water": 0.8,
+   "protein": 4.062,
+   "fibre": 4.728
+  }
+ },
+ {
+  "ID": "bls-4-0-s581200",
+  "Name": "Milk chocolate bar filled with caramel cream and roasted hazelnuts",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 24.4,
+   "sugars": 49.9,
+   "water": 6.2,
+   "protein": 4.1,
+   "fibre": 1.9
+  }
+ },
+ {
+  "ID": "bls-4-0-s536000",
+  "Name": "Whole milk chocolate with hazelnuts",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 40.43,
+   "sugars": 42.83,
+   "water": 1.3,
+   "protein": 8.12,
+   "fibre": 3.5
+  }
+ },
+ {
+  "ID": "bls-4-0-s541000",
+  "Name": "Whole milk chocolate with hazelnuts and cornflakes",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 39.0,
+   "sugars": 47.0,
+   "water": 1.3,
+   "protein": 6.5,
+   "fibre": 2.0
+  }
+ },
+ {
+  "ID": "bls-4-0-s538400",
+  "Name": "Whole milk chocolate with raisins and hazelnuts (alcoholic)",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 31.6,
+   "sugars": 49.0,
+   "water": 4.7,
+   "protein": 6.3,
+   "fibre": 3.1
+  }
+ },
+ {
+  "ID": "bls-4-0-s538700",
+  "Name": "Whole milk chocolate with truffle filling (alcoholic)",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 33.94,
+   "sugars": 43.4,
+   "water": 9.4,
+   "protein": 5.77,
+   "fibre": 3.1
+  }
+ },
+ {
+  "ID": "bls-4-0-s570100",
+  "Name": "Dark chocolate filled with marzipan (alcoholic)",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 35.5,
+   "sugars": 33.0,
+   "water": 4.0,
+   "protein": 8.6,
+   "fibre": 8.34
+  }
+ },
+ {
+  "ID": "bls-4-0-s570300",
+  "Name": "Dark chocolate with hazelnuts",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 45.98,
+   "sugars": 24.7,
+   "water": 1.5,
+   "protein": 10.53,
+   "fibre": 9.6
+  }
+ },
+ {
+  "ID": "bls-4-0-s693000",
+  "Name": "Whole milk chocolate covered nuts",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 37.7,
+   "sugars": 45.9,
+   "water": 1.4,
+   "protein": 8.0,
+   "fibre": 3.3
+  }
+ },
+ {
+  "ID": "bls-4-0-s538600",
+  "Name": "Whole milk chocolate with caramel filling (alcoholic)",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 31.33,
+   "sugars": 47.1,
+   "water": 6.7,
+   "protein": 4.78,
+   "fibre": 2.26
+  }
+ },
+ {
+  "ID": "bls-4-0-s581700",
+  "Name": "Caramel-toffee filled with nougat cream, chocolate and hazelnut",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 27.7,
+   "sugars": 47.6,
+   "water": 2.3,
+   "protein": 5.7,
+   "fibre": 3.1
+  }
+ },
+ {
+  "ID": "bls-4-0-s530800",
+  "Name": "Milk chocolate with truffle filling (alcoholic)",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 40.1,
+   "sugars": 43.7,
+   "water": 4.8,
+   "protein": 5.03,
+   "fibre": 2.16
+  }
+ },
+ {
+  "ID": "bls-4-0-s561500",
+  "Name": "Bittersweet/semisweet chocolate, filled with marzipan",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 28.6,
+   "sugars": 41.956,
+   "water": 6.1,
+   "protein": 7.31,
+   "fibre": 7.13
+  }
+ },
+ {
+  "ID": "bls-4-0-s539700",
+  "Name": "Whole milk chocolate with raisins and hazelnuts",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 31.7,
+   "sugars": 49.6,
+   "water": 3.9,
+   "protein": 6.5,
+   "fibre": 3.4
+  }
+ },
+ {
+  "ID": "bls-4-0-y870363",
+  "Name": "Chocolate cream (with gelatine) with rum",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 16.4,
+   "sugars": 17.4,
+   "water": 57.5,
+   "protein": 5.5,
+   "fibre": 0.82
+  }
+ },
+ {
+  "ID": "bls-4-0-s570700",
+  "Name": "Dark chocolate filled with fruit cream",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 34.15,
+   "sugars": 40.0,
+   "water": 5.7,
+   "protein": 6.49,
+   "fibre": 7.5
+  }
+ },
+ {
+  "ID": "bls-4-0-s580700",
+  "Name": "Chocolate white, with hazelnuts",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 41.54,
+   "sugars": 43.043,
+   "water": 1.5,
+   "protein": 8.8,
+   "fibre": 2.4
+  }
+ },
+ {
+  "ID": "bls-4-0-s560400",
+  "Name": "Bittersweet/semisweet chocolate, with hazelnuts",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 40.34,
+   "sugars": 36.2,
+   "water": 1.3,
+   "protein": 9.03,
+   "fibre": 8.9
+  }
+ },
+ {
+  "ID": "bls-4-0-d651500",
+  "Name": "Chocolate printen",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 13.4,
+   "sugars": 43.7,
+   "water": 4.0,
+   "protein": 5.5,
+   "fibre": 3.4
+  }
+ },
+ {
+  "ID": "bls-4-0-s533000",
+  "Name": "Flaky brittle covered with whole milk chocolate",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 16.8,
+   "sugars": 62.9,
+   "water": 12.4,
+   "protein": 3.49,
+   "fibre": 1.52
+  }
+ },
+ {
+  "ID": "bls-4-0-s541600",
+  "Name": "Whole milk chocolate filled with nougat",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 32.9,
+   "sugars": 51.7,
+   "water": 0.9,
+   "protein": 6.94,
+   "fibre": 2.73
+  }
+ },
+ {
+  "ID": "bls-4-0-s535000",
+  "Name": "Milk chocolate filled with nougat",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 30.9,
+   "sugars": 52.4,
+   "water": 1.0,
+   "protein": 7.2,
+   "fibre": 3.16
+  }
+ },
+ {
+  "ID": "bls-4-0-s571300",
+  "Name": "Dark chocolate filled with fruit cream (alcoholic)",
+  "Table": "BLS 4.0",
+  "Holds": {
+   "fat": 32.58,
+   "sugars": 38.4,
+   "water": 8.2,
+   "protein": 6.41,
+   "fibre": 7.5
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f001036",
+  "Name": "Beverage base, drinking chocolate, unfortified",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 4.8,
+   "sugars": 74.3,
+   "water": 2.5,
+   "protein": 5.6,
+   "fibre": 1.5
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002980",
+  "Name": "Cocoa powder",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 15.2,
+   "sugars": 1.5,
+   "water": 4.1,
+   "protein": 22.1,
+   "fibre": 27.7
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f001064",
+  "Name": "Drinking chocolate, made with regular fat cow's milk",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 3.5,
+   "sugars": 10.1,
+   "water": 82.2,
+   "protein": 3.5,
+   "fibre": 0.1
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f005587",
+  "Name": "Milk, cow, fluid, flavoured, chocolate, reduced fat",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 1.9,
+   "sugars": 8.6,
+   "water": 85.2,
+   "protein": 3.3,
+   "fibre": 0.0
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002916",
+  "Name": "Chocolate, compound, cooking",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 30.3,
+   "sugars": 55.3,
+   "water": 1.4,
+   "protein": 4.0,
+   "fibre": 4.6
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f009837",
+  "Name": "Chocolate, dark, no added sugar",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 38.3,
+   "sugars": 0.5,
+   "water": 0.2,
+   "protein": 6.9,
+   "fibre": 9.9
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002921",
+  "Name": "Chocolate, dark, high cocoa solids",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 30.3,
+   "sugars": 52.0,
+   "water": 0.6,
+   "protein": 3.9,
+   "fibre": 1.2
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002929",
+  "Name": "Chocolate, milk",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 30.6,
+   "sugars": 54.6,
+   "water": 1.2,
+   "protein": 7.6,
+   "fibre": 2.3
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002934",
+  "Name": "Chocolate, milk, fondant or caramel filled",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 24.7,
+   "sugars": 53.6,
+   "water": 4.2,
+   "protein": 6.0,
+   "fibre": 2.0
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002937",
+  "Name": "Chocolate, milk, with dried fruit & nuts",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 28.0,
+   "sugars": 53.4,
+   "water": 3.5,
+   "protein": 7.8,
+   "fibre": 2.9
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002939",
+  "Name": "Chocolate, milk, with nuts",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 39.5,
+   "sugars": 39.6,
+   "water": 2.2,
+   "protein": 9.9,
+   "fibre": 4.7
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002946",
+  "Name": "Chocolate, white",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 34.5,
+   "sugars": 54.6,
+   "water": 1.4,
+   "protein": 7.1,
+   "fibre": 0.2
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f008777",
+  "Name": "Spread, hazelnut & chocolate flavoured",
+  "Table": "Australia AFCD 3",
+  "Holds": {
+   "fat": 30.3,
+   "sugars": 57.2,
+   "water": 1.0,
+   "protein": 6.8,
+   "fibre": 3.7
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-649",
+  "Name": "Caramel bars and sweets, chocolate covered",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 23.6,
+   "sugars": 56.0,
+   "water": 4.8,
+   "protein": 4.2,
+   "fibre": 0.7
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-687",
+  "Name": "Chocolate nut spread",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 33.0,
+   "sugars": 59.7,
+   "protein": 6.2,
+   "fibre": 3.0
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-659",
+  "Name": "Chocolate spread",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 37.7,
+   "sugars": 59.4,
+   "water": 1.0,
+   "protein": 3.3,
+   "fibre": 2.0
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-650",
+  "Name": "Chocolate, dark, with crème or mint fondant centres",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 16.3,
+   "sugars": 62.9,
+   "water": 5.4,
+   "protein": 3.7,
+   "fibre": 4.7
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-690",
+  "Name": "Chocolate, fancy and filled",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 21.3,
+   "sugars": 60.0,
+   "water": 6.1,
+   "protein": 4.9
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-648",
+  "Name": "Chocolate, milk",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 31.1,
+   "sugars": 56.0,
+   "water": 1.6,
+   "protein": 7.3,
+   "fibre": 2.3
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-491",
+  "Name": "Chocolate, plain",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 28.0,
+   "sugars": 62.6,
+   "water": 0.6,
+   "protein": 5.0
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-091",
+  "Name": "Chocolate, white",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 30.9,
+   "sugars": 58.3,
+   "water": 0.6,
+   "protein": 8.0
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-12-563",
+  "Name": "Cocoa powder, made up with semi-skimmed milk",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 2.0,
+   "sugars": 6.5,
+   "water": 86.2,
+   "protein": 3.7
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-12-564",
+  "Name": "Cocoa powder, made up with skimmed milk",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 0.6,
+   "sugars": 6.5,
+   "water": 87.4,
+   "protein": 3.7
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-12-565",
+  "Name": "Cocoa powder, made up with whole milk",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 3.9,
+   "sugars": 6.3,
+   "water": 84.4,
+   "protein": 3.6
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-790",
+  "Name": "Drinking chocolate powder, made up with semi-skimmed milk",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 2.0,
+   "sugars": 10.7,
+   "water": 82.2,
+   "protein": 3.7
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-791",
+  "Name": "Drinking chocolate powder, made up with skimmed milk",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 0.7,
+   "sugars": 10.8,
+   "water": 83.4,
+   "protein": 3.7
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-792",
+  "Name": "Drinking chocolate powder, made up with whole milk",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 3.8,
+   "sugars": 10.6,
+   "water": 80.5,
+   "protein": 3.6
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-498",
+  "Name": "Drinking chocolate, powder",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 5.8,
+   "sugars": 77.7,
+   "water": 2.1,
+   "protein": 6.4
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-17-499",
+  "Name": "Drinking chocolate, powder, reduced fat",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 2.3,
+   "sugars": 82.1,
+   "water": 2.0,
+   "protein": 6.4
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-11-1128",
+  "Name": "Flapjacks, retail, chocolate covered",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 23.5,
+   "sugars": 31.3,
+   "water": 8.7,
+   "protein": 5.3,
+   "fibre": 5.0
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-12-535",
+  "Name": "Milk, flavoured, pasteurised, chocolate",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 1.5,
+   "sugars": 11.0,
+   "water": 82.8,
+   "protein": 3.6,
+   "fibre": 0.0
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-12-475",
+  "Name": "Pavlova, toffee/chocolate, no fruit",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 19.7,
+   "sugars": 45.3,
+   "water": 26.0,
+   "protein": 3.8,
+   "fibre": 1.1
+  }
+ },
+ {
+  "ID": "uk-cofid-2021-14-894",
+  "Name": "Peanuts, raisins and chocolate chips",
+  "Table": "UK CoFID 2021",
+  "Holds": {
+   "fat": 25.4,
+   "sugars": 42.0,
+   "water": 7.7,
+   "protein": 12.4
+  }
+ },
+ {
+  "ID": "frida-6-1-330",
+  "Name": "Whipped egg white and sugar with chocolate covering",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 15.0,
+   "sugars": 46.4,
+   "water": 16.05,
+   "protein": 4.2,
+   "fibre": 0.4
+  }
+ },
+ {
+  "ID": "frida-6-1-393",
+  "Name": "Nut paste with cacao, spreads",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 29.6,
+   "sugars": 57.3,
+   "water": 1.4,
+   "protein": 7.0,
+   "fibre": 4.9
+  }
+ },
+ {
+  "ID": "frida-6-1-675",
+  "Name": "Chocolate, milk",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 31.6733333333333,
+   "sugars": 59.5,
+   "water": 1.3,
+   "protein": 7.1,
+   "fibre": 0.4
+  }
+ },
+ {
+  "ID": "frida-6-1-748",
+  "Name": "Marzipanproduct, chocolatecover, average values",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 29.5,
+   "sugars": 49.8,
+   "water": 3.0,
+   "protein": 4.9,
+   "fibre": 2.5
+  }
+ },
+ {
+  "ID": "frida-6-1-804",
+  "Name": "Chocolate, milk, with nuts",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 37.5,
+   "sugars": 40.0,
+   "water": 1.3,
+   "protein": 8.8,
+   "fibre": 1.7
+  }
+ },
+ {
+  "ID": "frida-6-1-1022",
+  "Name": "Chocolate, bitter",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 31.768,
+   "sugars": 54.3,
+   "water": 0.7,
+   "protein": 5.71666666666667,
+   "fibre": 0.9
+  }
+ },
+ {
+  "ID": "frida-6-1-1079",
+  "Name": "Cocoa, instant, med milk, powder",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 3.4,
+   "sugars": 70.3,
+   "water": 3.6,
+   "protein": 5.5,
+   "fibre": 0.5
+  }
+ },
+ {
+  "ID": "frida-6-1-1092",
+  "Name": "Chocolate, plain, couverture",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 34.2633333333333,
+   "sugars": 54.3,
+   "water": 0.7,
+   "protein": 5.71666666666667,
+   "fibre": 0.9
+  }
+ },
+ {
+  "ID": "frida-6-1-1107",
+  "Name": "Milk, skimmed, with chocolate",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 0.491891891891892,
+   "sugars": 9.3,
+   "water": 84.96,
+   "protein": 3.53735555555556,
+   "fibre": 0.5
+  }
+ },
+ {
+  "ID": "frida-6-1-1108",
+  "Name": "Milk, skimmed, with chocolate (UHT)",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 0.5,
+   "sugars": 9.26,
+   "water": 84.8,
+   "protein": 3.59832,
+   "fibre": 0.5
+  }
+ },
+ {
+  "ID": "frida-6-1-1189",
+  "Name": "Milk, with chocolate, partly skimmed, 1.5 % fat (UHT)",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 1.7,
+   "sugars": 9.35,
+   "water": 83.8,
+   "protein": 3.59832,
+   "fibre": 0.5
+  }
+ },
+ {
+  "ID": "frida-6-1-1205",
+  "Name": "Milk, with chocolate, partly skimmed, 1.5 % fat",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 1.76540540540541,
+   "sugars": 8.77794871794872,
+   "water": 83.8067567567568,
+   "protein": 3.67488,
+   "fibre": 0.5
+  }
+ },
+ {
+  "ID": "frida-6-1-1206",
+  "Name": "Cocoa, instant, without milk, powder",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 3.8,
+   "sugars": 70.3,
+   "water": 1.3,
+   "protein": 5.36666666666667,
+   "fibre": 5.9
+  }
+ },
+ {
+  "ID": "frida-6-1-1256",
+  "Name": "Cocoa, powder",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 21.9,
+   "sugars": 0.0,
+   "water": 5.1,
+   "protein": 21.7,
+   "fibre": 24.0
+  }
+ },
+ {
+  "ID": "frida-6-1-1364",
+  "Name": "Oil, cocoa butter",
+  "Table": "Frida 6.1",
+  "Holds": {
+   "fat": 100.0,
+   "sugars": 0.0,
+   "water": 0.0,
+   "protein": 0.0,
+   "fibre": 0.0
+  }
+ }
+]

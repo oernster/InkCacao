@@ -1,0 +1,3712 @@
+{
+ "Runs": [
+  {
+   "ID": "a-ps1d1d3",
+   "Study": "PMC11354155",
+   "Name": "Run A, PS1D1d3",
+   "Days": 3,
+   "Stored": 1,
+   "Depulped": "a part",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 29.2,
+     "Printed": "29.2",
+     "Spread": 1.5
+    },
+    {
+     "At": 1.0,
+     "Value": 33.2,
+     "Printed": "33.2",
+     "Spread": 1.6
+    },
+    {
+     "At": 2.0,
+     "Value": 37.6,
+     "Printed": "37.6",
+     "Spread": 4.1
+    },
+    {
+     "At": 3.0,
+     "Value": 39.4,
+     "Printed": "39.4",
+     "Spread": 5.4
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.57,
+     "Printed": "6.57",
+     "Spread": 0.03
+    },
+    {
+     "At": 1.0,
+     "Value": 6.44,
+     "Printed": "6.44",
+     "Spread": 0.03
+    },
+    {
+     "At": 2.0,
+     "Value": 6.33,
+     "Printed": "6.33",
+     "Spread": 0.05
+    },
+    {
+     "At": 3.0,
+     "Value": 6.1,
+     "Printed": "6.10",
+     "Spread": 0.31
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "a-ps1d1d4",
+   "Study": "PMC11354155",
+   "Name": "Run A, PS1D1d4",
+   "Days": 4,
+   "Stored": 1,
+   "Depulped": "a part",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 30.1,
+     "Printed": "30.1",
+     "Spread": 2.1
+    },
+    {
+     "At": 1.0,
+     "Value": 34.3,
+     "Printed": "34.3",
+     "Spread": 1.4
+    },
+    {
+     "At": 2.0,
+     "Value": 39.6,
+     "Printed": "39.6",
+     "Spread": 3.4
+    },
+    {
+     "At": 3.0,
+     "Value": 44.4,
+     "Printed": "44.4",
+     "Spread": 2.2
+    },
+    {
+     "At": 4.0,
+     "Value": 44.0,
+     "Printed": "44.0",
+     "Spread": 0.8
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.57,
+     "Printed": "6.57",
+     "Spread": 0.03
+    },
+    {
+     "At": 1.0,
+     "Value": 6.47,
+     "Printed": "6.47",
+     "Spread": 0.02
+    },
+    {
+     "At": 2.0,
+     "Value": 6.39,
+     "Printed": "6.39",
+     "Spread": 0.03
+    },
+    {
+     "At": 3.0,
+     "Value": 6.09,
+     "Printed": "6.09",
+     "Spread": 0.22
+    },
+    {
+     "At": 4.0,
+     "Value": 5.67,
+     "Printed": "5.67",
+     "Spread": 0.55
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "a-ps1d1d5",
+   "Study": "PMC11354155",
+   "Name": "Run A, PS1D1d5",
+   "Days": 5,
+   "Stored": 1,
+   "Depulped": "a part",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 29.4,
+     "Printed": "29.4",
+     "Spread": 1.8
+    },
+    {
+     "At": 1.0,
+     "Value": 33.3,
+     "Printed": "33.3",
+     "Spread": 1.5
+    },
+    {
+     "At": 2.0,
+     "Value": 37.7,
+     "Printed": "37.7",
+     "Spread": 3.5
+    },
+    {
+     "At": 3.0,
+     "Value": 42.4,
+     "Printed": "42.4",
+     "Spread": 3.0
+    },
+    {
+     "At": 4.0,
+     "Value": 43.7,
+     "Printed": "43.7",
+     "Spread": 2.5
+    },
+    {
+     "At": 5.0,
+     "Value": 43.4,
+     "Printed": "43.4",
+     "Spread": 2.5
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.58,
+     "Printed": "6.58",
+     "Spread": 0.02
+    },
+    {
+     "At": 1.0,
+     "Value": 6.47,
+     "Printed": "6.47",
+     "Spread": 0.05
+    },
+    {
+     "At": 2.0,
+     "Value": 6.35,
+     "Printed": "6.35",
+     "Spread": 0.04
+    },
+    {
+     "At": 3.0,
+     "Value": 6.06,
+     "Printed": "6.06",
+     "Spread": 0.2
+    },
+    {
+     "At": 4.0,
+     "Value": 5.63,
+     "Printed": "5.63",
+     "Spread": 0.5
+    },
+    {
+     "At": 5.0,
+     "Value": 5.02,
+     "Printed": "5.02",
+     "Spread": 0.32
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "a-ps1d0d5",
+   "Study": "PMC11354155",
+   "Name": "Run A, PS1D0d5",
+   "Days": 5,
+   "Stored": 1,
+   "Depulped": "no",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 28.1,
+     "Printed": "28.1",
+     "Spread": 0.5
+    },
+    {
+     "At": 1.0,
+     "Value": 32.3,
+     "Printed": "32.3",
+     "Spread": 0.8
+    },
+    {
+     "At": 2.0,
+     "Value": 36.5,
+     "Printed": "36.5",
+     "Spread": 3.1
+    },
+    {
+     "At": 3.0,
+     "Value": 43.4,
+     "Printed": "43.4",
+     "Spread": 2.4
+    },
+    {
+     "At": 4.0,
+     "Value": 45.6,
+     "Printed": "45.6",
+     "Spread": 1.3
+    },
+    {
+     "At": 5.0,
+     "Value": 44.6,
+     "Printed": "44.6",
+     "Spread": 1.5
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.43,
+     "Printed": "6.43",
+     "Spread": 0.19
+    },
+    {
+     "At": 1.0,
+     "Value": 6.48,
+     "Printed": "6.48",
+     "Spread": 0.03
+    },
+    {
+     "At": 2.0,
+     "Value": 6.48,
+     "Printed": "6.48",
+     "Spread": 0.04
+    },
+    {
+     "At": 3.0,
+     "Value": 5.72,
+     "Printed": "5.72",
+     "Spread": 0.47
+    },
+    {
+     "At": 4.0,
+     "Value": 5.15,
+     "Printed": "5.15",
+     "Spread": 0.29
+    },
+    {
+     "At": 5.0,
+     "Value": 4.78,
+     "Printed": "4.78",
+     "Spread": 0.26
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "b-ps1d0d6",
+   "Study": "PMC11354155",
+   "Name": "Run B, PS1D0d6",
+   "Days": 6,
+   "Stored": 1,
+   "Depulped": "no",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 28.0,
+     "Printed": "28.0",
+     "Spread": 2.7
+    },
+    {
+     "At": 1.0,
+     "Value": 33.2,
+     "Printed": "33.2",
+     "Spread": 1.5
+    },
+    {
+     "At": 2.0,
+     "Value": 37.1,
+     "Printed": "37.1",
+     "Spread": 1.7
+    },
+    {
+     "At": 3.0,
+     "Value": 42.8,
+     "Printed": "42.8",
+     "Spread": 2.3
+    },
+    {
+     "At": 4.0,
+     "Value": 46.2,
+     "Printed": "46.2",
+     "Spread": 1.8
+    },
+    {
+     "At": 5.0,
+     "Value": 47.2,
+     "Printed": "47.2",
+     "Spread": 1.1
+    },
+    {
+     "At": 6.0,
+     "Value": 44.5,
+     "Printed": "44.5",
+     "Spread": 0.6
+    },
+    {
+     "At": 7.0,
+     "Value": 44.4,
+     "Printed": "44.4",
+     "Spread": 0.3
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.51,
+     "Printed": "6.51",
+     "Spread": 0.02
+    },
+    {
+     "At": 1.0,
+     "Value": 6.47,
+     "Printed": "6.47",
+     "Spread": 0.02
+    },
+    {
+     "At": 2.0,
+     "Value": 6.46,
+     "Printed": "6.46",
+     "Spread": 0.03
+    },
+    {
+     "At": 3.0,
+     "Value": 6.07,
+     "Printed": "6.07",
+     "Spread": 0.21
+    },
+    {
+     "At": 4.0,
+     "Value": 5.21,
+     "Printed": "5.21",
+     "Spread": 0.24
+    },
+    {
+     "At": 5.0,
+     "Value": 4.62,
+     "Printed": "4.62",
+     "Spread": 0.02
+    },
+    {
+     "At": 6.0,
+     "Value": 4.56,
+     "Printed": "4.56",
+     "Spread": 0.04
+    },
+    {
+     "At": 7.0,
+     "Value": 4.62,
+     "Printed": "4.62",
+     "Spread": 0.0
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "b-ps1d1d6",
+   "Study": "PMC11354155",
+   "Name": "Run B, PS1D1d6",
+   "Days": 6,
+   "Stored": 1,
+   "Depulped": "a part",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 29.3,
+     "Printed": "29.3",
+     "Spread": 3.0
+    },
+    {
+     "At": 1.0,
+     "Value": 35.0,
+     "Printed": "35.0",
+     "Spread": 1.1
+    },
+    {
+     "At": 2.0,
+     "Value": 39.0,
+     "Printed": "39.0",
+     "Spread": 2.7
+    },
+    {
+     "At": 3.0,
+     "Value": 43.9,
+     "Printed": "43.9",
+     "Spread": 2.5
+    },
+    {
+     "At": 4.0,
+     "Value": 45.0,
+     "Printed": "45.0",
+     "Spread": 3.2
+    },
+    {
+     "At": 5.0,
+     "Value": 46.3,
+     "Printed": "46.3",
+     "Spread": 2.6
+    },
+    {
+     "At": 6.0,
+     "Value": 43.9,
+     "Printed": "43.9",
+     "Spread": 0.9
+    },
+    {
+     "At": 7.0,
+     "Value": 43.0,
+     "Printed": "43.0",
+     "Spread": 1.0
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.53,
+     "Printed": "6.53",
+     "Spread": 0.04
+    },
+    {
+     "At": 1.0,
+     "Value": 6.4,
+     "Printed": "6.40",
+     "Spread": 0.03
+    },
+    {
+     "At": 2.0,
+     "Value": 6.21,
+     "Printed": "6.21",
+     "Spread": 0.11
+    },
+    {
+     "At": 3.0,
+     "Value": 5.61,
+     "Printed": "5.61",
+     "Spread": 0.71
+    },
+    {
+     "At": 4.0,
+     "Value": 5.15,
+     "Printed": "5.15",
+     "Spread": 0.62
+    },
+    {
+     "At": 5.0,
+     "Value": 4.64,
+     "Printed": "4.64",
+     "Spread": 0.13
+    },
+    {
+     "At": 6.0,
+     "Value": 4.63,
+     "Printed": "4.63",
+     "Spread": 0.11
+    },
+    {
+     "At": 7.0,
+     "Value": 4.7,
+     "Printed": "4.70",
+     "Spread": 0.15
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "b-ps3d0d6",
+   "Study": "PMC11354155",
+   "Name": "Run B, PS3D0d6",
+   "Days": 6,
+   "Stored": 3,
+   "Depulped": "no",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 30.3,
+     "Printed": "30.3",
+     "Spread": 3.3
+    },
+    {
+     "At": 1.0,
+     "Value": 35.7,
+     "Printed": "35.7",
+     "Spread": 1.5
+    },
+    {
+     "At": 2.0,
+     "Value": 40.7,
+     "Printed": "40.7",
+     "Spread": 2.8
+    },
+    {
+     "At": 3.0,
+     "Value": 45.5,
+     "Printed": "45.5",
+     "Spread": 1.6
+    },
+    {
+     "At": 4.0,
+     "Value": 48.4,
+     "Printed": "48.4",
+     "Spread": 1.0
+    },
+    {
+     "At": 5.0,
+     "Value": 48.6,
+     "Printed": "48.6",
+     "Spread": 0.9
+    },
+    {
+     "At": 6.0,
+     "Value": 44.8,
+     "Printed": "44.8",
+     "Spread": 0.7
+    },
+    {
+     "At": 7.0,
+     "Value": 43.9,
+     "Printed": "43.9",
+     "Spread": 1.8
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.54,
+     "Printed": "6.54",
+     "Spread": 0.03
+    },
+    {
+     "At": 1.0,
+     "Value": 6.36,
+     "Printed": "6.36",
+     "Spread": 0.07
+    },
+    {
+     "At": 2.0,
+     "Value": 6.23,
+     "Printed": "6.23",
+     "Spread": 0.15
+    },
+    {
+     "At": 3.0,
+     "Value": 5.1,
+     "Printed": "5.10",
+     "Spread": 0.29
+    },
+    {
+     "At": 4.0,
+     "Value": 4.75,
+     "Printed": "4.75",
+     "Spread": 0.22
+    },
+    {
+     "At": 5.0,
+     "Value": 4.55,
+     "Printed": "4.55",
+     "Spread": 0.07
+    },
+    {
+     "At": 6.0,
+     "Value": 4.54,
+     "Printed": "4.54",
+     "Spread": 0.05
+    },
+    {
+     "At": 7.0,
+     "Value": 4.63,
+     "Printed": "4.63",
+     "Spread": 0.22
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "b-ps3d1d6",
+   "Study": "PMC11354155",
+   "Name": "Run B, PS3D1d6",
+   "Days": 6,
+   "Stored": 3,
+   "Depulped": "a part",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 31.5,
+     "Printed": "31.5",
+     "Spread": 1.3
+    },
+    {
+     "At": 1.0,
+     "Value": 35.8,
+     "Printed": "35.8",
+     "Spread": 1.7
+    },
+    {
+     "At": 2.0,
+     "Value": 42.0,
+     "Printed": "42.0",
+     "Spread": 3.1
+    },
+    {
+     "At": 3.0,
+     "Value": 44.7,
+     "Printed": "44.7",
+     "Spread": 3.0
+    },
+    {
+     "At": 4.0,
+     "Value": 46.4,
+     "Printed": "46.4",
+     "Spread": 1.4
+    },
+    {
+     "At": 5.0,
+     "Value": 47.0,
+     "Printed": "47.0",
+     "Spread": 1.2
+    },
+    {
+     "At": 6.0,
+     "Value": 44.3,
+     "Printed": "44.3",
+     "Spread": 1.3
+    },
+    {
+     "At": 7.0,
+     "Value": 43.5,
+     "Printed": "43.5",
+     "Spread": 2.5
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.59,
+     "Printed": "6.59",
+     "Spread": 0.02
+    },
+    {
+     "At": 1.0,
+     "Value": 6.33,
+     "Printed": "6.33",
+     "Spread": 0.1
+    },
+    {
+     "At": 2.0,
+     "Value": 5.75,
+     "Printed": "5.75",
+     "Spread": 0.58
+    },
+    {
+     "At": 3.0,
+     "Value": 5.16,
+     "Printed": "5.16",
+     "Spread": 0.63
+    },
+    {
+     "At": 4.0,
+     "Value": 4.87,
+     "Printed": "4.87",
+     "Spread": 0.39
+    },
+    {
+     "At": 5.0,
+     "Value": 4.68,
+     "Printed": "4.68",
+     "Spread": 0.1
+    },
+    {
+     "At": 6.0,
+     "Value": 4.73,
+     "Printed": "4.73",
+     "Spread": 0.19
+    },
+    {
+     "At": 7.0,
+     "Value": 4.69,
+     "Printed": "4.69",
+     "Spread": 0.03
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "c-ps1d0d5",
+   "Study": "PMC11354155",
+   "Name": "Run C, PS1D0d5",
+   "Days": 5,
+   "Stored": 1,
+   "Depulped": "no",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 30.7,
+     "Printed": "30.7",
+     "Spread": 1.9
+    },
+    {
+     "At": 1.0,
+     "Value": 35.0,
+     "Printed": "35.0",
+     "Spread": 2.5
+    },
+    {
+     "At": 2.0,
+     "Value": 44.8,
+     "Printed": "44.8",
+     "Spread": 2.8
+    },
+    {
+     "At": 3.0,
+     "Value": 45.5,
+     "Printed": "45.5",
+     "Spread": 1.6
+    },
+    {
+     "At": 4.0,
+     "Value": 48.6,
+     "Printed": "48.6",
+     "Spread": 1.3
+    },
+    {
+     "At": 5.0,
+     "Value": 46.3,
+     "Printed": "46.3",
+     "Spread": 2.0
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.44,
+     "Printed": "6.44",
+     "Spread": 0.02
+    },
+    {
+     "At": 1.0,
+     "Value": 6.36,
+     "Printed": "6.36",
+     "Spread": 0.09
+    },
+    {
+     "At": 2.0,
+     "Value": 6.08,
+     "Printed": "6.08",
+     "Spread": 0.03
+    },
+    {
+     "At": 3.0,
+     "Value": 4.84,
+     "Printed": "4.84",
+     "Spread": 0.1
+    },
+    {
+     "At": 4.0,
+     "Value": 4.75,
+     "Printed": "4.75",
+     "Spread": 0.07
+    },
+    {
+     "At": 5.0,
+     "Value": 4.83,
+     "Printed": "4.83",
+     "Spread": 0.16
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "c-ps1d1d5",
+   "Study": "PMC11354155",
+   "Name": "Run C, PS1D1d5",
+   "Days": 5,
+   "Stored": 1,
+   "Depulped": "a part",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 32.2,
+     "Printed": "32.2",
+     "Spread": 2.7
+    },
+    {
+     "At": 1.0,
+     "Value": 38.0,
+     "Printed": "38.0",
+     "Spread": 2.5
+    },
+    {
+     "At": 2.0,
+     "Value": 46.5,
+     "Printed": "46.5",
+     "Spread": 2.2
+    },
+    {
+     "At": 3.0,
+     "Value": 46.1,
+     "Printed": "46.1",
+     "Spread": 1.5
+    },
+    {
+     "At": 4.0,
+     "Value": 48.5,
+     "Printed": "48.5",
+     "Spread": 1.2
+    },
+    {
+     "At": 5.0,
+     "Value": 47.0,
+     "Printed": "47.0",
+     "Spread": 1.6
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.46,
+     "Printed": "6.46",
+     "Spread": 0.06
+    },
+    {
+     "At": 1.0,
+     "Value": 6.27,
+     "Printed": "6.27",
+     "Spread": 0.07
+    },
+    {
+     "At": 2.0,
+     "Value": 5.73,
+     "Printed": "5.73",
+     "Spread": 0.31
+    },
+    {
+     "At": 3.0,
+     "Value": 4.8,
+     "Printed": "4.80",
+     "Spread": 0.13
+    },
+    {
+     "At": 4.0,
+     "Value": 4.78,
+     "Printed": "4.78",
+     "Spread": 0.13
+    },
+    {
+     "At": 5.0,
+     "Value": 4.96,
+     "Printed": "4.96",
+     "Spread": 0.16
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "c-ps1d0d7",
+   "Study": "PMC11354155",
+   "Name": "Run C, PS1D0d7",
+   "Days": 7,
+   "Stored": 1,
+   "Depulped": "no",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 31.0,
+     "Printed": "31.0",
+     "Spread": 1.3
+    },
+    {
+     "At": 1.0,
+     "Value": 35.3,
+     "Printed": "35.3",
+     "Spread": 1.9
+    },
+    {
+     "At": 2.0,
+     "Value": 44.9,
+     "Printed": "44.9",
+     "Spread": 2.4
+    },
+    {
+     "At": 3.0,
+     "Value": 45.3,
+     "Printed": "45.3",
+     "Spread": 1.6
+    },
+    {
+     "At": 4.0,
+     "Value": 48.7,
+     "Printed": "48.7",
+     "Spread": 0.9
+    },
+    {
+     "At": 5.0,
+     "Value": 46.9,
+     "Printed": "46.9",
+     "Spread": 1.2
+    },
+    {
+     "At": 6.0,
+     "Value": 47.8,
+     "Printed": "47.8",
+     "Spread": 2.1
+    },
+    {
+     "At": 7.0,
+     "Value": 46.2,
+     "Printed": "46.2",
+     "Spread": 2.6
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.38,
+     "Printed": "6.38",
+     "Spread": 0.03
+    },
+    {
+     "At": 1.0,
+     "Value": 6.3,
+     "Printed": "6.30",
+     "Spread": 0.08
+    },
+    {
+     "At": 2.0,
+     "Value": 6.02,
+     "Printed": "6.02",
+     "Spread": 0.09
+    },
+    {
+     "At": 3.0,
+     "Value": 4.83,
+     "Printed": "4.83",
+     "Spread": 0.07
+    },
+    {
+     "At": 4.0,
+     "Value": 4.71,
+     "Printed": "4.71",
+     "Spread": 0.2
+    },
+    {
+     "At": 5.0,
+     "Value": 4.88,
+     "Printed": "4.88",
+     "Spread": 0.3
+    },
+    {
+     "At": 6.0,
+     "Value": 4.89,
+     "Printed": "4.89",
+     "Spread": 0.16
+    },
+    {
+     "At": 7.0,
+     "Value": 5.14,
+     "Printed": "5.14",
+     "Spread": 0.49
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "c-ps1d1d7",
+   "Study": "PMC11354155",
+   "Name": "Run C, PS1D1d7",
+   "Days": 7,
+   "Stored": 1,
+   "Depulped": "a part",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 32.5,
+     "Printed": "32.5",
+     "Spread": 2.3
+    },
+    {
+     "At": 1.0,
+     "Value": 38.3,
+     "Printed": "38.3",
+     "Spread": 3.0
+    },
+    {
+     "At": 2.0,
+     "Value": 46.3,
+     "Printed": "46.3",
+     "Spread": 1.5
+    },
+    {
+     "At": 3.0,
+     "Value": 45.7,
+     "Printed": "45.7",
+     "Spread": 1.0
+    },
+    {
+     "At": 4.0,
+     "Value": 48.0,
+     "Printed": "48.0",
+     "Spread": 0.8
+    },
+    {
+     "At": 5.0,
+     "Value": 47.2,
+     "Printed": "47.2",
+     "Spread": 0.7
+    },
+    {
+     "At": 6.0,
+     "Value": 46.9,
+     "Printed": "46.9",
+     "Spread": 1.8
+    },
+    {
+     "At": 7.0,
+     "Value": 46.0,
+     "Printed": "46.0",
+     "Spread": 2.2
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.44,
+     "Printed": "6.44",
+     "Spread": 0.07
+    },
+    {
+     "At": 1.0,
+     "Value": 6.27,
+     "Printed": "6.27",
+     "Spread": 0.06
+    },
+    {
+     "At": 2.0,
+     "Value": 5.71,
+     "Printed": "5.71",
+     "Spread": 0.36
+    },
+    {
+     "At": 3.0,
+     "Value": 4.92,
+     "Printed": "4.92",
+     "Spread": 0.19
+    },
+    {
+     "At": 4.0,
+     "Value": 4.86,
+     "Printed": "4.86",
+     "Spread": 0.04
+    },
+    {
+     "At": 5.0,
+     "Value": 4.93,
+     "Printed": "4.93",
+     "Spread": 0.22
+    },
+    {
+     "At": 6.0,
+     "Value": 4.93,
+     "Printed": "4.93",
+     "Spread": 0.07
+    },
+    {
+     "At": 7.0,
+     "Value": 5.33,
+     "Printed": "5.33",
+     "Spread": 0.23
+    }
+   ],
+   "Of": "pH inside the bean; lower is more acid"
+  },
+  {
+   "ID": "boxes-all-beans-with-their-pulp",
+   "Study": "PMC13565043",
+   "Name": "Boxes, all beans with their pulp",
+   "Days": 6,
+   "Stored": 0,
+   "Depulped": "no",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 30.5,
+     "Printed": "30.5",
+     "Spread": 0.26
+    },
+    {
+     "At": 2.0,
+     "Value": 38.2,
+     "Printed": "38.2",
+     "Spread": 0.06
+    },
+    {
+     "At": 4.0,
+     "Value": 46.8,
+     "Printed": "46.8",
+     "Spread": 0.95
+    },
+    {
+     "At": 6.0,
+     "Value": 44.8,
+     "Printed": "44.8",
+     "Spread": 1.37
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.71,
+     "Printed": "6.71",
+     "Spread": 0.03
+    },
+    {
+     "At": 2.0,
+     "Value": 5.31,
+     "Printed": "5.31",
+     "Spread": 0.03
+    },
+    {
+     "At": 4.0,
+     "Value": 4.34,
+     "Printed": "4.34",
+     "Spread": 0.01
+    },
+    {
+     "At": 6.0,
+     "Value": 4.28,
+     "Printed": "4.28",
+     "Spread": 0.02
+    }
+   ],
+   "Of": "pH; lower is more acid"
+  },
+  {
+   "ID": "boxes-a-quarter-of-the-beans-depulped",
+   "Study": "PMC13565043",
+   "Name": "Boxes, a quarter of the beans depulped",
+   "Days": 6,
+   "Stored": 0,
+   "Depulped": "from a quarter of the beans",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 31.3,
+     "Printed": "31.3",
+     "Spread": 0.85
+    },
+    {
+     "At": 2.0,
+     "Value": 37.7,
+     "Printed": "37.7",
+     "Spread": 1.94
+    },
+    {
+     "At": 4.0,
+     "Value": 44.8,
+     "Printed": "44.8",
+     "Spread": 2.11
+    },
+    {
+     "At": 6.0,
+     "Value": 46.1,
+     "Printed": "46.1",
+     "Spread": 0.91
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.87,
+     "Printed": "6.87",
+     "Spread": 0.03
+    },
+    {
+     "At": 2.0,
+     "Value": 5.31,
+     "Printed": "5.31",
+     "Spread": 0.03
+    },
+    {
+     "At": 4.0,
+     "Value": 4.53,
+     "Printed": "4.53",
+     "Spread": 0.01
+    },
+    {
+     "At": 6.0,
+     "Value": 4.25,
+     "Printed": "4.25",
+     "Spread": 0.02
+    }
+   ],
+   "Of": "pH; lower is more acid"
+  },
+  {
+   "ID": "boxes-half-of-the-beans-depulped",
+   "Study": "PMC13565043",
+   "Name": "Boxes, half of the beans depulped",
+   "Days": 6,
+   "Stored": 0,
+   "Depulped": "from half of the beans",
+   "Warmth": [
+    {
+     "At": 0.0,
+     "Value": 31.9,
+     "Printed": "31.9",
+     "Spread": 0.31
+    },
+    {
+     "At": 2.0,
+     "Value": 42.8,
+     "Printed": "42.8",
+     "Spread": 0.7
+    },
+    {
+     "At": 4.0,
+     "Value": 45.5,
+     "Printed": "45.5",
+     "Spread": 0.6
+    },
+    {
+     "At": 6.0,
+     "Value": 43.7,
+     "Printed": "43.7",
+     "Spread": 1.01
+    }
+   ],
+   "Acid": [
+    {
+     "At": 0.0,
+     "Value": 6.65,
+     "Printed": "6.65",
+     "Spread": 0.04
+    },
+    {
+     "At": 2.0,
+     "Value": 4.91,
+     "Printed": "4.91",
+     "Spread": 0.02
+    },
+    {
+     "At": 4.0,
+     "Value": 4.53,
+     "Printed": "4.53",
+     "Spread": 0.02
+    },
+    {
+     "At": 6.0,
+     "Value": 4.47,
+     "Printed": "4.47",
+     "Spread": 0.03
+    }
+   ],
+   "Of": "pH; lower is more acid"
+  }
+ ],
+ "Flow": [
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 36,
+   "Rising": true,
+   "Bingham": [
+    22.27,
+    1.572
+   ],
+   "Casson": [
+    5.865,
+    1.276
+   ],
+   "Herschel": [
+    0.87,
+    4.688,
+    0.8185
+   ]
+  },
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 38,
+   "Rising": true,
+   "Bingham": [
+    23.21,
+    1.456
+   ],
+   "Casson": [
+    6.704,
+    1.168
+   ],
+   "Herschel": [
+    3.002,
+    4.415,
+    0.8158
+   ]
+  },
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 40,
+   "Rising": true,
+   "Bingham": [
+    19.79,
+    1.36
+   ],
+   "Casson": [
+    5.355,
+    1.115
+   ],
+   "Herschel": [
+    4.306,
+    3.498,
+    0.8429
+   ]
+  },
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 42,
+   "Rising": true,
+   "Bingham": [
+    18.22,
+    1.291
+   ],
+   "Casson": [
+    4.886,
+    1.068
+   ],
+   "Herschel": [
+    4.684,
+    3.122,
+    0.8531
+   ]
+  },
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 44,
+   "Rising": true,
+   "Bingham": [
+    18.62,
+    1.225
+   ],
+   "Casson": [
+    5.297,
+    1.006
+   ],
+   "Herschel": [
+    5.82,
+    2.951,
+    0.8537
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 36,
+   "Rising": true,
+   "Bingham": [
+    32.92,
+    1.462
+   ],
+   "Casson": [
+    9.959,
+    1.133
+   ],
+   "Herschel": [
+    22.28,
+    2.788,
+    0.8925
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 38,
+   "Rising": true,
+   "Bingham": [
+    31.68,
+    1.389
+   ],
+   "Casson": [
+    10.05,
+    1.075
+   ],
+   "Herschel": [
+    20.48,
+    2.814,
+    0.8825
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 40,
+   "Rising": true,
+   "Bingham": [
+    27.73,
+    1.257
+   ],
+   "Casson": [
+    8.695,
+    0.989
+   ],
+   "Herschel": [
+    20.29,
+    2.15,
+    0.9105
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 42,
+   "Rising": true,
+   "Bingham": [
+    22.68,
+    1.035
+   ],
+   "Casson": [
+    7.543,
+    0.827
+   ],
+   "Herschel": [
+    17.96,
+    1.581,
+    0.9293
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 44,
+   "Rising": true,
+   "Bingham": [
+    30.08,
+    1.101
+   ],
+   "Casson": [
+    11.891,
+    0.835
+   ],
+   "Herschel": [
+    20.86,
+    2.284,
+    0.8785
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 36,
+   "Rising": true,
+   "Bingham": [
+    26.29,
+    2.018
+   ],
+   "Casson": [
+    3.724,
+    1.718
+   ],
+   "Herschel": [
+    18.29,
+    2.927,
+    0.938
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 38,
+   "Rising": true,
+   "Bingham": [
+    21.51,
+    1.702
+   ],
+   "Casson": [
+    2.945,
+    1.478
+   ],
+   "Herschel": [
+    18.48,
+    2.026,
+    0.9709
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 40,
+   "Rising": true,
+   "Bingham": [
+    21.26,
+    1.612
+   ],
+   "Casson": [
+    3.277,
+    1.387
+   ],
+   "Herschel": [
+    17.4,
+    2.032,
+    0.9614
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 42,
+   "Rising": true,
+   "Bingham": [
+    24.84,
+    1.486
+   ],
+   "Casson": [
+    5.199,
+    1.233
+   ],
+   "Herschel": [
+    20.59,
+    1.954,
+    0.9544
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 44,
+   "Rising": true,
+   "Bingham": [
+    22.07,
+    1.429
+   ],
+   "Casson": [
+    4.137,
+    1.21
+   ],
+   "Herschel": [
+    19.8,
+    1.67,
+    0.974
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 36,
+   "Rising": true,
+   "Bingham": [
+    22.95,
+    1.802
+   ],
+   "Casson": [
+    3.802,
+    1.528
+   ],
+   "Herschel": [
+    13.17,
+    2.961,
+    0.9173
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 38,
+   "Rising": true,
+   "Bingham": [
+    21.04,
+    1.606
+   ],
+   "Casson": [
+    3.743,
+    1.364
+   ],
+   "Herschel": [
+    13.29,
+    2.509,
+    0.9256
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 40,
+   "Rising": true,
+   "Bingham": [
+    18.43,
+    1.264
+   ],
+   "Casson": [
+    3.937,
+    1.072
+   ],
+   "Herschel": [
+    13.88,
+    1.776,
+    0.9433
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 42,
+   "Rising": true,
+   "Bingham": [
+    24.24,
+    1.472
+   ],
+   "Casson": [
+    6.033,
+    1.199
+   ],
+   "Herschel": [
+    12.67,
+    2.936,
+    0.8851
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 44,
+   "Rising": true,
+   "Bingham": [
+    24.27,
+    1.393
+   ],
+   "Casson": [
+    6.141,
+    1.135
+   ],
+   "Herschel": [
+    15.84,
+    2.41,
+    0.9087
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 36,
+   "Rising": true,
+   "Bingham": [
+    16.07,
+    1.385
+   ],
+   "Casson": [
+    2.709,
+    1.205
+   ],
+   "Herschel": [
+    11.05,
+    1.951,
+    0.9429
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 38,
+   "Rising": true,
+   "Bingham": [
+    14.4,
+    1.258
+   ],
+   "Casson": [
+    2.41,
+    1.104
+   ],
+   "Herschel": [
+    11.32,
+    1.593,
+    0.9606
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 40,
+   "Rising": true,
+   "Bingham": [
+    11.68,
+    1.123
+   ],
+   "Casson": [
+    1.848,
+    1.002
+   ],
+   "Herschel": [
+    9.8,
+    1.323,
+    0.9726
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 42,
+   "Rising": true,
+   "Bingham": [
+    14.21,
+    1.071
+   ],
+   "Casson": [
+    2.944,
+    0.929
+   ],
+   "Herschel": [
+    12.07,
+    1.302,
+    0.9675
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 44,
+   "Rising": true,
+   "Bingham": [
+    16.21,
+    1.02
+   ],
+   "Casson": [
+    3.857,
+    0.868
+   ],
+   "Herschel": [
+    14.98,
+    1.149,
+    0.9801
+   ]
+  },
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 36,
+   "Rising": false,
+   "Bingham": [
+    17.98,
+    1.491
+   ],
+   "Casson": [
+    4.477,
+    1.239
+   ],
+   "Herschel": [
+    0.0,
+    4.071,
+    0.833
+   ]
+  },
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 38,
+   "Rising": false,
+   "Bingham": [
+    19.46,
+    1.406
+   ],
+   "Casson": [
+    4.428,
+    1.175
+   ],
+   "Herschel": [
+    8.258,
+    2.827,
+    0.8837
+   ]
+  },
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 40,
+   "Rising": false,
+   "Bingham": [
+    18.12,
+    1.319
+   ],
+   "Casson": [
+    4.11,
+    1.11
+   ],
+   "Herschel": [
+    8.75,
+    2.48,
+    0.8949
+   ]
+  },
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 42,
+   "Rising": false,
+   "Bingham": [
+    13.43,
+    1.279
+   ],
+   "Casson": [
+    2.882,
+    1.102
+   ],
+   "Herschel": [
+    3.092,
+    2.594,
+    0.8823
+   ]
+  },
+  {
+   "Chocolate": "Extra dark, 100% cocoa",
+   "Celsius": 44,
+   "Rising": false,
+   "Bingham": [
+    15.84,
+    1.201
+   ],
+   "Casson": [
+    3.344,
+    1.029
+   ],
+   "Herschel": [
+    9.894,
+    1.896,
+    0.9238
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 36,
+   "Rising": false,
+   "Bingham": [
+    21.94,
+    1.462
+   ],
+   "Casson": [
+    4.563,
+    1.224
+   ],
+   "Herschel": [
+    15.46,
+    2.21,
+    0.9312
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 38,
+   "Rising": false,
+   "Bingham": [
+    21.26,
+    1.38
+   ],
+   "Casson": [
+    4.801,
+    1.149
+   ],
+   "Herschel": [
+    14.18,
+    2.213,
+    0.9213
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 40,
+   "Rising": false,
+   "Bingham": [
+    15.86,
+    1.276
+   ],
+   "Casson": [
+    3.541,
+    1.086
+   ],
+   "Herschel": [
+    7.97,
+    2.231,
+    0.9069
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 42,
+   "Rising": false,
+   "Bingham": [
+    20.85,
+    1.016
+   ],
+   "Casson": [
+    6.225,
+    0.83
+   ],
+   "Herschel": [
+    18.84,
+    1.232,
+    0.968
+   ]
+  },
+  {
+   "Chocolate": "Dark, 55.5% cocoa",
+   "Celsius": 44,
+   "Rising": false,
+   "Bingham": [
+    18.38,
+    1.098
+   ],
+   "Casson": [
+    4.938,
+    0.913
+   ],
+   "Herschel": [
+    13.54,
+    1.655,
+    0.9316
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 36,
+   "Rising": false,
+   "Bingham": [
+    19.3,
+    1.854
+   ],
+   "Casson": [
+    2.077,
+    1.644
+   ],
+   "Herschel": [
+    16.41,
+    2.161,
+    0.9744
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 38,
+   "Rising": false,
+   "Bingham": [
+    15.28,
+    1.665
+   ],
+   "Casson": [
+    1.309,
+    1.516
+   ],
+   "Herschel": [
+    15.55,
+    1.638,
+    1.003
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 40,
+   "Rising": false,
+   "Bingham": [
+    17.22,
+    1.583
+   ],
+   "Casson": [
+    1.814,
+    1.419
+   ],
+   "Herschel": [
+    17.28,
+    1.577,
+    1.001
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 42,
+   "Rising": false,
+   "Bingham": [
+    18.93,
+    1.461
+   ],
+   "Casson": [
+    2.134,
+    1.303
+   ],
+   "Herschel": [
+    22.0,
+    1.17,
+    1.037
+   ]
+  },
+  {
+   "Chocolate": "Milk, 36.5% cocoa",
+   "Celsius": 44,
+   "Rising": false,
+   "Bingham": [
+    11.85,
+    1.436
+   ],
+   "Casson": [
+    1.415,
+    1.296
+   ],
+   "Herschel": [
+    8.95,
+    1.748,
+    0.9672
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 36,
+   "Rising": false,
+   "Bingham": [
+    17.6,
+    1.658
+   ],
+   "Casson": [
+    1.953,
+    1.477
+   ],
+   "Herschel": [
+    16.17,
+    1.806,
+    0.9857
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 38,
+   "Rising": false,
+   "Bingham": [
+    11.47,
+    1.575
+   ],
+   "Casson": [
+    1.276,
+    1.427
+   ],
+   "Herschel": [
+    6.76,
+    2.095,
+    0.9524
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 40,
+   "Rising": false,
+   "Bingham": [
+    12.44,
+    1.231
+   ],
+   "Casson": [
+    1.737,
+    1.102
+   ],
+   "Herschel": [
+    11.13,
+    1.367,
+    0.9824
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 42,
+   "Rising": false,
+   "Bingham": [
+    14.97,
+    1.44
+   ],
+   "Casson": [
+    1.95,
+    1.281
+   ],
+   "Herschel": [
+    12.63,
+    1.688,
+    0.9735
+   ]
+  },
+  {
+   "Chocolate": "White, 28% cocoa",
+   "Celsius": 44,
+   "Rising": false,
+   "Bingham": [
+    10.92,
+    1.385
+   ],
+   "Casson": [
+    1.418,
+    1.248
+   ],
+   "Herschel": [
+    6.88,
+    1.832,
+    0.9533
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 36,
+   "Rising": false,
+   "Bingham": [
+    12.63,
+    1.373
+   ],
+   "Casson": [
+    1.233,
+    1.254
+   ],
+   "Herschel": [
+    12.301,
+    1.407,
+    0.9959
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 38,
+   "Rising": false,
+   "Bingham": [
+    9.364,
+    1.255
+   ],
+   "Casson": [
+    0.856,
+    1.162
+   ],
+   "Herschel": [
+    9.067,
+    1.285,
+    0.996
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 40,
+   "Rising": false,
+   "Bingham": [
+    9.158,
+    1.108
+   ],
+   "Casson": [
+    1.035,
+    1.018
+   ],
+   "Herschel": [
+    8.859,
+    1.138,
+    0.9955
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 42,
+   "Rising": false,
+   "Bingham": [
+    9.287,
+    1.067
+   ],
+   "Casson": [
+    1.109,
+    0.979
+   ],
+   "Herschel": [
+    9.355,
+    1.06,
+    1.001
+   ]
+  },
+  {
+   "Chocolate": "Ruby, 47.3% cocoa",
+   "Celsius": 44,
+   "Rising": false,
+   "Bingham": [
+    9.391,
+    1.017
+   ],
+   "Casson": [
+    1.231,
+    0.929
+   ],
+   "Herschel": [
+    9.561,
+    1.001,
+    1.003
+   ]
+  }
+ ],
+ "Temper": [
+  {
+   "Name": "Extra dark, 100%",
+   "Source": "PMC8621481",
+   "Melt": [
+    55.0,
+    55.0
+   ],
+   "Cool": [
+    28.5,
+    29.5
+   ],
+   "Work": [
+    29.5,
+    30.5
+   ]
+  },
+  {
+   "Name": "Dark, 55.5%",
+   "Source": "PMC8621481",
+   "Melt": [
+    45.0,
+    50.0
+   ],
+   "Cool": [
+    28.0,
+    29.0
+   ],
+   "Work": [
+    31.0,
+    32.0
+   ]
+  },
+  {
+   "Name": "Milk, 36.5%",
+   "Source": "PMC8621481",
+   "Melt": [
+    40.0,
+    45.0
+   ],
+   "Cool": [
+    27.0,
+    28.0
+   ],
+   "Work": [
+    30.0,
+    31.0
+   ]
+  },
+  {
+   "Name": "White, 28%",
+   "Source": "PMC8621481",
+   "Melt": [
+    40.0,
+    42.0
+   ],
+   "Cool": [
+    25.0,
+    26.0
+   ],
+   "Work": [
+    28.0,
+    29.0
+   ]
+  },
+  {
+   "Name": "Ruby, 47.3%",
+   "Source": "PMC8621481",
+   "Melt": [
+    45.0,
+    45.0
+   ],
+   "Cool": [
+    27.0,
+    27.0
+   ],
+   "Work": [
+    28.5,
+    29.5
+   ]
+  },
+  {
+   "Name": "Dark chocolate",
+   "Source": "Faccinetto-Beltrán and others, 2021",
+   "Melt": [
+    43,
+    43
+   ],
+   "Cool": [
+    29,
+    29
+   ],
+   "Work": [
+    31,
+    31
+   ]
+  },
+  {
+   "Name": "Dark chocolate",
+   "Source": "Wikipedia",
+   "Melt": [
+    40,
+    40
+   ],
+   "Cool": [
+    32,
+    32
+   ],
+   "Work": [
+    27,
+    27
+   ]
+  },
+  {
+   "Name": "White chocolate",
+   "Source": "Wikibooks",
+   "Melt": [
+    40.0,
+    45.0
+   ],
+   "Cool": [
+    25.0,
+    26.0
+   ],
+   "Work": [
+    28.0,
+    29.0
+   ]
+  },
+  {
+   "Name": "Milk chocolate",
+   "Source": "Wikibooks",
+   "Melt": [
+    45.0,
+    50.0
+   ],
+   "Cool": [
+    26.0,
+    27.0
+   ],
+   "Work": [
+    29.0,
+    30.0
+   ]
+  },
+  {
+   "Name": "Dark chocolate",
+   "Source": "Wikibooks",
+   "Melt": [
+    50.0,
+    55.0
+   ],
+   "Cool": [
+    26.0,
+    27.0
+   ],
+   "Work": [
+    31.0,
+    32.0
+   ]
+  }
+ ],
+ "Forms": [
+  {
+   "Form": "I",
+   "Range": [
+    13.0,
+    18.0
+   ],
+   "Marks": [
+    {
+     "Source": "Wille and Lutton, 1966",
+     "Celsius": 17.3
+    },
+    {
+     "Source": "Lovegren and others, 1976",
+     "Celsius": 13.0
+    },
+    {
+     "Source": "Wikipedia",
+     "Celsius": 17.0
+    },
+    {
+     "Source": "Barišić and others, 2019",
+     "Celsius": 17.3
+    }
+   ]
+  },
+  {
+   "Form": "II",
+   "Range": [
+    17.1,
+    24.0
+   ],
+   "Marks": [
+    {
+     "Source": "Wille and Lutton, 1966",
+     "Celsius": 23.3
+    },
+    {
+     "Source": "Lovegren and others, 1976",
+     "Celsius": 20.0
+    },
+    {
+     "Source": "Wikipedia",
+     "Celsius": 21.0
+    },
+    {
+     "Source": "Barišić and others, 2019",
+     "Celsius": 23.3
+    }
+   ]
+  },
+  {
+   "Form": "III",
+   "Range": [
+    22.4,
+    28.0
+   ],
+   "Marks": [
+    {
+     "Source": "Wille and Lutton, 1966",
+     "Celsius": 25.5
+    },
+    {
+     "Source": "Lovegren and others, 1976",
+     "Celsius": 23.0
+    },
+    {
+     "Source": "Wikipedia",
+     "Celsius": 26.0
+    },
+    {
+     "Source": "Barišić and others, 2019",
+     "Celsius": 25.5
+    }
+   ]
+  },
+  {
+   "Form": "IV",
+   "Range": [
+    21.0,
+    33.0
+   ],
+   "Marks": [
+    {
+     "Source": "Wille and Lutton, 1966",
+     "Celsius": 27.5
+    },
+    {
+     "Source": "Lovegren and others, 1976",
+     "Celsius": 25.0
+    },
+    {
+     "Source": "Wikipedia",
+     "Celsius": 28.0
+    },
+    {
+     "Source": "Barišić and others, 2019",
+     "Celsius": 27.5
+    }
+   ]
+  },
+  {
+   "Form": "V",
+   "Range": [
+    30.0,
+    34.5
+   ],
+   "Marks": [
+    {
+     "Source": "Wille and Lutton, 1966",
+     "Celsius": 33.9
+    },
+    {
+     "Source": "Lovegren and others, 1976",
+     "Celsius": 30.0
+    },
+    {
+     "Source": "Wikipedia",
+     "Celsius": 34.0
+    },
+    {
+     "Source": "Barišić and others, 2019",
+     "Celsius": 33.8
+    }
+   ]
+  },
+  {
+   "Form": "VI",
+   "Range": [
+    33.5,
+    36.3
+   ],
+   "Marks": [
+    {
+     "Source": "Wille and Lutton, 1966",
+     "Celsius": 36.3
+    },
+    {
+     "Source": "Lovegren and others, 1976",
+     "Celsius": 33.5
+    },
+    {
+     "Source": "Wikipedia",
+     "Celsius": 36.0
+    },
+    {
+     "Source": "Barišić and others, 2019",
+     "Celsius": 36.3
+    }
+   ]
+  }
+ ],
+ "Fats": [
+  {
+   "ID": "pmc7142511-cocoa-butter",
+   "Name": "One sample of cocoa butter",
+   "Study": "PMC7142511",
+   "Unit": "% by weight",
+   "Acids": [
+    {
+     "Name": "Stearic",
+     "Percent": 36.74,
+     "Printed": "36.74"
+    },
+    {
+     "Name": "Oleic",
+     "Percent": 32.48,
+     "Printed": "32.48"
+    },
+    {
+     "Name": "Palmitic",
+     "Percent": 25.32,
+     "Printed": "25.32"
+    },
+    {
+     "Name": "Linoleic",
+     "Percent": 2.88,
+     "Printed": "2.88"
+    },
+    {
+     "Name": "Arachidic",
+     "Percent": 1.09,
+     "Printed": "1.09"
+    }
+   ],
+   "Triglycerides": [
+    {
+     "Name": "POS",
+     "Percent": 39.8,
+     "Printed": "39.8"
+    },
+    {
+     "Name": "SOS",
+     "Percent": 26.5,
+     "Printed": "26.5"
+    },
+    {
+     "Name": "POP",
+     "Percent": 16.7,
+     "Printed": "16.7"
+    },
+    {
+     "Name": "PLS",
+     "Percent": 3.4,
+     "Printed": "3.4"
+    },
+    {
+     "Name": "OOS",
+     "Percent": 2.2,
+     "Printed": "2.2"
+    },
+    {
+     "Name": "PLP",
+     "Percent": 1.8,
+     "Printed": "1.8"
+    },
+    {
+     "Name": "POO",
+     "Percent": 1.7,
+     "Printed": "1.7"
+    },
+    {
+     "Name": "PSS",
+     "Percent": 0.6,
+     "Printed": "0.6"
+    }
+   ]
+  },
+  {
+   "ID": "pmc13420340-cocoa-butter-ecuador",
+   "Name": "Cocoa butter from Ecuador",
+   "Study": "PMC13420340",
+   "Unit": "% of the fatty acids",
+   "Acids": [
+    {
+     "Name": "C18:0",
+     "Percent": 36.75,
+     "Printed": "36.75"
+    },
+    {
+     "Name": "C18:1",
+     "Percent": 32.58,
+     "Printed": "32.58"
+    },
+    {
+     "Name": "C16:0",
+     "Percent": 26.7,
+     "Printed": "26.70"
+    },
+    {
+     "Name": "C18:2",
+     "Percent": 2.78,
+     "Printed": "2.78"
+    },
+    {
+     "Name": "C20:0 n‐6",
+     "Percent": 1.12,
+     "Printed": "1.12"
+    }
+   ]
+  },
+  {
+   "ID": "pmc13420340-cocoa-butter-ghana",
+   "Name": "Cocoa butter from Ghana",
+   "Study": "PMC13420340",
+   "Unit": "% of the fatty acids",
+   "Acids": [
+    {
+     "Name": "C18:0",
+     "Percent": 34.92,
+     "Printed": "34.92"
+    },
+    {
+     "Name": "C18:1",
+     "Percent": 32.47,
+     "Printed": "32.47"
+    },
+    {
+     "Name": "C16:0",
+     "Percent": 28.66,
+     "Printed": "28.66"
+    },
+    {
+     "Name": "C18:2",
+     "Percent": 2.87,
+     "Printed": "2.87"
+    },
+    {
+     "Name": "C20:0 n‐6",
+     "Percent": 1.07,
+     "Printed": "1.07"
+    }
+   ]
+  },
+  {
+   "ID": "pmc13420340-cocoa-butter-cote-d-ivoire",
+   "Name": "Cocoa butter from Côte d'Ivoire",
+   "Study": "PMC13420340",
+   "Unit": "% of the fatty acids",
+   "Acids": [
+    {
+     "Name": "C18:0",
+     "Percent": 37.17,
+     "Printed": "37.17"
+    },
+    {
+     "Name": "C18:1",
+     "Percent": 32.36,
+     "Printed": "32.36"
+    },
+    {
+     "Name": "C16:0",
+     "Percent": 26.16,
+     "Printed": "26.16"
+    },
+    {
+     "Name": "C18:2",
+     "Percent": 2.79,
+     "Printed": "2.79"
+    },
+    {
+     "Name": "C20:0 n‐6",
+     "Percent": 1.16,
+     "Printed": "1.16"
+    }
+   ]
+  },
+  {
+   "ID": "pmc6189139-cocoa-butter",
+   "Name": "Cocoa butter beside an equivalent",
+   "Study": "PMC6189139",
+   "Unit": "% by weight",
+   "Triglycerides": [
+    {
+     "Name": "POS",
+     "Percent": 38.88,
+     "Printed": "38.88"
+    },
+    {
+     "Name": "SOS",
+     "Percent": 27.73,
+     "Printed": "27.73"
+    },
+    {
+     "Name": "POP",
+     "Percent": 15.22,
+     "Printed": "15.22"
+    },
+    {
+     "Name": "POO + PLS",
+     "Percent": 5.15,
+     "Printed": "5.15"
+    },
+    {
+     "Name": "SOO + SLS",
+     "Percent": 4.5,
+     "Printed": "4.50"
+    },
+    {
+     "Name": "SOA",
+     "Percent": 1.59,
+     "Printed": "1.59"
+    },
+    {
+     "Name": "PSS",
+     "Percent": 0.59,
+     "Printed": "0.59"
+    },
+    {
+     "Name": "PPS",
+     "Percent": 0.52,
+     "Printed": "0.52"
+    }
+   ]
+  },
+  {
+   "ID": "pmc12006965-cocoa-butter-cb34",
+   "Name": "Cocoa butter CB34",
+   "Study": "PMC12006965",
+   "Unit": "%",
+   "Triglycerides": [
+    {
+     "Name": "POS",
+     "Percent": 37.3,
+     "Printed": "37.3"
+    },
+    {
+     "Name": "SOS",
+     "Percent": 27.0,
+     "Printed": "27"
+    },
+    {
+     "Name": "POP",
+     "Percent": 16.9,
+     "Printed": "16.9"
+    }
+   ]
+  }
+ ],
+ "Aroma": [
+  {
+   "Compound": "Ethyl acetate",
+   "Odour": "fruity/ethereal",
+   "Group": "Esters",
+   "Threshold": "940",
+   "Beans": [
+    {
+     "Bean": "Catongo",
+     "Amount": 6014.0,
+     "Times": 6.4
+    },
+    {
+     "Bean": "FL89",
+     "Amount": 2613.0,
+     "Times": 2.8
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 773.0,
+     "Times": 0.8
+    },
+    {
+     "Bean": "P7",
+     "Amount": 4153.0,
+     "Times": 4.4
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 5809.0,
+     "Times": 6.2
+    }
+   ]
+  },
+  {
+   "Compound": "Ethyl butanoate",
+   "Odour": "fruity",
+   "Group": "Esters",
+   "Threshold": "1",
+   "Beans": [
+    {
+     "Bean": "Catongo",
+     "Amount": 16.0,
+     "Times": 16.0
+    },
+    {
+     "Bean": "FL89",
+     "Amount": 6.0,
+     "Times": 6.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 20.0,
+     "Times": 20.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 22.0,
+     "Times": 22.0
+    }
+   ]
+  },
+  {
+   "Compound": "Isobutyl acetate",
+   "Odour": "fruity/ethereal",
+   "Group": "Esters",
+   "Threshold": "66",
+   "Beans": [
+    {
+     "Bean": "Catongo",
+     "Amount": 1225.0,
+     "Times": 19.0
+    },
+    {
+     "Bean": "FL89",
+     "Amount": 628.0,
+     "Times": 9.5
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 7.0,
+     "Times": 0.1
+    },
+    {
+     "Bean": "P7",
+     "Amount": 23.0,
+     "Times": 0.3
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 18.0,
+     "Times": 0.3
+    }
+   ]
+  },
+  {
+   "Compound": "Isoamyl propionate",
+   "Odour": "banana, pineapple",
+   "Group": "Esters",
+   "Threshold": "9",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 18.0,
+     "Times": 2.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 7.1,
+     "Times": 0.8
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 3.1,
+     "Times": 0.3
+    },
+    {
+     "Bean": "P7",
+     "Amount": 2.7,
+     "Times": 0.3
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 2.9,
+     "Times": 0.3
+    }
+   ]
+  },
+  {
+   "Compound": "Ethyl heptanoate",
+   "Odour": "fruity, cognac",
+   "Group": "Esters",
+   "Threshold": "2",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 6.2,
+     "Times": 3.1
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 2.3,
+     "Times": 1.1
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 1.2,
+     "Times": 0.6
+    },
+    {
+     "Bean": "P7",
+     "Amount": 3.5,
+     "Times": 1.7
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 5.7,
+     "Times": 2.8
+    }
+   ]
+  },
+  {
+   "Compound": "Ethyl benzoate",
+   "Odour": "dry fruits",
+   "Group": "Esters",
+   "Threshold": "60",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 99.0,
+     "Times": 1.7
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 73.0,
+     "Times": 1.2
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 32.0,
+     "Times": 0.5
+    },
+    {
+     "Bean": "P7",
+     "Amount": 32.0,
+     "Times": 0.5
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 42.0,
+     "Times": 0.7
+    }
+   ]
+  },
+  {
+   "Compound": "Ethyl octanoate",
+   "Odour": "fruity, floral, alcoholic beverage",
+   "Group": "Esters",
+   "Threshold": "5",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 102.0,
+     "Times": 20.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 33.0,
+     "Times": 6.6
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 38.0,
+     "Times": 7.6
+    },
+    {
+     "Bean": "P7",
+     "Amount": 64.0,
+     "Times": 13.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 70.0,
+     "Times": 14.0
+    }
+   ]
+  },
+  {
+   "Compound": "Heptan-2-ol",
+   "Odour": "citrusy",
+   "Group": "Alcohols",
+   "Threshold": "300",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 1330.0,
+     "Times": 4.4
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 123.0,
+     "Times": 0.4
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 219.0,
+     "Times": 0.7
+    },
+    {
+     "Bean": "P7",
+     "Amount": 699.0,
+     "Times": 2.3
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 263.0,
+     "Times": 0.9
+    }
+   ]
+  },
+  {
+   "Compound": "1-Octen-3-ol",
+   "Odour": "mushroom",
+   "Group": "Alcohols",
+   "Threshold": "1",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 37.0,
+     "Times": 37.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 13.0,
+     "Times": 13.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 14.0,
+     "Times": 14.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 8.3,
+     "Times": 8.3
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 7.9,
+     "Times": 7.9
+    }
+   ]
+  },
+  {
+   "Compound": "Heptan-2-one",
+   "Odour": "fruity, floral, blue cheese",
+   "Group": "7 or 9-C carbonyles",
+   "Threshold": "10",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 834.0,
+     "Times": 83.4
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 298.0,
+     "Times": 30.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 445.0,
+     "Times": 44.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 682.0,
+     "Times": 68.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 391.0,
+     "Times": 39.0
+    }
+   ]
+  },
+  {
+   "Compound": "Nonan-2-one",
+   "Odour": "cheesy",
+   "Group": "7 or 9-C carbonyles",
+   "Threshold": "100",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 904.0,
+     "Times": 9.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 3.3,
+     "Times": 0.03
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 25.0,
+     "Times": 0.2
+    },
+    {
+     "Bean": "P7",
+     "Amount": 123.0,
+     "Times": 1.2
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 17.0,
+     "Times": 0.2
+    }
+   ]
+  },
+  {
+   "Compound": "Trans-2-Nonenal",
+   "Odour": "cardboard",
+   "Group": "7 or 9-C carbonyles",
+   "Threshold": "0.1",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 5.4,
+     "Times": 54.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 2.0,
+     "Times": 20.0
+    }
+   ]
+  },
+  {
+   "Compound": "Linalool",
+   "Odour": "floral, green",
+   "Group": "Terpenoid",
+   "Threshold": "37",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 238.0,
+     "Times": 6.4
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 14.0,
+     "Times": 0.4
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 910.0,
+     "Times": 24.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 297.0,
+     "Times": 8.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 411.0,
+     "Times": 11.0
+    }
+   ]
+  },
+  {
+   "Compound": "Benzaldehyde",
+   "Odour": "almond",
+   "Group": "Aldehydes with an aromatic ring",
+   "Threshold": "60",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 3163.0,
+     "Times": 53.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 821.0,
+     "Times": 14.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 1238.0,
+     "Times": 21.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 890.0,
+     "Times": 15.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 1081.0,
+     "Times": 18.0
+    }
+   ]
+  },
+  {
+   "Compound": "Phenylacetaldehyde",
+   "Odour": "honey, floral",
+   "Group": "Aldehydes with an aromatic ring",
+   "Threshold": "22",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 1042.0,
+     "Times": 47.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 376.0,
+     "Times": 17.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 452.0,
+     "Times": 20.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 259.0,
+     "Times": 12.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 151.0,
+     "Times": 6.9
+    }
+   ]
+  },
+  {
+   "Compound": "3-Methylbutanal",
+   "Odour": "chocolate",
+   "Group": "Strecker aldehydes",
+   "Threshold": "5.4",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 2196.0,
+     "Times": 407.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 423.0,
+     "Times": 78.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 107.0,
+     "Times": 20.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 97.0,
+     "Times": 18.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 174.0,
+     "Times": 32.0
+    }
+   ]
+  },
+  {
+   "Compound": "2-Methylbutanal",
+   "Odour": "chocolate",
+   "Group": "Strecker aldehydes",
+   "Threshold": "2.2",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 3900.0,
+     "Times": 1773.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 773.0,
+     "Times": 351.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 284.0,
+     "Times": 129.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 250.0,
+     "Times": 114.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 633.0,
+     "Times": 288.0
+    }
+   ]
+  },
+  {
+   "Compound": "Methional",
+   "Odour": "potato",
+   "Group": "Strecker aldehydes",
+   "Threshold": "0.2",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 289.0,
+     "Times": 1446.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 129.0,
+     "Times": 644.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 29.0,
+     "Times": 145.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 16.0,
+     "Times": 80.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 23.0,
+     "Times": 115.0
+    }
+   ]
+  },
+  {
+   "Compound": "3-Methylbutyl acetate",
+   "Odour": "fruity, banana",
+   "Group": "Esters",
+   "Threshold": "10",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 5085.0,
+     "Times": 530.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 2941.0,
+     "Times": 306.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 4546.0,
+     "Times": 455.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 4545.0,
+     "Times": 455.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 5135.0,
+     "Times": 513.0
+    }
+   ]
+  },
+  {
+   "Compound": "2-Methylbutyl acetate",
+   "Odour": "fruity, banana",
+   "Group": "Esters",
+   "Threshold": "5",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 671.0,
+     "Times": 134.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 688.0,
+     "Times": 138.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 460.0,
+     "Times": 92.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 682.0,
+     "Times": 136.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 746.0,
+     "Times": 149.0
+    }
+   ]
+  },
+  {
+   "Compound": "2-Phenylethyl acetate",
+   "Odour": "honey, floral",
+   "Group": "Esters",
+   "Threshold": "137",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 729.0,
+     "Times": 5.3
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 722.0,
+     "Times": 5.6
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 355.0,
+     "Times": 2.6
+    },
+    {
+     "Bean": "P7",
+     "Amount": 545.0,
+     "Times": 4.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 534.0,
+     "Times": 3.9
+    }
+   ]
+  },
+  {
+   "Compound": "Methyl anthranilate",
+   "Odour": "fruity, orange flower",
+   "Group": "Esters",
+   "Threshold": "3",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 5.1,
+     "Times": 1.7
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 4.7,
+     "Times": 1.6
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 3.4,
+     "Times": 1.1
+    },
+    {
+     "Bean": "P7",
+     "Amount": 3.1,
+     "Times": 1.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 0.5,
+     "Times": 0.2
+    }
+   ]
+  },
+  {
+   "Compound": "Myrcene",
+   "Odour": "spicy",
+   "Group": "Terpenes",
+   "Threshold": "9.2",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 26.0,
+     "Times": 3.2
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 8.9,
+     "Times": 1.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 20.0,
+     "Times": 2.2
+    },
+    {
+     "Bean": "P7",
+     "Amount": 11.0,
+     "Times": 1.2
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 3.2,
+     "Times": 0.3
+    }
+   ]
+  },
+  {
+   "Compound": "3-Methylbutanol",
+   "Odour": "whisky, fruity",
+   "Group": "Alcohols",
+   "Threshold": "100",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 1726.0,
+     "Times": 17.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 1484.0,
+     "Times": 15.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 851.0,
+     "Times": 8.5
+    },
+    {
+     "Bean": "P7",
+     "Amount": 664.0,
+     "Times": 6.6
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 891.0,
+     "Times": 8.9
+    }
+   ]
+  },
+  {
+   "Compound": "2-Phenylethanol",
+   "Odour": "floral",
+   "Group": "Alcohols",
+   "Threshold": "211",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 3057.0,
+     "Times": 14.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 1995.0,
+     "Times": 9.4
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 1177.0,
+     "Times": 5.6
+    },
+    {
+     "Bean": "P7",
+     "Amount": 1000.0,
+     "Times": 4.7
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 1077.0,
+     "Times": 5.1
+    }
+   ]
+  },
+  {
+   "Compound": "Dimethyltrisulfide",
+   "Odour": "cooked onion",
+   "Group": "Sulfur compounds",
+   "Threshold": "0.3",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 2.0,
+     "Times": 6.7
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 1.0,
+     "Times": 3.3
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 11.0,
+     "Times": 37.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 7.3,
+     "Times": 24.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 12.0,
+     "Times": 40.0
+    }
+   ]
+  },
+  {
+   "Compound": "Acetoin",
+   "Odour": "buttery, creamy",
+   "Group": "Ketones",
+   "Threshold": "800",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 10774.0,
+     "Times": 13.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 17948.0,
+     "Times": 22.0
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 11234.0,
+     "Times": 14.0
+    },
+    {
+     "Bean": "P7",
+     "Amount": 10768.0,
+     "Times": 13.0
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 12629.0,
+     "Times": 16.0
+    }
+   ]
+  },
+  {
+   "Compound": "Acetophenone",
+   "Odour": "floral",
+   "Group": "Ketones",
+   "Threshold": "65",
+   "Beans": [
+    {
+     "Bean": "FL89",
+     "Amount": 262.0,
+     "Times": 4.0
+    },
+    {
+     "Bean": "Catongo",
+     "Amount": 232.0,
+     "Times": 3.6
+    },
+    {
+     "Bean": "IMC67",
+     "Amount": 169.0,
+     "Times": 2.6
+    },
+    {
+     "Bean": "P7",
+     "Amount": 107.0,
+     "Times": 1.6
+    },
+    {
+     "Bean": "PA121",
+     "Amount": 115.0,
+     "Times": 1.8
+    }
+   ]
+  }
+ ],
+ "Bars": [
+  {
+   "Name": "30 to 65% cocoa",
+   "Theobromine": {
+    "Mean": 5.86,
+    "Low": 1.16,
+    "High": 12.29
+   },
+   "Caffeine": {
+    "Mean": 0.45,
+    "Low": 0.06,
+    "High": 0.98
+   }
+  },
+  {
+   "Name": "70 to 100% cocoa",
+   "Theobromine": {
+    "Mean": 12.43,
+    "Low": 4.74,
+    "High": 21.03
+   },
+   "Caffeine": {
+    "Mean": 1.08,
+    "Low": 0.15,
+    "High": 1.99
+   }
+  }
+ ]
+}

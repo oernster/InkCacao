@@ -1,0 +1,560 @@
+[
+ {
+  "ID": "england-cocoa-butter",
+  "Where": "England",
+  "Word": "cocoa butter",
+  "Shares": [
+   {
+    "Of": "Free fatty acid",
+    "Bound": "at most",
+    "Percent": 1.75
+   }
+  ]
+ },
+ {
+  "ID": "england-cocoa-powder",
+  "Where": "England",
+  "Word": "cocoa powder",
+  "Shares": [
+   {
+    "Of": "Cocoa butter",
+    "Bound": "at least",
+    "Percent": 20
+   },
+   {
+    "Of": "Water",
+    "Bound": "at most",
+    "Percent": 9
+   }
+  ]
+ },
+ {
+  "ID": "england-fat-reduced-cocoa-powder",
+  "Where": "England",
+  "Word": "fat-reduced cocoa powder",
+  "Shares": [
+   {
+    "Of": "Cocoa butter",
+    "Bound": "less than",
+    "Percent": 20
+   }
+  ]
+ },
+ {
+  "ID": "england-powdered-chocolate",
+  "Where": "England",
+  "Word": "powdered chocolate",
+  "Shares": [
+   {
+    "Of": "Cocoa powder",
+    "Bound": "at least",
+    "Percent": 32
+   }
+  ]
+ },
+ {
+  "ID": "england-drinking-chocolate",
+  "Where": "England",
+  "Word": "drinking chocolate",
+  "Shares": [
+   {
+    "Of": "Cocoa powder",
+    "Bound": "at least",
+    "Percent": 25
+   }
+  ]
+ },
+ {
+  "ID": "england-chocolate",
+  "Where": "England",
+  "Word": "chocolate",
+  "Shares": [
+   {
+    "Of": "Dry cocoa solids",
+    "Bound": "at least",
+    "Percent": 35
+   },
+   {
+    "Of": "Cocoa butter",
+    "Bound": "at least",
+    "Percent": 18
+   },
+   {
+    "Of": "Dry non-fat cocoa solids",
+    "Bound": "at least",
+    "Percent": 14
+   }
+  ]
+ },
+ {
+  "ID": "england-chocolate-vermicelli-or-flakes",
+  "Where": "England",
+  "Word": "chocolate vermicelli or flakes",
+  "Shares": [
+   {
+    "Of": "Dry cocoa solids",
+    "Bound": "at least",
+    "Percent": 32
+   },
+   {
+    "Of": "Cocoa butter",
+    "Bound": "at least",
+    "Percent": 12
+   },
+   {
+    "Of": "Dry non-fat cocoa solids",
+    "Bound": "at least",
+    "Percent": 14
+   }
+  ]
+ },
+ {
+  "ID": "england-couverture",
+  "Where": "England",
+  "Word": "couverture",
+  "Shares": [
+   {
+    "Of": "Dry cocoa solids",
+    "Bound": "at least",
+    "Percent": 35
+   },
+   {
+    "Of": "Cocoa butter",
+    "Bound": "at least",
+    "Percent": 31
+   },
+   {
+    "Of": "Dry non-fat cocoa solids",
+    "Bound": "at least",
+    "Percent": 2.5
+   }
+  ]
+ },
+ {
+  "ID": "england-gianduja-nut-chocolate",
+  "Where": "England",
+  "Word": "gianduja nut chocolate",
+  "Shares": [
+   {
+    "Of": "Its chocolate: cocoa solids",
+    "Bound": "at least",
+    "Percent": 32
+   },
+   {
+    "Of": "Hazelnuts",
+    "Bound": "at least",
+    "Percent": 20
+   },
+   {
+    "Of": "Hazelnuts",
+    "Bound": "at most",
+    "Percent": 40
+   }
+  ]
+ },
+ {
+  "ID": "england-milk-chocolate",
+  "Where": "England",
+  "Word": "milk chocolate",
+  "Shares": [
+   {
+    "Of": "Dry cocoa solids",
+    "Bound": "at least",
+    "Percent": 25
+   },
+   {
+    "Of": "Dry milk solids",
+    "Bound": "at least",
+    "Percent": 14
+   },
+   {
+    "Of": "Dry non-fat cocoa solids",
+    "Bound": "at least",
+    "Percent": 2.5
+   },
+   {
+    "Of": "Milk fat",
+    "Bound": "at least",
+    "Percent": 3.5
+   },
+   {
+    "Of": "Total fat",
+    "Bound": "at least",
+    "Percent": 25
+   }
+  ]
+ },
+ {
+  "ID": "england-milk-couverture",
+  "Where": "England",
+  "Word": "milk couverture",
+  "Shares": [
+   {
+    "Of": "Total fat",
+    "Bound": "at least",
+    "Percent": 31
+   }
+  ]
+ },
+ {
+  "ID": "england-gianduja-nut-milk-chocolate",
+  "Where": "England",
+  "Word": "gianduja nut milk chocolate",
+  "Shares": [
+   {
+    "Of": "Hazelnuts",
+    "Bound": "at least",
+    "Percent": 15
+   },
+   {
+    "Of": "Hazelnuts",
+    "Bound": "at most",
+    "Percent": 40
+   }
+  ]
+ },
+ {
+  "ID": "england-family-milk-chocolate-or-milk-chocolate",
+  "Where": "England",
+  "Word": "family milk chocolate or milk chocolate",
+  "Shares": [
+   {
+    "Of": "Dry cocoa solids",
+    "Bound": "at least",
+    "Percent": 20
+   },
+   {
+    "Of": "Dry milk solids",
+    "Bound": "at least",
+    "Percent": 20
+   },
+   {
+    "Of": "Milk fat",
+    "Bound": "at least",
+    "Percent": 5
+   },
+   {
+    "Of": "Total fat",
+    "Bound": "at least",
+    "Percent": 25
+   }
+  ]
+ },
+ {
+  "ID": "england-white-chocolate",
+  "Where": "England",
+  "Word": "white chocolate",
+  "Shares": [
+   {
+    "Of": "Cocoa butter",
+    "Bound": "at least",
+    "Percent": 20
+   },
+   {
+    "Of": "Dry milk solids",
+    "Bound": "at least",
+    "Percent": 14
+   },
+   {
+    "Of": "Milk fat",
+    "Bound": "at least",
+    "Percent": 3.5
+   }
+  ]
+ },
+ {
+  "ID": "england-filled-chocolate",
+  "Where": "England",
+  "Word": "filled chocolate",
+  "Shares": [
+   {
+    "Of": "Outer chocolate",
+    "Bound": "at least",
+    "Percent": 25
+   }
+  ]
+ },
+ {
+  "ID": "england-chocolate-a-la-taza",
+  "Where": "England",
+  "Word": "chocolate a la taza",
+  "Shares": [
+   {
+    "Of": "Dry cocoa solids",
+    "Bound": "at least",
+    "Percent": 35
+   },
+   {
+    "Of": "Flour or starch",
+    "Bound": "at most",
+    "Percent": 8
+   }
+  ]
+ },
+ {
+  "ID": "england-chocolate-familiar-a-la-taza",
+  "Where": "England",
+  "Word": "chocolate familiar a la taza",
+  "Shares": [
+   {
+    "Of": "Dry cocoa solids",
+    "Bound": "at least",
+    "Percent": 30
+   },
+   {
+    "Of": "Flour or starch",
+    "Bound": "at most",
+    "Percent": 18
+   }
+  ]
+ },
+ {
+  "ID": "us-cacao-nibs",
+  "Where": "United States",
+  "Word": "cacao nibs",
+  "Shares": [
+   {
+    "Of": "Cacao shell",
+    "Bound": "at most",
+    "Percent": 1.75
+   }
+  ]
+ },
+ {
+  "ID": "us-chocolate-liquor",
+  "Where": "United States",
+  "Word": "chocolate liquor",
+  "Shares": [
+   {
+    "Of": "Cacao fat",
+    "Bound": "at least",
+    "Percent": 50
+   },
+   {
+    "Of": "Cacao fat",
+    "Bound": "at most",
+    "Percent": 60
+   }
+  ]
+ },
+ {
+  "ID": "us-breakfast-cocoa",
+  "Where": "United States",
+  "Word": "breakfast cocoa",
+  "Shares": [
+   {
+    "Of": "Cacao fat",
+    "Bound": "at least",
+    "Percent": 22
+   }
+  ]
+ },
+ {
+  "ID": "us-cocoa",
+  "Where": "United States",
+  "Word": "cocoa",
+  "Shares": [
+   {
+    "Of": "Cacao fat",
+    "Bound": "less than",
+    "Percent": 22
+   },
+   {
+    "Of": "Cacao fat",
+    "Bound": "at least",
+    "Percent": 10
+   }
+  ]
+ },
+ {
+  "ID": "us-lowfat-cocoa",
+  "Where": "United States",
+  "Word": "lowfat cocoa",
+  "Shares": [
+   {
+    "Of": "Cacao fat",
+    "Bound": "less than",
+    "Percent": 10
+   }
+  ]
+ },
+ {
+  "ID": "us-sweet-chocolate-semisweet-or-bittersweet",
+  "Where": "United States",
+  "Word": "sweet or bittersweet chocolate",
+  "Shares": [
+   {
+    "Of": "Sweet: chocolate liquor",
+    "Bound": "at least",
+    "Percent": 15
+   },
+   {
+    "Of": "Bittersweet: chocolate liquor",
+    "Bound": "at least",
+    "Percent": 35
+   },
+   {
+    "Of": "Milk solids",
+    "Bound": "less than",
+    "Percent": 12
+   }
+  ]
+ },
+ {
+  "ID": "us-white-chocolate",
+  "Where": "United States",
+  "Word": "white chocolate",
+  "Shares": [
+   {
+    "Of": "Cacao fat",
+    "Bound": "at least",
+    "Percent": 20
+   },
+   {
+    "Of": "Milkfat",
+    "Bound": "at least",
+    "Percent": 3.5
+   },
+   {
+    "Of": "Milk solids",
+    "Bound": "at least",
+    "Percent": 14
+   },
+   {
+    "Of": "Sweetener",
+    "Bound": "at most",
+    "Percent": 55
+   }
+  ]
+ },
+ {
+  "ID": "us-milk-chocolate",
+  "Where": "United States",
+  "Word": "milk chocolate",
+  "Shares": [
+   {
+    "Of": "Chocolate liquor",
+    "Bound": "at least",
+    "Percent": 10
+   },
+   {
+    "Of": "Milkfat",
+    "Bound": "at least",
+    "Percent": 3.39
+   },
+   {
+    "Of": "Milk solids",
+    "Bound": "at least",
+    "Percent": 12
+   }
+  ]
+ },
+ {
+  "ID": "us-sweet-cocoa-and-vegetable-fat-coating",
+  "Where": "United States",
+  "Word": "sweet cocoa and vegetable fat coating",
+  "Shares": [
+   {
+    "Of": "Nonfat cacao",
+    "Bound": "at least",
+    "Percent": 6.8
+   }
+  ]
+ },
+ {
+  "ID": "eu-chocolate",
+  "Where": "European Union",
+  "Word": "chocolate",
+  "Shares": [
+   {
+    "Of": "Dry cocoa solids",
+    "Bound": "at least",
+    "Percent": 35
+   },
+   {
+    "Of": "Cocoa butter",
+    "Bound": "at least",
+    "Percent": 18
+   },
+   {
+    "Of": "Dry non-fat cocoa solids",
+    "Bound": "at least",
+    "Percent": 14
+   }
+  ]
+ },
+ {
+  "ID": "eu-family-milk-chocolate",
+  "Where": "European Union",
+  "Word": "family milk chocolate",
+  "Shares": [
+   {
+    "Of": "Dry cocoa solids",
+    "Bound": "at least",
+    "Percent": 20
+   },
+   {
+    "Of": "Dry milk solids",
+    "Bound": "at least",
+    "Percent": 20
+   },
+   {
+    "Of": "Milk fat",
+    "Bound": "at least",
+    "Percent": 5
+   }
+  ]
+ },
+ {
+  "ID": "eu-white-chocolate",
+  "Where": "European Union",
+  "Word": "white chocolate",
+  "Shares": [
+   {
+    "Of": "Cocoa butter",
+    "Bound": "at least",
+    "Percent": 20
+   },
+   {
+    "Of": "Dry milk solids",
+    "Bound": "at least",
+    "Percent": 14
+   },
+   {
+    "Of": "Milk fat",
+    "Bound": "at least",
+    "Percent": 3.5
+   }
+  ]
+ },
+ {
+  "ID": "england-vegetable-fats-in-chocolate",
+  "Where": "England",
+  "Word": "vegetable fats in chocolate",
+  "Shares": [
+   {
+    "Of": "Other vegetable fat",
+    "Bound": "at most",
+    "Percent": 5
+   }
+  ]
+ },
+ {
+  "ID": "england-the-vegetable-fats-allowed",
+  "Where": "England",
+  "Word": "the vegetable fats allowed",
+  "Shares": []
+ },
+ {
+  "ID": "eu-vegetable-fats-in-chocolate",
+  "Where": "European Union",
+  "Word": "vegetable fats in chocolate",
+  "Shares": [
+   {
+    "Of": "Other vegetable fat",
+    "Bound": "at most",
+    "Percent": 5
+   }
+  ]
+ }
+]

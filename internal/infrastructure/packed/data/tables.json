@@ -1,0 +1,1869 @@
+[
+ {
+  "ID": "drying",
+  "Study": "PMC7300052",
+  "Name": "Three dryers",
+  "Heads": [
+   "Dryer",
+   "Water when fresh",
+   "fermented",
+   "dried",
+   "pH when dried"
+  ],
+  "Rows": [
+   [
+    "MGHD",
+    "50.7",
+    "48.4",
+    "5.95",
+    "4.65"
+   ],
+   [
+    "CGHD",
+    "50.7",
+    "48.4",
+    "9.06",
+    "4.8"
+   ],
+   [
+    "OSD",
+    "50.7",
+    "48.4",
+    "9.78",
+    "5.34"
+   ]
+  ],
+  "Says": [
+   "Water is in per cent. The dryers are named as in the paper."
+  ]
+ },
+ {
+  "ID": "roasting-flavanols",
+  "Study": "PMC7070796",
+  "Name": "What roasting leaves of the flavanols",
+  "Heads": [
+   "Warmth",
+   "Minutes",
+   "Epicatechin",
+   "Catechin",
+   "Phenolics"
+  ],
+  "Rows": [
+   [
+    "not roasted",
+    "0",
+    "30.29",
+    "2.71",
+    "110.98"
+   ],
+   [
+    "90 °C",
+    "10",
+    "14.97",
+    "2.48",
+    "54.60"
+   ],
+   [
+    "90 °C",
+    "20",
+    "17.78",
+    "2.48",
+    "72.70"
+   ],
+   [
+    "90 °C",
+    "30",
+    "11.78",
+    "2.20",
+    "45.10"
+   ],
+   [
+    "90 °C",
+    "40",
+    "12.92",
+    "2.22",
+    "62.10"
+   ],
+   [
+    "90 °C",
+    "50",
+    "13.75",
+    "2.48",
+    "51.58"
+   ],
+   [
+    "110 °C",
+    "10",
+    "27.24",
+    "2.60",
+    "68.54"
+   ],
+   [
+    "110 °C",
+    "20",
+    "15.36",
+    "2.67",
+    "60.84"
+   ],
+   [
+    "110 °C",
+    "30",
+    "11.47",
+    "2.28",
+    "52.25"
+   ],
+   [
+    "110 °C",
+    "40",
+    "8.28",
+    "2.33",
+    "48.14"
+   ],
+   [
+    "110 °C",
+    "50",
+    "8.22",
+    "2.06",
+    "58.92"
+   ],
+   [
+    "130 °C",
+    "10",
+    "28.74",
+    "3.01",
+    "98.85"
+   ],
+   [
+    "130 °C",
+    "20",
+    "11.21",
+    "2.69",
+    "52.24"
+   ],
+   [
+    "130 °C",
+    "30",
+    "9.47",
+    "2.62",
+    "35.34"
+   ],
+   [
+    "130 °C",
+    "40",
+    "10.46",
+    "3.30",
+    "44.35"
+   ],
+   [
+    "130 °C",
+    "50",
+    "6.98",
+    "2.95",
+    "38.43"
+   ],
+   [
+    "150 °C",
+    "10",
+    "11.25",
+    "2.62",
+    "46.71"
+   ],
+   [
+    "150 °C",
+    "20",
+    "8.70",
+    "3.49",
+    "48.78"
+   ],
+   [
+    "150 °C",
+    "30",
+    "6.32",
+    "3.79",
+    "31.32"
+   ],
+   [
+    "150 °C",
+    "40",
+    "5.72",
+    "3.64",
+    "31.27"
+   ],
+   [
+    "150 °C",
+    "50",
+    "4.27",
+    "3.01",
+    "28.22"
+   ],
+   [
+    "170 °C",
+    "10",
+    "12.33",
+    "3.48",
+    "42.10"
+   ],
+   [
+    "170 °C",
+    "20",
+    "6.75",
+    "4.66",
+    "33.43"
+   ],
+   [
+    "170 °C",
+    "30",
+    "5.41",
+    "5.15",
+    "31.50"
+   ],
+   [
+    "170 °C",
+    "40",
+    "4.16",
+    "3.85",
+    "31.33"
+   ],
+   [
+    "170 °C",
+    "50",
+    "3.12",
+    "3.19",
+    "19.54"
+   ],
+   [
+    "190 °C",
+    "10",
+    "11.61",
+    "3.67",
+    "41.13"
+   ],
+   [
+    "190 °C",
+    "20",
+    "5.70",
+    "4.87",
+    "38.17"
+   ],
+   [
+    "190 °C",
+    "30",
+    "3.11",
+    "2.77",
+    "21.35"
+   ],
+   [
+    "190 °C",
+    "40",
+    "2.43",
+    "2.67",
+    "19.81"
+   ],
+   [
+    "190 °C",
+    "50",
+    "0.00",
+    "2.05",
+    "12.31"
+   ],
+   [
+    "200 °C",
+    "10",
+    "8.10",
+    "3.20",
+    "33.23"
+   ],
+   [
+    "200 °C",
+    "20",
+    "2.42",
+    "2.30",
+    "17.33"
+   ],
+   [
+    "200 °C",
+    "30",
+    "2.32",
+    "2.26",
+    "13.76"
+   ],
+   [
+    "200 °C",
+    "40",
+    "2.53",
+    "2.35",
+    "14.41"
+   ],
+   [
+    "200 °C",
+    "50",
+    "0.00",
+    "2.13",
+    "8.56"
+   ]
+  ],
+  "Says": [
+   "Milligrams in a gram of dry sample with its fat taken out."
+  ]
+ },
+ {
+  "ID": "roasting-programmes",
+  "Study": "PMC9952295",
+  "Name": "Three ways to roast",
+  "Heads": [
+   "Way",
+   "First",
+   "for",
+   "then",
+   "for",
+   "The beans reached"
+  ],
+  "Rows": [
+   [
+    "Low",
+    "43 °C",
+    "15 min",
+    "90 °C",
+    "25 min",
+    "80 °C"
+   ],
+   [
+    "Middle",
+    "95 °C",
+    "10 min",
+    "130 °C",
+    "15 min",
+    "100 °C"
+   ],
+   [
+    "High",
+    "140 °C",
+    "6 min",
+    "166 °C",
+    "11 min",
+    "130 °C"
+   ]
+  ],
+  "Says": [
+   "The warmth is what the oven was set to; the last column is what the beans themselves reached."
+  ]
+ },
+ {
+  "ID": "solid",
+  "Study": "PMC12010318",
+  "Name": "Density and stiffness",
+  "Heads": [
+   "Chocolate",
+   "Density, kg per m³",
+   "Stiffness, MPa",
+   "Sound, m per second"
+  ],
+  "Rows": [
+   [
+    "Extra dark, 100% cocoa",
+    "1170.0",
+    "1264.5",
+    "1982"
+   ],
+   [
+    "Dark, 55.5% cocoa",
+    "1269.4",
+    "2303.6",
+    "2208"
+   ],
+   [
+    "Milk, 36.5% cocoa",
+    "1263.4",
+    "1780.3",
+    "2106"
+   ],
+   [
+    "White, 28% cocoa",
+    "1252.8",
+    "1712.0",
+    "2094"
+   ],
+   [
+    "Ruby, 47.3% cocoa",
+    "1244.8",
+    "1516.0",
+    "2074"
+   ]
+  ],
+  "Says": [
+   "Each is the mean of five pieces."
+  ]
+ },
+ {
+  "ID": "strength",
+  "Study": "PMC12010318",
+  "Name": "How hard a pull breaks it",
+  "Heads": [
+   "Chocolate",
+   "Pulled at",
+   "Strength, MPa",
+   "Stretch, mm"
+  ],
+  "Rows": [
+   [
+    "Extra dark, 100% cocoa",
+    "1 mm a minute",
+    "0.41",
+    "1.20"
+   ],
+   [
+    "Ruby, 47.3% cocoa",
+    "1 mm a minute",
+    "0.43",
+    "0.97"
+   ],
+   [
+    "White, 28% cocoa",
+    "1 mm a minute",
+    "0.52",
+    "0.91"
+   ],
+   [
+    "Milk, 36.5% cocoa",
+    "1 mm a minute",
+    "0.68",
+    "0.83"
+   ],
+   [
+    "Dark, 55.5% cocoa",
+    "1 mm a minute",
+    "0.73",
+    "0.75"
+   ],
+   [
+    "Extra dark, 100% cocoa",
+    "10 mm a minute",
+    "0.53",
+    "1.23"
+   ],
+   [
+    "Ruby, 47.3% cocoa",
+    "10 mm a minute",
+    "0.56",
+    "1.10"
+   ],
+   [
+    "White, 28% cocoa",
+    "10 mm a minute",
+    "0.74",
+    "0.98"
+   ],
+   [
+    "Milk, 36.5% cocoa",
+    "10 mm a minute",
+    "0.79",
+    "0.83"
+   ],
+   [
+    "Dark, 55.5% cocoa",
+    "10 mm a minute",
+    "0.85",
+    "0.81"
+   ],
+   [
+    "Extra dark, 100% cocoa",
+    "100 mm a minute",
+    "0.62",
+    "1.28"
+   ],
+   [
+    "Ruby, 47.3% cocoa",
+    "100 mm a minute",
+    "0.68",
+    "1.15"
+   ],
+   [
+    "White, 28% cocoa",
+    "100 mm a minute",
+    "0.88",
+    "1.05"
+   ],
+   [
+    "Milk, 36.5% cocoa",
+    "100 mm a minute",
+    "0.92",
+    "0.95"
+   ],
+   [
+    "Dark, 55.5% cocoa",
+    "100 mm a minute",
+    "1.02",
+    "0.92"
+   ]
+  ],
+  "Says": [
+   "Tempered chocolate, pulled at three speeds until it broke."
+  ]
+ },
+ {
+  "ID": "aroma-by-stage",
+  "Study": "PMC6924302",
+  "Name": "Aroma, stage by stage",
+  "Heads": [
+   "Compound",
+   "the bean",
+   "alkalised",
+   "roasted",
+   "milled",
+   "powder"
+  ],
+  "Rows": [
+   [
+    "Linalool",
+    "0.05",
+    "0.50",
+    "1.05",
+    "1.09",
+    "1.38"
+   ],
+   [
+    "2-Hexanol",
+    "0.03",
+    "0.03",
+    "0.05",
+    "0.05",
+    "0.05"
+   ],
+   [
+    "1-Hexanol",
+    "0.02",
+    "0.03",
+    "0.05",
+    "0.06",
+    "0.04"
+   ],
+   [
+    "Benzaldehyde",
+    "0.38",
+    "0.56",
+    "0.80",
+    "1.40",
+    "4.67"
+   ],
+   [
+    "Phenylacetaldehyde",
+    "0.10",
+    "1.10",
+    "2.02",
+    "2.17",
+    "4.21"
+   ],
+   [
+    "5-methyl -2-Phenyl -2-hexenal",
+    "-",
+    "-",
+    "0.42",
+    "0.96",
+    "2.16"
+   ],
+   [
+    "2-hexenal",
+    "0.16",
+    "-",
+    "0.40",
+    "1.30",
+    "0.92"
+   ],
+   [
+    "Isoamyl acetate",
+    "0.23",
+    "-",
+    "1.66",
+    "1.60",
+    "1.53"
+   ],
+   [
+    "2-Phenethyl acetate",
+    "0.17",
+    "0.18",
+    "0.55",
+    "1.70",
+    "2.68"
+   ],
+   [
+    "Isobutyl benzoate",
+    "0.38",
+    "-",
+    "3.30",
+    "3.50",
+    "3.22"
+   ],
+   [
+    "Ethyl laurate",
+    "0.07",
+    "-",
+    "1.10",
+    "1.28",
+    "1.62"
+   ],
+   [
+    "2-Heptanone",
+    "-",
+    "-",
+    "0.38",
+    "0.28",
+    "0.26"
+   ],
+   [
+    "Acetophenon",
+    "-",
+    "-",
+    "0.53",
+    "0.50",
+    "0.77"
+   ],
+   [
+    "Methyl heptyl ketone",
+    "0.14",
+    "-",
+    "0.97",
+    "0.95",
+    "0.90"
+   ],
+   [
+    "2-Pentadecanone",
+    "-",
+    "-",
+    "1.13",
+    "0.98",
+    "1.52"
+   ],
+   [
+    "2-Ethyl-3-methylpyrazine",
+    "-",
+    "0.21",
+    "0.23",
+    "0.25",
+    "0.26"
+   ],
+   [
+    "2,3,5,6 Tetramethylpyrazine",
+    "0.50",
+    "o.30",
+    "1.96",
+    "2.90",
+    "2.69"
+   ],
+   [
+    "2,5-Dimethylpyrazine",
+    "-",
+    "-",
+    "0.30",
+    "0.31",
+    "0.23"
+   ],
+   [
+    "2,3,5-trimethyl pyrazine",
+    "0.05",
+    "-",
+    "0.09",
+    "0.73",
+    "0.66"
+   ],
+   [
+    "1H-Pyrrole, 1-pentyl",
+    "-",
+    "0.62",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Indole (1H-Indole)",
+    "-",
+    "0.52",
+    "-",
+    "-",
+    "-"
+   ]
+  ],
+  "Says": [
+   "Shares of all the volatiles in per cent; these are not amounts."
+  ]
+ },
+ {
+  "ID": "aroma-in-fat",
+  "Study": "PMC11585642",
+  "Name": "What the fat takes up in the conche",
+  "Heads": [
+   "Odorant",
+   "in the fat after 1 hour",
+   "after 6 hours"
+  ],
+  "Rows": [
+   [
+    "Acetic acid",
+    "1.5%",
+    "2.1%"
+   ],
+   [
+    "2,3,5,6-tetramethylpyrazine",
+    "62.0%",
+    "77.0%"
+   ],
+   [
+    "2-phenylethanol",
+    "34.3%",
+    "33.9%"
+   ],
+   [
+    "Benzaldehyde",
+    "52.7%",
+    "38.3%"
+   ],
+   [
+    "2-phenylethyl acetate",
+    "73.3%",
+    "79.7%"
+   ],
+   [
+    "Linalool",
+    "91.7%",
+    "90.2%"
+   ]
+  ],
+  "Says": [
+   "The share of each that had gone into the fat."
+  ]
+ },
+ {
+  "ID": "overfermented",
+  "Study": "PMC13426307",
+  "Name": "Fermented too long",
+  "Heads": [
+   "Land",
+   "Compound",
+   "Smell",
+   "usual",
+   "too long"
+  ],
+  "Rows": [
+   [
+    "Nicaragua",
+    "3-methylphenol",
+    "smoky, phenolic",
+    "2.06",
+    "4.47"
+   ],
+   [
+    "Nicaragua",
+    "4-methylphenol",
+    "phenolic, horse stable",
+    "0.799",
+    "2.13"
+   ],
+   [
+    "Nicaragua",
+    "3-ethylphenol",
+    "smoky, phenolic",
+    "1.36",
+    "2.08"
+   ],
+   [
+    "Nicaragua",
+    "4-ethylphenol",
+    "leathery, horse stable, smoky, phenolic",
+    "2.19",
+    "48.4"
+   ],
+   [
+    "Nicaragua",
+    "2-methoxyphenol",
+    "smoky, sweet",
+    "75.2",
+    "224"
+   ],
+   [
+    "Nicaragua",
+    "2,6-dimethoxyphenol",
+    "smoky, sweet, clove",
+    "15.9",
+    "19.0"
+   ],
+   [
+    "Nicaragua",
+    "Geosmin",
+    "musty, earthy, beetroot",
+    "0.136",
+    "0.0653"
+   ],
+   [
+    "Nicaragua",
+    "Oct-1-en-3-one",
+    "mushroom",
+    "0.241",
+    "0.634"
+   ],
+   [
+    "Nicaragua",
+    "Acetic acid",
+    "vinegar",
+    "2,420,000",
+    "2,900,000"
+   ],
+   [
+    "Nicaragua",
+    "2-methylpropanoic acid",
+    "sweaty, cheesy",
+    "35,000",
+    "168,000"
+   ],
+   [
+    "Nicaragua",
+    "Butanoic acid",
+    "vomit, sweaty, rancid",
+    "883",
+    "3410"
+   ],
+   [
+    "Nicaragua",
+    "2-methylbutanoic acid",
+    "sweaty, cheesy",
+    "11,900",
+    "33,400"
+   ],
+   [
+    "Nicaragua",
+    "3-methylbutanoic acid",
+    "sweaty, cheesy",
+    "65,100",
+    "130,000"
+   ],
+   [
+    "Costa Rica",
+    "3-methylphenol",
+    "smoky, phenolic",
+    "4.75",
+    "6.07"
+   ],
+   [
+    "Costa Rica",
+    "4-methylphenol",
+    "phenolic, horse stable",
+    "3.32",
+    "2.94"
+   ],
+   [
+    "Costa Rica",
+    "3-ethylphenol",
+    "smoky, phenolic",
+    "1.12",
+    "2.25"
+   ],
+   [
+    "Costa Rica",
+    "4-ethylphenol",
+    "leathery, horse stable, smoky, phenolic",
+    "1.62",
+    "45.1"
+   ],
+   [
+    "Costa Rica",
+    "2-methoxyphenol",
+    "smoky, sweet",
+    "100",
+    "1000"
+   ],
+   [
+    "Costa Rica",
+    "2,6-dimethoxyphenol",
+    "smoky, sweet, clove",
+    "6.51",
+    "8.68"
+   ],
+   [
+    "Costa Rica",
+    "Geosmin",
+    "musty, earthy, beetroot",
+    "0.111",
+    "0.0794"
+   ],
+   [
+    "Costa Rica",
+    "Oct-1-en-3-one",
+    "mushroom",
+    "0.738",
+    "2.34"
+   ],
+   [
+    "Costa Rica",
+    "Acetic acid",
+    "vinegar",
+    "2,510,000",
+    "1,080,000"
+   ],
+   [
+    "Costa Rica",
+    "2-methylpropanoic acid",
+    "sweaty, cheesy",
+    "29,000",
+    "25,900"
+   ],
+   [
+    "Costa Rica",
+    "Butanoic acid",
+    "vomit, sweaty, rancid",
+    "1070",
+    "6180"
+   ],
+   [
+    "Costa Rica",
+    "2-methylbutanoic acid",
+    "sweaty, cheesy",
+    "9790",
+    "7370"
+   ],
+   [
+    "Costa Rica",
+    "3-methylbutanoic acid",
+    "sweaty, cheesy",
+    "19,100",
+    "18,400"
+   ]
+  ],
+  "Says": [
+   "Micrograms in a kilogram of nibs, the mean of three."
+  ]
+ },
+ {
+  "ID": "laboratories",
+  "Study": "PMC9247699",
+  "Name": "Ten laboratories, one material",
+  "Heads": [
+   "Material",
+   "least",
+   "most"
+  ],
+  "Rows": [
+   [
+    "Milk chocolate 1",
+    "0.6",
+    "1.4"
+   ],
+   [
+    "Milk chocolate 2",
+    "0.6",
+    "1.4"
+   ],
+   [
+    "Baking chocolate 1",
+    "7.1",
+    "8.8"
+   ],
+   [
+    "Baking chocolate 2",
+    "6.6",
+    "8.8"
+   ],
+   [
+    "Cocoa liquor 1",
+    "14.2",
+    "25.9"
+   ],
+   [
+    "Cocoa liquor 2",
+    "14.3",
+    "20.4"
+   ],
+   [
+    "Cocoa powder 1",
+    "12.4",
+    "14.9"
+   ],
+   [
+    "Cocoa powder 2",
+    "12",
+    "14.6"
+   ],
+   [
+    "Ready-to-mix supplement 1",
+    "71.7",
+    "124"
+   ],
+   [
+    "Ready-to-mix supplement 2",
+    "73.1",
+    "121.6"
+   ],
+   [
+    "Capsule supplement 1",
+    "424",
+    "543"
+   ],
+   [
+    "Capsule supplement 2",
+    "397.8",
+    "528.4"
+   ],
+   [
+    "Cocoa extract 1",
+    "445",
+    "575.6"
+   ],
+   [
+    "Cocoa extract 2",
+    "457.6",
+    "582.4"
+   ]
+  ],
+  "Says": [
+   "Flavanols in milligrams in a gram. The same material went to ten laboratories, which did not know what it was."
+  ]
+ },
+ {
+  "ID": "grain-in-hours",
+  "Study": "PMC7483446",
+  "Name": "Grain, hour by hour",
+  "Heads": [
+   "Warmth",
+   "Hours",
+   "Largest grains, micrometres"
+  ],
+  "Rows": [
+   [
+    "16 °C",
+    "0",
+    "50 and more"
+   ],
+   [
+    "16 °C",
+    "8",
+    "20 to 25"
+   ],
+   [
+    "16 °C",
+    "16",
+    "15 to 20"
+   ],
+   [
+    "16 °C",
+    "24",
+    "10 to 15"
+   ],
+   [
+    "24 °C",
+    "0",
+    "50 and more"
+   ],
+   [
+    "24 °C",
+    "8",
+    "20 to 25"
+   ],
+   [
+    "24 °C",
+    "16",
+    "15 to 20"
+   ],
+   [
+    "24 °C",
+    "24",
+    "10 to 15"
+   ],
+   [
+    "38 °C",
+    "0",
+    "50 and more"
+   ],
+   [
+    "38 °C",
+    "8",
+    "20 to 25"
+   ],
+   [
+    "38 °C",
+    "16",
+    "15 to 20"
+   ],
+   [
+    "38 °C",
+    "24",
+    "10 to 15"
+   ]
+  ],
+  "Says": [
+   "Read by eye from a gauge for grinding."
+  ]
+ },
+ {
+  "ID": "grain-by-laser",
+  "Study": "PMC11547402",
+  "Name": "Grain in three batches",
+  "Heads": [
+   "Batch",
+   "a tenth below",
+   "half below",
+   "nine tenths below",
+   "Fat, %"
+  ],
+  "Rows": [
+   [
+    "F1",
+    "2.72",
+    "8.74",
+    "28",
+    "30.57"
+   ],
+   [
+    "F2",
+    "2.42",
+    "7.78",
+    "22.9",
+    "30.62"
+   ],
+   [
+    "F3",
+    "2.76",
+    "9.04",
+    "30.3",
+    "29.76"
+   ]
+  ],
+  "Says": [
+   "Micrometres, by volume. This is another kind of measurement than a gauge read by eye."
+  ]
+ },
+ {
+  "ID": "emulsifiers",
+  "Study": "PMC11547402",
+  "Name": "Lecithin and PGPR",
+  "Heads": [
+   "Batch",
+   "Lecithin, %",
+   "PGPR, %",
+   "Yield stress, Pa"
+  ],
+  "Rows": [
+   [
+    "F1",
+    "0.3",
+    "0.2",
+    "2.37"
+   ],
+   [
+    "F1",
+    "0.5",
+    "0.2",
+    "5.42"
+   ],
+   [
+    "F1",
+    "0.7",
+    "0.2",
+    "9.91"
+   ],
+   [
+    "F1",
+    "0.9",
+    "0.2",
+    "14.78"
+   ],
+   [
+    "F1",
+    "1.1",
+    "0.2",
+    "21.02"
+   ],
+   [
+    "F2",
+    "0.3",
+    "0.2",
+    "3.80"
+   ],
+   [
+    "F2",
+    "0.5",
+    "0.2",
+    "7.57"
+   ],
+   [
+    "F2",
+    "0.7",
+    "0.2",
+    "14.26"
+   ],
+   [
+    "F2",
+    "0.9",
+    "0.2",
+    "19.98"
+   ],
+   [
+    "F2",
+    "1.1",
+    "0.2",
+    "25.19"
+   ],
+   [
+    "F3",
+    "0.3",
+    "0.2",
+    "1.43"
+   ],
+   [
+    "F3",
+    "0.5",
+    "0.2",
+    "4.62"
+   ],
+   [
+    "F3",
+    "0.7",
+    "0.2",
+    "6.35"
+   ],
+   [
+    "F3",
+    "0.9",
+    "0.2",
+    "12.34"
+   ],
+   [
+    "F3",
+    "1.1",
+    "0.2",
+    "15.82"
+   ],
+   [
+    "F1",
+    "0.3",
+    "0.2",
+    "3.71"
+   ],
+   [
+    "F1",
+    "0.3",
+    "0.3",
+    "0.47"
+   ],
+   [
+    "F1",
+    "0.3",
+    "0.35",
+    "0.16"
+   ],
+   [
+    "F1",
+    "0.3",
+    "0.4",
+    "0.03"
+   ],
+   [
+    "F1",
+    "0.3",
+    "0.6",
+    "not known"
+   ],
+   [
+    "F1",
+    "0.3",
+    "0.8",
+    "not known"
+   ],
+   [
+    "F2",
+    "0.3",
+    "0.2",
+    "5.22"
+   ],
+   [
+    "F2",
+    "0.3",
+    "0.3",
+    "0.18"
+   ],
+   [
+    "F2",
+    "0.3",
+    "0.4",
+    "not known"
+   ],
+   [
+    "F2",
+    "0.3",
+    "0.6",
+    "not known"
+   ],
+   [
+    "F2",
+    "0.3",
+    "0.8",
+    "not known"
+   ],
+   [
+    "F3",
+    "0.3",
+    "0.2",
+    "1.89"
+   ],
+   [
+    "F3",
+    "0.3",
+    "0.3",
+    "1.62"
+   ],
+   [
+    "F3",
+    "0.3",
+    "0.4",
+    "not known"
+   ],
+   [
+    "F3",
+    "0.3",
+    "0.6",
+    "not known"
+   ],
+   [
+    "F3",
+    "0.3",
+    "0.8",
+    "not known"
+   ]
+  ],
+  "Says": [
+   "Yield stress by Casson's formula. Where the paper prints none, it is not known."
+  ]
+ },
+ {
+  "ID": "grain-and-flow",
+  "Study": "PMC12984600",
+  "Name": "Grain and flow together",
+  "Heads": [
+   "Largest grains, micrometres",
+   "Emulsifier, %",
+   "Viscosity, Pa s",
+   "Yield stress, Pa",
+   "Hardness, gf"
+  ],
+  "Rows": [
+   [
+    "20",
+    "0.2",
+    "2.27",
+    "2.60",
+    "2830.04"
+   ],
+   [
+    "35",
+    "0.2",
+    "1.82",
+    "1.84",
+    "2479.73"
+   ],
+   [
+    "50",
+    "0.2",
+    "1.47",
+    "1.49",
+    "2224.47"
+   ],
+   [
+    "20",
+    "0.8",
+    "1.23",
+    "4.81",
+    "2537.16"
+   ],
+   [
+    "35",
+    "0.8",
+    "1.06",
+    "2.87",
+    "2240.34"
+   ],
+   [
+    "50",
+    "0.8",
+    "0.93",
+    "1.88",
+    "2003.19"
+   ]
+  ],
+  "Says": [
+   "Nine tenths of the milk chocolate were of grains below the size named."
+  ]
+ },
+ {
+  "ID": "conching-flow",
+  "Study": "PMC8123309",
+  "Name": "Flow while it is conched",
+  "Heads": [
+   "Warmth",
+   "Hours",
+   "Yield stress, Pa",
+   "Viscosity, Pa s"
+  ],
+  "Rows": [
+   [
+    "50 °C",
+    "1",
+    "5.28",
+    "2.61"
+   ],
+   [
+    "50 °C",
+    "2",
+    "4.83",
+    "2.78"
+   ],
+   [
+    "50 °C",
+    "3",
+    "3.75",
+    "2.21"
+   ],
+   [
+    "55 °C",
+    "1",
+    "4.64",
+    "2.80"
+   ],
+   [
+    "55 °C",
+    "2",
+    "4.44",
+    "2.61"
+   ],
+   [
+    "55 °C",
+    "3",
+    "3.93",
+    "2.42"
+   ],
+   [
+    "60 °C",
+    "1",
+    "3.89",
+    "1.95"
+   ],
+   [
+    "60 °C",
+    "2",
+    "3.55",
+    "1.95"
+   ],
+   [
+    "60 °C",
+    "3",
+    "3.54",
+    "1.85"
+   ]
+  ],
+  "Says": [
+   "Milk chocolate, conched on a machine of a laboratory."
+  ]
+ },
+ {
+  "ID": "alkaloids-pmc6254055",
+  "Study": "PMC6254055",
+  "Name": "Three chocolates of one market",
+  "Heads": [
+   "Sample",
+   "Theobromine"
+  ],
+  "Rows": [
+   [
+    "Dark chocolate",
+    "883.11"
+   ],
+   [
+    "Milk chocolate",
+    "125.154"
+   ],
+   [
+    "White chocolate",
+    "too little to measure"
+   ]
+  ],
+  "Says": [
+   "Milligrams in 100 g, in chocolate as sold."
+  ]
+ },
+ {
+  "ID": "alkaloids-pmc5302282",
+  "Study": "PMC5302282",
+  "Name": "Cocoa mass and powder",
+  "Heads": [
+   "Sample",
+   "Theobromine",
+   "Caffeine"
+  ],
+  "Rows": [
+   [
+    "Cocoa mass",
+    "15.17",
+    "1.19"
+   ],
+   [
+    "Cocoa powder",
+    "29.21",
+    "2.15"
+   ]
+  ],
+  "Says": [
+   "Milligrams in a gram, in the material as it is."
+  ]
+ },
+ {
+  "ID": "alkaloids-pmc6723343",
+  "Study": "PMC6723343",
+  "Name": "Beans, raw and roasted",
+  "Heads": [
+   "Sample",
+   "Theobromine",
+   "Caffeine"
+  ],
+  "Rows": [
+   [
+    "Ecuador, Nacional Forastero 2015, not roasted",
+    "8.65",
+    "2.01"
+   ],
+   [
+    "Madagascar, Trinitario 2015, not roasted",
+    "1.95",
+    "0.27"
+   ],
+   [
+    "Peru, Forastero 2015, not roasted",
+    "7.81",
+    "1.89"
+   ],
+   [
+    "Peru, Forastero 2016, not roasted",
+    "7.69",
+    "1.70"
+   ],
+   [
+    "Indonesia, Criollo 2016, not roasted",
+    "7.61",
+    "0.96"
+   ],
+   [
+    "Peru, Forastero 2016, not roasted",
+    "8.49",
+    "3.81"
+   ],
+   [
+    "Peru, Forastero 2016, roasted at 95 °C",
+    "8.52",
+    "2.81"
+   ],
+   [
+    "Peru, Forastero 2016, roasted at 110 °C",
+    "7.68",
+    "2.18"
+   ],
+   [
+    "Peru, Forastero 2016, roasted at 125 °C",
+    "7.14",
+    "1.60"
+   ],
+   [
+    "Nicaragua, Trinitario 2016, not roasted",
+    "8.08",
+    "2.60"
+   ],
+   [
+    "Nicaragua, Trinitario 2016, roasted at 95 °C",
+    "10.08",
+    "2.04"
+   ],
+   [
+    "Nicaragua, Trinitario 2016, roasted at 110 °C",
+    "6.68",
+    "2.03"
+   ]
+  ],
+  "Says": [
+   "Milligrams in a gram, in nibs."
+  ]
+ },
+ {
+  "ID": "alkaloids-pmc9118492",
+  "Study": "PMC9118492",
+  "Name": "Five beans of Tolima",
+  "Heads": [
+   "Sample",
+   "Theobromine",
+   "Caffeine"
+  ],
+  "Rows": [
+   [
+    "Tolima, Colombia, UTLP02",
+    "6.02",
+    "0.51"
+   ],
+   [
+    "Tolima, Colombia, UTGC01",
+    "6.41",
+    "1.08"
+   ],
+   [
+    "Tolima, Colombia, UTLM02",
+    "7.12",
+    "0.91"
+   ],
+   [
+    "Tolima, Colombia, UTVE01",
+    "5.63",
+    "2.31"
+   ],
+   [
+    "Tolima, Colombia, CCN51",
+    "5.35",
+    "0.52"
+   ]
+  ],
+  "Says": [
+   "Milligrams in a gram, in beans with the fat taken out."
+  ]
+ },
+ {
+  "ID": "alkaloids-pmc10742476",
+  "Study": "PMC10742476",
+  "Name": "One bean of Ecuador",
+  "Heads": [
+   "Sample",
+   "Theobromine",
+   "Caffeine"
+  ],
+  "Rows": [
+   [
+    "Ecuador, CCN-51, usual treatment",
+    "7.29",
+    "1.02"
+   ]
+  ],
+  "Says": [
+   "Milligrams in a gram, in dry cocoa."
+  ]
+ },
+ {
+  "ID": "alkaloids-pmc13543694",
+  "Study": "PMC13543694",
+  "Name": "Two soils of the Amazon",
+  "Heads": [
+   "Sample",
+   "Theobromine",
+   "Caffeine"
+  ],
+  "Rows": [
+   [
+    "Brazilian Amazon, floodplain",
+    "4.72",
+    "2.65"
+   ],
+   [
+    "Brazilian Amazon, upland",
+    "5.40",
+    "1.16"
+   ]
+  ],
+  "Says": [
+   "Milligrams in a gram, in dry matter."
+  ]
+ },
+ {
+  "ID": "alkaloids-pmc3548827",
+  "Study": "PMC3548827",
+  "Name": "Beans of Waslala",
+  "Heads": [
+   "Sample",
+   "Theobromine",
+   "Caffeine"
+  ],
+  "Rows": [
+   [
+    "Waslala, Nicaragua, fermented",
+    "1.04",
+    "0.254"
+   ]
+  ],
+  "Says": [
+   "Per cent, in dry matter."
+  ]
+ },
+ {
+  "ID": "set-at",
+  "Study": "PMC9222970",
+  "Name": "Set at five temperatures",
+  "Heads": [
+   "Set at",
+   "Melts at its peak"
+  ],
+  "Rows": [
+   [
+    "15 °C",
+    "25.80 °C"
+   ],
+   [
+    "16 °C",
+    "26.27 °C"
+   ],
+   [
+    "17 °C",
+    "26.69 °C"
+   ],
+   [
+    "18 °C",
+    "27.01 °C"
+   ],
+   [
+    "19 °C",
+    "27.42 °C"
+   ]
+  ],
+  "Says": [
+   "Cocoa butter: the warmer it sets, the warmer it melts."
+  ]
+ },
+ {
+  "ID": "smells",
+  "Study": "PMC10180179",
+  "Name": "What each compound smells of",
+  "Heads": [
+   "Compound",
+   "Smell"
+  ],
+  "Rows": [
+   [
+    "3-methylbutanal",
+    "chocolate"
+   ],
+   [
+    "Acetoin",
+    "buttery"
+   ],
+   [
+    "Acetophenone",
+    "must, flower, almond, sweet"
+   ],
+   [
+    "Benzaldehyde",
+    "nutty, almond"
+   ],
+   [
+    "Isoamyl acetate",
+    "fruity, banana"
+   ],
+   [
+    "Trimethylpyrazine",
+    "cocoa, roasted, cooked"
+   ],
+   [
+    "2-methylbutanal",
+    "chocolate"
+   ],
+   [
+    "2-phenylethanol",
+    "rose, lilac, flowery, caramel"
+   ],
+   [
+    "Acetic acid",
+    "sour, astringent, vinegar"
+   ],
+   [
+    "Ethyl acetate",
+    "pineapple"
+   ],
+   [
+    "Phenylacetaldehyde",
+    "berry, geranium, honey"
+   ],
+   [
+    "Tetramethylpyrazine",
+    "milk-coffee, roasted, chocolate"
+   ],
+   [
+    "2,3-butanediol",
+    "sweet"
+   ],
+   [
+    "2,3-butanediol",
+    "sweet"
+   ],
+   [
+    "2-acetylpyrrole",
+    "bread, cocoa, hazelnut, licorice, walnut"
+   ],
+   [
+    "3-methylbutanol",
+    "pungent, repulsive taste"
+   ],
+   [
+    "Diacetyl",
+    "buttery"
+   ],
+   [
+    "1,3-diacetoxypropane",
+    "acetic, fruit"
+   ],
+   [
+    "2,3-dimethylpyrazine",
+    "cooked, nutty"
+   ],
+   [
+    "2-methylpropan-1-ol",
+    "sweet, whiskey"
+   ],
+   [
+    "2-methylpropanal",
+    "chocolate"
+   ],
+   [
+    "Acetaldehyde",
+    "tart (acidic), pungent fruity"
+   ],
+   [
+    "Acetoin acetate",
+    "fruit"
+   ],
+   [
+    "Acetol",
+    "pungent, sweet, caramel-like"
+   ],
+   [
+    "Butyrolactone",
+    "sweet, caramel-like"
+   ],
+   [
+    "Decane",
+    "gasoline-like"
+   ],
+   [
+    "Diethyl butanedioate",
+    "cotton, fabric, floral, fruit"
+   ],
+   [
+    "Dimethyl sulfide",
+    "unpleasant, cabbage-like"
+   ],
+   [
+    "Furfuryl alcohol",
+    "bitter"
+   ],
+   [
+    "Pentan-2-ol",
+    "fuel oil, green"
+   ],
+   [
+    "Propylene glycol diacetate",
+    "fruit"
+   ],
+   [
+    "Toluene",
+    "fuel-like"
+   ]
+  ],
+  "Says": [
+   "The words are the paper's own."
+  ]
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "ID": "burns",
+  "Title": "Hot sugar: mind your hands",
+  "Words": [
+   "Scalds are caused by hot liquids or steam.",
+   "Hold the burn or scald under cool running water for 20 minutes."
+  ],
+  "Seen": "page looked over 31 March 2026, copied 28 December 2026",
+  "From": {
+   "Name": "NHS website, Burns and scalds",
+   "Address": "https://www.nhs.uk/conditions/burns-and-scalds/",
+   "Licence": "Open Government Licence v3.0"
+  },
+  "Must": "Information from the NHS website is licensed under the Open Government Licence v3.0"
+ },
+ {
+  "ID": "chill",
+  "Title": "Keeping it cold",
+  "Words": [
+   "Your fridge should be set between 0 and 5°C.",
+   "Keep chilled food out of the fridge for the shortest time possible during preparation (a maximum of four hours)."
+  ],
+  "Seen": "page of 18 December 2017, copied 28 December 2026",
+  "From": {
+   "Name": "Food Standards Agency, How to chill, freeze and defrost food safely",
+   "Address": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "eggs",
+  "Title": "Raw or lightly cooked egg",
+  "Words": [
+   "For recipes that call for eggs that are raw or undercooked when the dish is served — like Caesar salad dressing and homemade ice cream — use either shell eggs that have been treated to destroy Salmonella, by pasteurization or another approved method, or pasteurized egg products."
+  ],
+  "Seen": "copied 28 December 2026",
+  "From": {
+   "Name": "U.S. Food and Drug Administration, What You Need to Know About Egg Safety",
+   "Address": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+   "Licence": "Public domain"
+  }
+ }
+]

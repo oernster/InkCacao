@@ -1,0 +1,398 @@
+[
+ {
+  "ID": "daloa",
+  "Code": "CI",
+  "Lon": -6.45,
+  "Lat": 6.8833
+ },
+ {
+  "ID": "abengourou",
+  "Code": "CI",
+  "Lon": -3.4833,
+  "Lat": 6.7333
+ },
+ {
+  "ID": "man",
+  "Code": "CI",
+  "Lon": -7.55,
+  "Lat": 7.4
+ },
+ {
+  "ID": "ahafo-region",
+  "Code": "GH",
+  "Lon": -2.45,
+  "Lat": 7
+ },
+ {
+  "ID": "akuapim-mampong",
+  "Code": "GH",
+  "Lon": -0.1403,
+  "Lat": 5.9142
+ },
+ {
+  "ID": "huni-valley",
+  "Code": "GH",
+  "Lon": -1.9169,
+  "Lat": 5.4706
+ },
+ {
+  "ID": "sefwi-bodi",
+  "Code": "GH",
+  "Lon": -2.7531,
+  "Lat": 6.22
+ },
+ {
+  "ID": "koforidua",
+  "Code": "GH",
+  "Lon": -0.25,
+  "Lat": 6.0833
+ },
+ {
+  "ID": "ondo-state",
+  "Code": "NG",
+  "Lon": 5.0833,
+  "Lat": 7.1667
+ },
+ {
+  "ID": "idanre",
+  "Code": "NG",
+  "Lon": 5.1322,
+  "Lat": 7.0922
+ },
+ {
+  "ID": "centre-region",
+  "Code": "CM",
+  "Lon": 12,
+  "Lat": 4.75
+ },
+ {
+  "ID": "south-region",
+  "Code": "CM",
+  "Lon": 11.75,
+  "Lat": 2.5
+ },
+ {
+  "ID": "ebolowa",
+  "Code": "CM",
+  "Lon": 11.15,
+  "Lat": 2.9167
+ },
+ {
+  "ID": "bioko",
+  "Code": "GQ",
+  "Lon": 8.7,
+  "Lat": 3.5
+ },
+ {
+  "ID": "principe",
+  "Code": "ST",
+  "Lon": 7.4,
+  "Lat": 1.6167
+ },
+ {
+  "ID": "sundy",
+  "Code": "ST",
+  "Lon": 7.3842,
+  "Lat": 1.6694
+ },
+ {
+  "ID": "terreiro-velho",
+  "Code": "ST",
+  "Lon": 7.4227,
+  "Lat": 1.6115
+ },
+ {
+  "ID": "bundibugyo-district",
+  "Code": "UG",
+  "Lon": 30.0667,
+  "Lat": 0.7167
+ },
+ {
+  "ID": "kyela-district",
+  "Code": "TZ",
+  "Lon": 33.875,
+  "Lat": -9.625
+ },
+ {
+  "ID": "morogoro-region",
+  "Code": "TZ",
+  "Lon": 37.6591,
+  "Lat": -6.8278
+ },
+ {
+  "ID": "ambanja",
+  "Code": "MG",
+  "Lon": 48.4522,
+  "Lat": -13.6786
+ },
+ {
+  "ID": "sambirano-river",
+  "Code": "MG",
+  "Lon": 48.3336,
+  "Lat": -13.6172
+ },
+ {
+  "ID": "bahia",
+  "Code": "BR",
+  "Lon": -41,
+  "Lat": -12
+ },
+ {
+  "ID": "ilheus",
+  "Code": "BR",
+  "Lon": -39.0489,
+  "Lat": -14.7889
+ },
+ {
+  "ID": "itabuna",
+  "Code": "BR",
+  "Lon": -39.28,
+  "Lat": -14.7858
+ },
+ {
+  "ID": "itacare",
+  "Code": "BR",
+  "Lon": -38.9961,
+  "Lat": -14.2781
+ },
+ {
+  "ID": "para",
+  "Code": "BR",
+  "Lon": -52.7333,
+  "Lat": -5.6667
+ },
+ {
+  "ID": "rondonia",
+  "Code": "BR",
+  "Lon": -62.76,
+  "Lat": -10.9
+ },
+ {
+  "ID": "cacaulandia",
+  "Code": "BR",
+  "Lon": -62.8953,
+  "Lat": -10.3392
+ },
+ {
+  "ID": "los-rios-province",
+  "Code": "EC",
+  "Lon": -79.45,
+  "Lat": -1.7667
+ },
+ {
+  "ID": "manabi-province",
+  "Code": "EC",
+  "Lon": -80.4506,
+  "Lat": -1.0522
+ },
+ {
+  "ID": "vinces",
+  "Code": "EC",
+  "Lon": -79.7333,
+  "Lat": -1.55
+ },
+ {
+  "ID": "department-of-amazonas",
+  "Code": "PE",
+  "Lon": -77.85,
+  "Lat": -6.22
+ },
+ {
+  "ID": "tingo-maria",
+  "Code": "PE",
+  "Lon": -75.9975,
+  "Lat": -9.2953
+ },
+ {
+  "ID": "san-vicente-de-chucuri",
+  "Code": "CO",
+  "Lon": -73.4167,
+  "Lat": 6.8833
+ },
+ {
+  "ID": "tumaco",
+  "Code": "CO",
+  "Lon": -78.7647,
+  "Lat": 1.8067
+ },
+ {
+  "ID": "arauca-department",
+  "Code": "CO",
+  "Lon": -70.75,
+  "Lat": 7.0833
+ },
+ {
+  "ID": "chuao",
+  "Code": "VE",
+  "Lon": -67.5272,
+  "Lat": 10.4933
+ },
+ {
+  "ID": "barlovento",
+  "Code": "VE",
+  "Lon": -66.7666,
+  "Lat": 10.4333
+ },
+ {
+  "ID": "el-seibo",
+  "Code": "DO",
+  "Lon": -69.042,
+  "Lat": 18.763
+ },
+ {
+  "ID": "grande-riviere-du-nord",
+  "Code": "HT",
+  "Lon": -72.1833,
+  "Lat": 19.5833
+ },
+ {
+  "ID": "baracoa",
+  "Code": "CU",
+  "Lon": -74.5106,
+  "Lat": 20.3486
+ },
+ {
+  "ID": "grande-riviere",
+  "Code": "TT",
+  "Lon": -61.05,
+  "Lat": 10.8333
+ },
+ {
+  "ID": "saint-patrick-parish",
+  "Code": "GD",
+  "Lon": -61.6406,
+  "Lat": 12.2031
+ },
+ {
+  "ID": "belmont",
+  "Code": "GD",
+  "Lon": -61.6336,
+  "Lat": 12.1664
+ },
+ {
+  "ID": "toledo-district",
+  "Code": "BZ",
+  "Lon": -88.75,
+  "Lat": 16.3333
+ },
+ {
+  "ID": "bocas-del-toro-province",
+  "Code": "PA",
+  "Lon": -82.2406,
+  "Lat": 9.3406
+ },
+ {
+  "ID": "rivas-department",
+  "Code": "NI",
+  "Lon": -85.5714,
+  "Lat": 11.4478
+ },
+ {
+  "ID": "comalcalco",
+  "Code": "MX",
+  "Lon": -93.2018,
+  "Lat": 18.2801
+ },
+ {
+  "ID": "tabasco",
+  "Code": "MX",
+  "Lon": -92.9194,
+  "Lat": 17.9881
+ },
+ {
+  "ID": "soconusco",
+  "Code": "MX",
+  "Lon": -92.7264,
+  "Lat": 15.3156
+ },
+ {
+  "ID": "nacajuca",
+  "Code": "MX",
+  "Lon": -93.0197,
+  "Lat": 18.1692
+ },
+ {
+  "ID": "south-sulawesi",
+  "Code": "ID",
+  "Lon": 120,
+  "Lat": -3.75
+ },
+ {
+  "ID": "majene-regency",
+  "Code": "ID",
+  "Lon": 119.3751,
+  "Lat": -1.3181
+ },
+ {
+  "ID": "palu",
+  "Code": "ID",
+  "Lon": 119.8594,
+  "Lat": -0.895
+ },
+ {
+  "ID": "kepahiang-regency",
+  "Code": "ID",
+  "Lon": 102.5509,
+  "Lat": -3.6646
+ },
+ {
+  "ID": "tawau",
+  "Code": "MY",
+  "Lon": 117.8944,
+  "Lat": 4.2583
+ },
+ {
+  "ID": "lahad-datu",
+  "Code": "MY",
+  "Lon": 118.34,
+  "Lat": 5.03
+ },
+ {
+  "ID": "adimali",
+  "Code": "IN",
+  "Lon": 76.9561,
+  "Lat": 10.0148
+ },
+ {
+  "ID": "vitla",
+  "Code": "IN",
+  "Lon": 75.122,
+  "Lat": 12.766
+ },
+ {
+  "ID": "central-highlands",
+  "Code": "VN",
+  "Lon": 108.25,
+  "Lat": 13.75
+ },
+ {
+  "ID": "autonomous-region-of-bougainville",
+  "Code": "PG",
+  "Lon": 155,
+  "Lat": -6
+ },
+ {
+  "ID": "kerevat",
+  "Code": "PG",
+  "Lon": 152.0333,
+  "Lat": -4.35
+ },
+ {
+  "ID": "madang",
+  "Code": "PG",
+  "Lon": 145.8,
+  "Lat": -5.2167
+ },
+ {
+  "ID": "yandina",
+  "Code": "SB",
+  "Lon": 159.2167,
+  "Lat": -9.1167
+ },
+ {
+  "ID": "port-olry",
+  "Code": "VU",
+  "Lon": 167.0511,
+  "Lat": -15.0494
+ }
+]

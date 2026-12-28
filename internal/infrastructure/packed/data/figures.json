@@ -1,0 +1,1657 @@
+[
+ {
+  "ID": "usda-sr-legacy-167567",
+  "Table": "USDA SR Legacy",
+  "Food": "Baking chocolate, unsweetened, liquid",
+  "Theobromine": {
+   "Value": 1597.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 47.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167568",
+  "Table": "USDA SR Legacy",
+  "Food": "Baking chocolate, unsweetened, squares",
+  "Theobromine": {
+   "Value": 1297.0,
+   "How": "analysed",
+   "Samples": 3,
+   "Least": 1240.0,
+   "Most": 1360.0
+  },
+  "Caffeine": {
+   "Value": 80.0,
+   "How": "analysed",
+   "Samples": 3,
+   "Least": 80.0,
+   "Most": 80.0
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167571",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, white chocolate",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167587",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, milk chocolate",
+  "Theobromine": {
+   "Value": 205.0,
+   "How": "analysed",
+   "Samples": 8,
+   "Least": 166.0,
+   "Most": 221.0
+  },
+  "Caffeine": {
+   "Value": 20.0,
+   "How": "analysed",
+   "Samples": 9,
+   "Least": 20.0,
+   "Most": 20.0
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167711",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, Chocolate-flavored drink, whey and milk based",
+  "Theobromine": {
+   "Value": 50.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167947",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, TOBLERONE, milk chocolate with honey and almond nougat",
+  "Theobromine": {
+   "Value": 128.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 12.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167976",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, semisweet chocolate",
+  "Theobromine": {
+   "Value": 486.0,
+   "How": "how is not stated",
+   "Samples": 7
+  },
+  "Caffeine": {
+   "Value": 62.0,
+   "How": "how is not stated",
+   "Samples": 6
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167977",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, sweet chocolate",
+  "Theobromine": {
+   "Value": 426.0,
+   "How": "one determination",
+   "Samples": 1
+  },
+  "Caffeine": {
+   "Value": 66.0,
+   "How": "one determination",
+   "Samples": 1
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167987",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, fudge, chocolate, prepared-from-recipe",
+  "Theobromine": {
+   "Value": 130.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 8.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167988",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, fudge, chocolate, with nuts, prepared-from-recipe",
+  "Theobromine": {
+   "Value": 112.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 7.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-167999",
+  "Table": "USDA SR Legacy",
+  "Food": "Baking chocolate, mexican, squares",
+  "Theobromine": {
+   "Value": 231.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 14.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-168000",
+  "Table": "USDA SR Legacy",
+  "Food": "Chocolate-flavored hazelnut spread",
+  "Theobromine": {
+   "Value": 230.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 7.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-168754",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, milk chocolate, with almonds",
+  "Theobromine": {
+   "Value": 183.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 18.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-168760",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, MR. GOODBAR Chocolate Bar",
+  "Theobromine": {
+   "Value": 198.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 18.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-168765",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, ROLO Caramels in Milk Chocolate",
+  "Theobromine": {
+   "Value": 52.0,
+   "How": "worked out from the label",
+   "Samples": 1
+  },
+  "Caffeine": {
+   "Value": 6.0,
+   "How": "worked out from the label",
+   "Samples": 1
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-168817",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, fudge, chocolate marshmallow, with nuts, prepared-by-recipe",
+  "Theobromine": {
+   "Value": 129.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 16.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-169059",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, chocolate covered, caramel with nuts",
+  "Theobromine": {
+   "Value": 113.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 19.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-169593",
+  "Table": "USDA SR Legacy",
+  "Food": "Cocoa, dry powder, unsweetened",
+  "Theobromine": {
+   "Value": 2057.0,
+   "How": "one determination",
+   "Samples": 1
+  },
+  "Caffeine": {
+   "Value": 230.0,
+   "How": "one determination",
+   "Samples": 1
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-169594",
+  "Table": "USDA SR Legacy",
+  "Food": "Cocoa, dry powder, unsweetened, processed with alkali",
+  "Theobromine": {
+   "Value": 2634.0,
+   "How": "one determination",
+   "Samples": 1
+  },
+  "Caffeine": {
+   "Value": 78.0,
+   "How": "one determination",
+   "Samples": 1
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-169630",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, REESE'S, FAST BREAK, milk chocolate peanut butter and soft nougats",
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "worked out by the maker",
+   "Samples": 1
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-169669",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, fudge, chocolate marshmallow, prepared-from-recipe",
+  "Theobromine": {
+   "Value": 139.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 18.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-169690",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, semisweet chocolate, made with butter",
+  "Theobromine": {
+   "Value": 486.0,
+   "How": "how is not stated",
+   "Samples": 7
+  },
+  "Caffeine": {
+   "Value": 62.0,
+   "How": "how is not stated",
+   "Samples": 6
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170271",
+  "Table": "USDA SR Legacy",
+  "Food": "Chocolate, dark, 45-59% cacao solids",
+  "Theobromine": {
+   "Value": 493.0,
+   "How": "analysed",
+   "Samples": 3,
+   "Least": 450.0,
+   "Most": 560.0
+  },
+  "Caffeine": {
+   "Value": 43.0,
+   "How": "analysed",
+   "Samples": 3,
+   "Least": 40.0,
+   "Most": 50.0
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170272",
+  "Table": "USDA SR Legacy",
+  "Food": "Chocolate, dark, 60-69% cacao solids",
+  "Theobromine": {
+   "Value": 632.0,
+   "How": "analysed",
+   "Samples": 3,
+   "Least": 540.0,
+   "Most": 700.0
+  },
+  "Caffeine": {
+   "Value": 86.0,
+   "How": "analysed",
+   "Samples": 3,
+   "Least": 70.0,
+   "Most": 100.0
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170273",
+  "Table": "USDA SR Legacy",
+  "Food": "Chocolate, dark, 70-85% cacao solids",
+  "Theobromine": {
+   "Value": 802.0,
+   "How": "analysed",
+   "Samples": 2,
+   "Least": 710.0,
+   "Most": 940.0
+  },
+  "Caffeine": {
+   "Value": 80.0,
+   "How": "analysed",
+   "Samples": 2,
+   "Least": 80.0,
+   "Most": 80.0
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170274",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, chocolate, dark, NFS (45-59% cacao solids 90%; 60-69% cacao solids 5%; 70-85% cacao solids 5%)",
+  "Theobromine": {
+   "Value": 515.0,
+   "How": "analysed",
+   "Samples": 8,
+   "Least": 450.0,
+   "Most": 940.0
+  },
+  "Caffeine": {
+   "Value": 47.0,
+   "How": "analysed",
+   "Samples": 8,
+   "Least": 40.0,
+   "Most": 100.0
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170282",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, coconut bar, not chocolate covered",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170657",
+  "Table": "USDA SR Legacy",
+  "Food": "Cocoa, dry powder, hi-fat or breakfast, processed with alkali",
+  "Theobromine": {
+   "Value": 2445.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 72.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170669",
+  "Table": "USDA SR Legacy",
+  "Food": "Candies, REESE's Fast Break, milk chocolate, peanut butter, soft nougats, candy bar",
+  "Theobromine": {
+   "Value": 60.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 6.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170879",
+  "Table": "USDA SR Legacy",
+  "Food": "Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D",
+  "Theobromine": {
+   "Value": 23.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170880",
+  "Table": "USDA SR Legacy",
+  "Food": "Milk, chocolate, fluid, commercial, reduced fat, with added vitamin A and vitamin D",
+  "Theobromine": {
+   "Value": 22.0,
+   "How": "analysed",
+   "Samples": 1
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "analysed",
+   "Samples": 1
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170881",
+  "Table": "USDA SR Legacy",
+  "Food": "Milk, chocolate, lowfat, with added vitamin A and vitamin D",
+  "Theobromine": {
+   "Value": 12.0,
+   "How": "analysed",
+   "Samples": 5,
+   "Least": 11.0,
+   "Most": 13.0
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "analysed",
+   "Samples": 5,
+   "Least": 1.0,
+   "Most": 2.0
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-170910",
+  "Table": "USDA SR Legacy",
+  "Food": "Milk, chocolate, lowfat, reduced sugar",
+  "Theobromine": {
+   "Value": 6.0,
+   "How": "analysed",
+   "Samples": 4,
+   "Least": 5.0,
+   "Most": 6.0
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "analysed",
+   "Samples": 4,
+   "Least": 0.0,
+   "Most": 0.0
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-171277",
+  "Table": "USDA SR Legacy",
+  "Food": "Milk, chocolate beverage, hot cocoa, homemade",
+  "Theobromine": {
+   "Value": 68.0,
+   "How": "worked out from other foods"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "worked out from other foods"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-171303",
+  "Table": "USDA SR Legacy",
+  "Food": "Milk, chocolate, fat free, with added vitamin A and vitamin D",
+  "Theobromine": {
+   "Value": 22.0,
+   "How": "analysed",
+   "Samples": 1
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "analysed",
+   "Samples": 1
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-171421",
+  "Table": "USDA SR Legacy",
+  "Food": "Oil, cocoa butter",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "taken as none"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "taken as none"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-171874",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, chocolate malt powder, prepared with 1% milk, fortified",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "taken as none"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "analysed",
+   "Samples": 2,
+   "Least": 1.0,
+   "Most": 1.0
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-171879",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, chocolate-flavor beverage mix, powder, prepared with whole milk",
+  "Theobromine": {
+   "Value": 104.0,
+   "How": "worked out from other foods"
+  },
+  "Caffeine": {
+   "Value": 3.0,
+   "How": "worked out from other foods"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-171886",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, Cocoa mix, no sugar added, powder",
+  "Theobromine": {
+   "Value": 658.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 19.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-173182",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, rich chocolate, powder",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "taken as none"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "worked out from the label"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-173184",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, chocolate malt, powder, prepared with fat free milk",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-173222",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, OVALTINE, chocolate malt powder",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "taken as none"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "worked out from the label"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-173450",
+  "Table": "USDA SR Legacy",
+  "Food": "Milk, chocolate, fluid, commercial, reduced fat, with added calcium",
+  "Theobromine": {
+   "Value": 22.0,
+   "How": "analysed",
+   "Samples": 1
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "analysed",
+   "Samples": 1
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-173600",
+  "Table": "USDA SR Legacy",
+  "Food": "Oil, industrial, palm kernel, confection fat, uses similar to high quality cocoa butter",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-173650",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, dairy drink mix, chocolate, reduced calorie, with aspartame, powder, prepared with water and ice",
+  "Theobromine": {
+   "Value": 73.0,
+   "How": "worked out from other foods"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "worked out from other foods"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-174122",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, Cocoa mix, powder",
+  "Theobromine": {
+   "Value": 323.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 18.0,
+   "How": "how is not stated",
+   "Samples": 10
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-174123",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, Cocoa mix, powder, prepared with water",
+  "Theobromine": {
+   "Value": 44.0,
+   "How": "worked out from other foods"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "worked out from other foods"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-174159",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, chocolate-flavor beverage mix for milk, powder, with added nutrients",
+  "Theobromine": {
+   "Value": 277.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 8.0,
+   "How": "worked out, not measured"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-174160",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, chocolate-flavor beverage mix for milk, powder, with added nutrients, prepared with whole milk",
+  "Theobromine": {
+   "Value": 23.0,
+   "How": "worked out from other foods"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "worked out from other foods"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-174824",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, chocolate powder, no sugar added",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "taken as none"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "worked out by the maker"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-174865",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, Malted drink mix, chocolate, with added nutrients, powder, prepared with whole milk",
+  "Theobromine": {
+   "Value": 28.0,
+   "How": "worked out from other foods"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "worked out from other foods"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-174866",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, malted drink mix, chocolate, powder",
+  "Theobromine": {
+   "Value": 345.0,
+   "How": "worked out, not measured"
+  },
+  "Caffeine": {
+   "Value": 37.0,
+   "How": "how is not stated",
+   "Samples": 2
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-174867",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, Malted drink mix, chocolate, powder, prepared with whole milk",
+  "Theobromine": {
+   "Value": 28.0,
+   "How": "worked out from other foods"
+  },
+  "Caffeine": {
+   "Value": 3.0,
+   "How": "worked out from other foods"
+  }
+ },
+ {
+  "ID": "usda-sr-legacy-175092",
+  "Table": "USDA SR Legacy",
+  "Food": "Beverages, cocoa mix, with aspartame, powder, prepared with water",
+  "Theobromine": {
+   "Value": 51.0,
+   "How": "worked out from other foods"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "worked out from other foods"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-69",
+  "Table": "Canadian Nutrient File",
+  "Food": "Milk, fluid, chocolate, whole",
+  "Theobromine": {
+   "Value": 23.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-70",
+  "Table": "Canadian Nutrient File",
+  "Food": "Milk, fluid, chocolate, partly skimmed, 2% M.F.",
+  "Theobromine": {
+   "Value": 22.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-71",
+  "Table": "Canadian Nutrient File",
+  "Food": "Hot chocolate, cocoa, homemade, prepared with 2% M.F. milk",
+  "Theobromine": {
+   "Value": 68.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-116",
+  "Table": "Canadian Nutrient File",
+  "Food": "Hot chocolate, cocoa, homemade, prepared with whole milk",
+  "Theobromine": {
+   "Value": 23.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-429",
+  "Table": "Canadian Nutrient File",
+  "Food": "Vegetable oil, cocoa butter",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-2864",
+  "Table": "Canadian Nutrient File",
+  "Food": "Beverage mix, chocolate flavour, powder",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-2869",
+  "Table": "Canadian Nutrient File",
+  "Food": "Hot chocolate, mix, powder",
+  "Theobromine": {
+   "Value": 323.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 18.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-2871",
+  "Table": "Canadian Nutrient File",
+  "Food": "Hot chocolate, mix, powder, prepared with water",
+  "Theobromine": {
+   "Value": 44.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-2900",
+  "Table": "Canadian Nutrient File",
+  "Food": "Malted milk, chocolate flavour, fortified powder",
+  "Theobromine": {
+   "Value": 345.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 28.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-2902",
+  "Table": "Canadian Nutrient File",
+  "Food": "Malted milk, chocolate flavour, powder",
+  "Theobromine": {
+   "Value": 345.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 37.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-2903",
+  "Table": "Canadian Nutrient File",
+  "Food": "Malted milk, chocolate flavour, powder, with whole milk",
+  "Theobromine": {
+   "Value": 28.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 3.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-2953",
+  "Table": "Canadian Nutrient File",
+  "Food": "Hot chocolate, with artificial sweetener, mix, powder",
+  "Theobromine": {
+   "Value": 658.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 19.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-2970",
+  "Table": "Canadian Nutrient File",
+  "Food": "Hot chocolate, with artificial sweetener, mix, powder, prepared with water",
+  "Theobromine": {
+   "Value": 51.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4146",
+  "Table": "Canadian Nutrient File",
+  "Food": "Sweets, baking chocolate, unsweetened, liquid",
+  "Theobromine": {
+   "Value": 1597.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 47.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4147",
+  "Table": "Canadian Nutrient File",
+  "Food": "Sweets, baking chocolate, unsweetened, square",
+  "Theobromine": {
+   "Value": 1297.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 80.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4148",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, bars / chips, semisweet chocolate",
+  "Theobromine": {
+   "Value": 486.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 62.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4149",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, bars, sweet chocolate",
+  "Theobromine": {
+   "Value": 426.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 66.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4168",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, fudge, chocolate, homemade",
+  "Theobromine": {
+   "Value": 130.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 8.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4169",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, fudge, chocolate with nuts, homemade",
+  "Theobromine": {
+   "Value": 112.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 7.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4186",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, bars / chips, milk chocolate, plain",
+  "Theobromine": {
+   "Value": 205.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 20.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4195",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, bars, Hershey's Milk Chocolate with almonds",
+  "Theobromine": {
+   "Value": 183.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 18.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4201",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, M&M's peanut chocolate candies",
+  "Theobromine": {
+   "Value": 108.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 10.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4202",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, M&M's, plain chocolate candies",
+  "Theobromine": {
+   "Value": 143.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 14.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4211",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, Rolo Caramels in milk chocolate",
+  "Theobromine": {
+   "Value": 52.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 6.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4223",
+  "Table": "Canadian Nutrient File",
+  "Food": "Sweets, cocoa, powder, unsweetened",
+  "Theobromine": {
+   "Value": 2057.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 230.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4224",
+  "Table": "Canadian Nutrient File",
+  "Food": "Sweets, cocoa, powder, unsweetened, dutch process",
+  "Theobromine": {
+   "Value": 2634.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 78.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4297",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, fudge, chocolate marshmallow with nuts, homemade",
+  "Theobromine": {
+   "Value": 129.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 16.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4373",
+  "Table": "Canadian Nutrient File",
+  "Food": "Sweets, chocolate, semisweet, made with butter",
+  "Theobromine": {
+   "Value": 486.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 62.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4380",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, bars / chips, semisweet chocolate with butter",
+  "Theobromine": {
+   "Value": 486.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 62.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-4711",
+  "Table": "Canadian Nutrient File",
+  "Food": "Milk, fluid, chocolate, partly skimmed, 1% M.F.",
+  "Theobromine": {
+   "Value": 12.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-5275",
+  "Table": "Canadian Nutrient File",
+  "Food": "Malted milk, chocolate flavour, powder, with 2% M.F. milk",
+  "Theobromine": {
+   "Value": 27.34,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 2.219,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-5293",
+  "Table": "Canadian Nutrient File",
+  "Food": "Carbonated drinks, chocolate",
+  "Theobromine": {
+   "Value": 63.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-5435",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, Reese's, Fast Break, milk chocolate peanut butter and soft nougat",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-5471",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, M&M's peanut butter chocolate candies",
+  "Theobromine": {
+   "Value": 63.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 6.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-5495",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, M&M's Almond Chocolate Candies",
+  "Theobromine": {
+   "Value": 73.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 7.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-5524",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, caramel with nuts, chocolate covered",
+  "Theobromine": {
+   "Value": 113.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 19.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-5589",
+  "Table": "Canadian Nutrient File",
+  "Food": "Drink, chocolate flavour, whey and milk based",
+  "Theobromine": {
+   "Value": 50.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-6231",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, fudge, chocolate marshmallow, homemade",
+  "Theobromine": {
+   "Value": 139.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 18.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-6636",
+  "Table": "Canadian Nutrient File",
+  "Food": "Hot chocolate, mix, powder, prepared with 2% M.F. milk",
+  "Theobromine": {
+   "Value": 14.234,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 0.628,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-6670",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, chocolate, dark, 45-59% cocoa solids",
+  "Theobromine": {
+   "Value": 493.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 43.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-6671",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, chocolate, dark, 60-69% cocoa solids",
+  "Theobromine": {
+   "Value": 632.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 86.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-6672",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, chocolate, dark, 70-85% cocoa solids",
+  "Theobromine": {
+   "Value": 802.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 80.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-6673",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, chocolate, dark, not further specified",
+  "Theobromine": {
+   "Value": 515.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 47.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-7226",
+  "Table": "Canadian Nutrient File",
+  "Food": "Plant-based beverage, almond beverage, chocolate flavoured, sweetened, fortified, refrigerated",
+  "Theobromine": {
+   "Value": 4.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-7457",
+  "Table": "Canadian Nutrient File",
+  "Food": "Beverage mix, chocolate flavour, powder, no added sugar",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-7477",
+  "Table": "Canadian Nutrient File",
+  "Food": "Beverage mix, chocolate flavour, powder, no added sugar, with 2% M.F. milk",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 0.054,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-7604",
+  "Table": "Canadian Nutrient File",
+  "Food": "Malted milk, chocolate flavour, powder, with 1% M.F. milk",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-7625",
+  "Table": "Canadian Nutrient File",
+  "Food": "Candies, milk chocolate with honey and almond nougat",
+  "Theobromine": {
+   "Value": 128.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 12.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-7711",
+  "Table": "Canadian Nutrient File",
+  "Food": "Milk, fluid, chocolate, reduced sugar, 1% M.F.",
+  "Theobromine": {
+   "Value": 6.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-7712",
+  "Table": "Canadian Nutrient File",
+  "Food": "Milk, fluid, chocolate, no sugar added, 1% M.F.",
+  "Theobromine": {
+   "Value": 6.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "canadian-nutrient-file-7721",
+  "Table": "Canadian Nutrient File",
+  "Food": "Milk, fluid, flavours not chocolate or strawberry, 1% M.G.",
+  "Theobromine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  },
+  "Caffeine": {
+   "Value": 0.0,
+   "How": "copied from the American table"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f001029",
+  "Table": "Australia AFCD 3",
+  "Food": "Beverage base, chocolate flavour, added vitamins & minerals (Milo)",
+  "Caffeine": {
+   "Value": 22.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f001032",
+  "Table": "Australia AFCD 3",
+  "Food": "Beverage base, chocolate flavour, unfortified (Nesquik brand)",
+  "Caffeine": {
+   "Value": 38.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f001036",
+  "Table": "Australia AFCD 3",
+  "Food": "Beverage base, drinking chocolate, unfortified",
+  "Caffeine": {
+   "Value": 37.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002980",
+  "Table": "Australia AFCD 3",
+  "Food": "Cocoa powder",
+  "Caffeine": {
+   "Value": 150.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f001068",
+  "Table": "Australia AFCD 3",
+  "Food": "Beverage, chocolate flavour, from Milo powder, with regular fat cow's milk",
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "worked out from a recipe"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f001073",
+  "Table": "Australia AFCD 3",
+  "Food": "Beverage, chocolate flavour, from Nesquik powder, with regular fat cow's milk",
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "worked out from a recipe"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f001064",
+  "Table": "Australia AFCD 3",
+  "Food": "Beverage, chocolate flavour, from drinking chocolate, with regular fat cow's milk",
+  "Caffeine": {
+   "Value": 2.0,
+   "How": "worked out from a recipe"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f005587",
+  "Table": "Australia AFCD 3",
+  "Food": "Milk, cow, fluid, flavoured, chocolate, reduced fat",
+  "Caffeine": {
+   "Value": 1.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002916",
+  "Table": "Australia AFCD 3",
+  "Food": "Chocolate, compound, cooking",
+  "Caffeine": {
+   "Value": 27.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f009837",
+  "Table": "Australia AFCD 3",
+  "Food": "Chocolate, dark, no added sugar",
+  "Caffeine": {
+   "Value": 57.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002921",
+  "Table": "Australia AFCD 3",
+  "Food": "Chocolate, dark, high cocoa solids",
+  "Caffeine": {
+   "Value": 59.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002929",
+  "Table": "Australia AFCD 3",
+  "Food": "Chocolate, milk",
+  "Caffeine": {
+   "Value": 20.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002934",
+  "Table": "Australia AFCD 3",
+  "Food": "Chocolate, milk, fondant or caramel filled",
+  "Caffeine": {
+   "Value": 16.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002937",
+  "Table": "Australia AFCD 3",
+  "Food": "Chocolate, milk, with dried fruit & nuts",
+  "Caffeine": {
+   "Value": 16.0,
+   "How": "worked out from a recipe"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002939",
+  "Table": "Australia AFCD 3",
+  "Food": "Chocolate, milk, with nuts",
+  "Caffeine": {
+   "Value": 14.0,
+   "How": "worked out from a recipe"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f002946",
+  "Table": "Australia AFCD 3",
+  "Food": "Chocolate, white",
+  "Caffeine": {
+   "Value": 5.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "australia-afcd-3-f008777",
+  "Table": "Australia AFCD 3",
+  "Food": "Spread, hazelnut & chocolate flavoured",
+  "Caffeine": {
+   "Value": 11.0,
+   "How": "analysed"
+  }
+ },
+ {
+  "ID": "frida-6-1-675",
+  "Table": "Frida 6.1",
+  "Food": "Chocolate, milk",
+  "Caffeine": {
+   "Value": 19.4,
+   "How": "analysed",
+   "Samples": 6
+  }
+ },
+ {
+  "ID": "frida-6-1-1022",
+  "Table": "Frida 6.1",
+  "Food": "Chocolate, bitter",
+  "Caffeine": {
+   "Value": 54.0,
+   "How": "analysed",
+   "Samples": 2
+  }
+ },
+ {
+  "ID": "frida-6-1-1107",
+  "Table": "Frida 6.1",
+  "Food": "Milk, skimmed, with chocolate",
+  "Caffeine": {
+   "Value": 1.1,
+   "How": "analysed",
+   "Samples": 3
+  }
+ },
+ {
+  "ID": "frida-6-1-1108",
+  "Table": "Frida 6.1",
+  "Food": "Milk, skimmed, with chocolate (UHT)",
+  "Caffeine": {
+   "Value": 1.1,
+   "How": "analysed",
+   "Samples": 3
+  }
+ },
+ {
+  "ID": "frida-6-1-1189",
+  "Table": "Frida 6.1",
+  "Food": "Milk, with chocolate, partly skimmed, 1.5 % fat (UHT)",
+  "Caffeine": {
+   "Value": 1.1,
+   "How": "analysed",
+   "Samples": 3
+  }
+ },
+ {
+  "ID": "frida-6-1-1205",
+  "Table": "Frida 6.1",
+  "Food": "Milk, with chocolate, partly skimmed, 1.5 % fat",
+  "Caffeine": {
+   "Value": 1.1,
+   "How": "analysed",
+   "Samples": 3
+  }
+ },
+ {
+  "ID": "frida-6-1-1256",
+  "Table": "Frida 6.1",
+  "Food": "Cocoa, powder",
+  "Caffeine": {
+   "Value": 314.0,
+   "How": "from another work"
+  }
+ }
+]
