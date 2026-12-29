@@ -2,6 +2,7 @@
 
 The requirements live in [REQUIREMENTS.md](REQUIREMENTS.md). The approved screens
 are the golden images in `cmd/screenshot/testdata`, one for each layout.
+[DECISIONS-TRADEOFFS.md](DECISIONS-TRADEOFFS.md) says what was chosen, over what and at what cost.
 
 ## 1. Invariants
 
@@ -9,7 +10,7 @@ are the golden images in `cmd/screenshot/testdata`, one for each layout.
 |---|---|---|
 | I-1 | Dependencies point inwards: `ui → application → domain ← infrastructure`, across this module and the shared one alike | `tests/structural/structural_test.go`, which runs the shared guards (`remarkablepro-common/archtest`) |
 | I-2 | The domain imports no I/O, concurrency or randomness package and never reads the wall clock | the same guard |
-| I-3 | One home for colours, `internal/ui/theme`; pure hues, black, white and greys only | the same guard; `internal/ui/theme/theme_test.go` |
+| I-3 | One home for colours, the shared `ui/theme`; pure hues, black, white and greys only | the same guard; the shared `ui/theme` tests |
 | I-4 | No user-specific data in source, tests or docs | the same guard |
 | I-5 | No Go file over 400 lines; none in the 381 to 399 band | the same guard |
 | I-6 | Every screen draws exactly as its golden image; no word is cut | `cmd/screenshot/main_test.go`, `tests/fit` |
@@ -20,7 +21,6 @@ are the golden images in `cmd/screenshot/testdata`, one for each layout.
 | I-11 | Whatever names another thing names one that is there | `TestBadDataIsRefused` in `internal/infrastructure/packed` |
 | I-12 | The sums of the laboratory and the drawings of the machines hold | `TestTheReferenceCases` in `internal/application`; `TestCocoaPercentage` in `internal/domain/mixed`; `TestNoPartLiesOverAnother` in `internal/domain/machines` |
 | I-13 | A photograph that is not the one chosen or whose licence does not let it be passed on stops the packing | `TestEachPartFindsItsFault` in `cmd/packcacao` |
-
 | I-14 | What the reader writes down is kept until the reader deletes it; what cannot be saved stays on the page and is said to be unsaved | the shared `application/diary` tests (`TestDeleting`, `TestASaveThatFails`); `TestEntriesAfterARestart` in the shared `infrastructure/records` |
 
 ## 2. Layers
@@ -96,9 +96,8 @@ differ. An act on a page is a link to another place, a setting changed or both; 
 | `~/.config/inkcacao/notes/` | one file for each thing written about |
 | `~/.cache/inkcacao/articles/` | one file an article, with an index |
 | `~/.cache/inkcacao/pictures/` | each picture as fetched |
-
 | `~/.config/inkcacao/journal.json` | the reader's own entries, handwriting included |
-| `~/inkcacao-journal/` | a folder for each copy made: `entries.json` and `logs.csv` |
+| `~/inkcacao-journal/` | a folder for each day's copy: `entries.json`, `tastings.csv`, `recipes.csv` and `batches.csv` |
 
 Every file is written whole or not at all. Nothing is ever removed to save space. Notes that
 cannot be read are moved aside and kept.

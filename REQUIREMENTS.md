@@ -112,7 +112,7 @@ The sources, measured on a computer on 2026-12-28:
 | Wikipedia, open papers | The plant, clusters, relatives, pests | 151 sentences; only three of the ten clusters have a free sentence of their own |
 | FAOSTAT | Harvest, area and yield; trade is not built into 1.0.0 | 1961 to 2024; 57 countries with a harvest in 2024, of which 20 figures are official. Côte d'Ivoire passed Ghana in 1977 |
 | Wikipedia, registers of protected names | Growing places | 71 places in 31 countries, 66 with a position; 8 protected names |
-| Wikipedia, old books, patents of the United States | History | 119 moments, 29 people, 32 customs and drinks, 31 patents, 8 of them with a drawing that may be shown |
+| Wikipedia, old books, patents of the United States and two of the United Kingdom | History | 119 moments, 29 people, 32 customs and drinks, 31 patents, 8 of them with a drawing that may be shown |
 | Wikipedia, Wikibooks, old cookery books | Chocolate, products, drinks, tools, machines, techniques, faults | 144 things, 98 of them with a photograph; 94 recipes and 11 proportions; 32 legal definitions; 12 machines and tools whose working can be drawn |
 | Open papers | Crystals, flow, fermentation, roasting, aroma | 68 values of the six forms; 50 sets of flow figures for five chocolates; 36 series of fermentation; 28 aroma compounds in five beans |
 | Eight national food tables, open papers | Theobromine, caffeine, composition | 233 figures from food tables, 28 rows from papers; 319 foods |
@@ -371,7 +371,7 @@ Acceptance: each is reached from its country and from Drinks.
 **FR-050 Six forms** (Must)
 Crystals shall open on one line of temperature with the melting point of each of the six forms as each source gives it, a mark
 for each source, the forms told apart by number and by pattern.
-Acceptance: form V shows five sources from 30 to 34.5 °C; a value quoted at second hand says so.
+Acceptance: form V shows the marks of four sources on a bar from 30 to 34.5 °C; a value quoted at second hand says so.
 
 **FR-051 Melting is not working** (Must)
 InkCacao shall show the working temperatures of chocolates apart from the melting points of cocoa butter and say why they differ.
@@ -493,8 +493,8 @@ Acceptance: 8 patents show a drawing.
 
 **FR-080 Every experiment** (Must)
 InkCacao shall list the experiments and show on each its settings with their units, its result, a chart or a drawing, its formula, what it
-takes for granted, its source and Reset; what it shows is labelled Worked out.
-Acceptance: Reset gives the settings of the first start; 1.0.0 shows six.
+takes for granted, its source and Start again; what it shows is labelled Worked out.
+Acceptance: Start again gives the settings of the first start; 1.0.0 shows six.
 
 **FR-081 Limits of a setting** (Must; the failure path of FR-080)
 If a step would take a setting past its limit, then InkCacao shall leave it at the limit and write the limit beside it.
@@ -640,6 +640,7 @@ The app's own code is GPL-3.0. Each source keeps its own terms, which NOTICE.md 
 | Laws of England, the European Union and the United States | Open Government Licence v3.0 for the first two, as legislation.gov.uk gives them; a work of the United States government | Definitions |
 | National Health Service, Food Standards Agency, Food and Drug Administration | Open Government Licence v3.0; a work of the United States government | Words on burns, chilling and raw egg |
 | Old cookery books, Knapp 1920, Head 1903, patents of the United States | Out of copyright in the United States | Recipes, dates, drawings |
+| Two patents of the United Kingdom | Facts alone are taken | Numbers, titles and dates |
 | Wikimedia Commons | Public domain, CC0, CC BY or CC BY-SA, picture by picture | Photographs, each with its maker, its licence and links to both |
 | Natural Earth | Public domain | Maps |
 

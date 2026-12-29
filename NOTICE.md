@@ -23,7 +23,8 @@ below, which keep their own terms.
   [3.0](https://creativecommons.org/licenses/by/3.0/), paper by paper.
 - **Motamayor and others, 2008:** in the public domain by its own declaration.
 - **Old books:** out of copyright in the United States. [SOURCES.md](SOURCES.md) names each.
-- **Patents of the United States:** numbers, titles, dates and names only.
+- **Patents of the United States and two of the United Kingdom:** numbers, titles, dates and names only; drawings of
+  American ones old enough to be free.
 
 The app names the source beside what it gave.
 
@@ -83,11 +84,11 @@ The atoms of `molecules.json` stand where PubChem has them.
 
 ## Maps
 
-The outlines of the countries are Natural Earth's, in the public domain, as reMarkablePro-common has them.
+The outlines of the countries are Natural Earth's, in the public domain, as reMarkablePro-common has them: Crimea is drawn as part of Ukraine.
 
 ## Photographs
 
-The folder `photographs` holds pictures from Wikimedia Commons, each under its own licence: CC0,
+The folder `photographs` holds pictures from Wikimedia Commons and the drawings of eight patents, each under its own licence: CC0,
 CC BY, CC BY-SA or the public domain. None forbids commercial use or changes.
 
 - **By:** [SOURCES.md](SOURCES.md) names each picture's maker, page and licence; the app

@@ -3,6 +3,7 @@ package application
 import (
 	"remarkablepro-common/application/compendium"
 	"remarkablepro-common/application/leaves"
+	"remarkablepro-common/domain/countries"
 	"remarkablepro-common/domain/told"
 )
 
@@ -67,7 +68,7 @@ func (b *Book) Leads(ref told.Ref) leaves.Link {
 
 // behind is, for each subject, whose words and figures it is told by, for About these figures (FR-004).
 var behind = [][]string{
-	{wiki, "Food and Agriculture Organization of the United Nations, FAOSTAT, CC BY 4.0", "Natural Earth, public domain"},
+	{wiki, "Food and Agriculture Organization of the United Nations, FAOSTAT, CC BY 4.0", countries.Told},
 	{wiki, kew, "The papers that Studies names"},
 	{wiki, "The papers that Studies names", "Old books and patents, public domain"},
 	{wiki, "The Cocoa and Chocolate Products (England) Regulations 2003 and Directive 2000/36/EC, OGL v3.0", "21 CFR 163, public domain", termed(foodTables...)},
@@ -76,7 +77,7 @@ var behind = [][]string{
 	{wiki, pubchem, "The papers that Studies names"},
 	{termed(drugTables...), pubchem, "The papers that Studies names"},
 	{wiki, cookbook, "NHS website and Food Standards Agency, Open Government Licence v3.0", "U.S. Food and Drug Administration, public domain"},
-	{wiki, "Old books, public domain", "United States patents, read on Google Patents"},
+	{wiki, "Old books, public domain", "Patents of the United States and the United Kingdom, read on Google Patents"},
 	{termed(usda), "Kumbár and others, 2021; Lapčíková and others, 2024, CC BY 4.0", "Food Standards Agency, Open Government Licence v3.0"},
 	{"What you wrote and measured", "Harvests: " + fao, outlines},
 }
