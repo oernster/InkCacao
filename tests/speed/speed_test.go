@@ -6,12 +6,9 @@ import (
 	"log"
 	"testing"
 
-	"remarkablepro-common/application/leaves"
-	"remarkablepro-common/domain/dials"
+	"remarkablepro-common/domain/dates"
 	"remarkablepro-common/domain/surface"
 	"remarkablepro-common/infrastructure/qtfb"
-	commonkit "remarkablepro-common/testkit"
-	"remarkablepro-common/testkit/leafkit"
 	"remarkablepro-common/ui/atlas"
 	"remarkablepro-common/ui/canvas"
 	"remarkablepro-common/ui/leaf"
@@ -32,10 +29,7 @@ func BenchmarkPages(b *testing.B) {
 	size := look.Size()
 	panel := make([]byte, qtfb.Bytes(size))
 	for _, s := range shot.All(testkit.Book()) {
-		d := leafkit.Desk(testkit.Book(), &commonkit.Kept[dials.Set]{})
-		if s.At.Subject != 0 {
-			d.Do(leaves.To(s.At))
-		}
+		d := s.Desk(testkit.Held(), func() dates.Date { return testkit.Today }, log.Default())
 		for l, turn := range map[surface.Layout]qtfb.Turn{surface.Portrait: qtfb.TurnNone, surface.Landscape: qtfb.TurnLeft} {
 			b.Run(fmt.Sprintf("%s/%s", s.Name, l), func(b *testing.B) {
 				for b.Loop() {

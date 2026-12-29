@@ -21,6 +21,8 @@ are the golden images in `cmd/screenshot/testdata`, one for each layout.
 | I-12 | The sums of the laboratory and the drawings of the machines hold | `TestTheReferenceCases` in `internal/application`; `TestCocoaPercentage` in `internal/domain/mixed`; `TestNoPartLiesOverAnother` in `internal/domain/machines` |
 | I-13 | A photograph that is not the one chosen or whose licence does not let it be passed on stops the packing | `TestEachPartFindsItsFault` in `cmd/packcacao` |
 
+| I-14 | What the reader writes down is kept until the reader deletes it; what cannot be saved stays on the page and is said to be unsaved | the shared `application/diary` tests (`TestDeleting`, `TestASaveThatFails`); `TestEntriesAfterARestart` in the shared `infrastructure/records` |
+
 ## 2. Layers
 
 ```
@@ -72,13 +74,20 @@ page and what has its turn on it. The pages of a thing, a list, a moment, a pers
 shared `application/compendium`; the files of `application` add the pages that only InkCacao has, such as `crystals.go`,
 `mechanisms.go` and `law.go`.
 
-### 3.4 The loop
+### 3.4 My chocolate
+
+What the reader writes down is a `record.Entry` of the shared module: a kind, a number never given again and its fields. `application/mine.go`
+says which kinds InkCacao keeps, a tasting, a recipe and a batch, with the fields of each; the shared `application/diary` writes, changes,
+deletes and copies them. `tasting.go`, `blind.go`, `batches.go`, `together.go` and `wherefrom.go` lay out the pages that only InkCacao has.
+A tap that changes an entry is a `leaves.Write`; one that only leads on is a `leaves.To`, so the walk through every page changes nothing.
+
+### 3.5 The loop
 
 One goroutine, the shared `ui/atlas/loop`, owns the desk and the screen. A page records the
 places on it that answer a tap as it draws them, so what is drawn and what answers cannot
 differ. An act on a page is a link to another place, a setting changed or both; no subject has code of its own for a tap.
 
-### 3.5 What is kept
+### 3.6 What is kept
 
 | File | Holds |
 |---|---|
@@ -87,6 +96,9 @@ differ. An act on a page is a link to another place, a setting changed or both; 
 | `~/.config/inkcacao/notes/` | one file for each thing written about |
 | `~/.cache/inkcacao/articles/` | one file an article, with an index |
 | `~/.cache/inkcacao/pictures/` | each picture as fetched |
+
+| `~/.config/inkcacao/journal.json` | the reader's own entries, handwriting included |
+| `~/inkcacao-journal/` | a folder for each copy made: `entries.json` and `logs.csv` |
 
 Every file is written whole or not at all. Nothing is ever removed to save space. Notes that
 cannot be read are moved aside and kept.
@@ -101,6 +113,7 @@ cannot be read are moved aside and kept.
 | `domain/kitchen`, `domain/dials` | amounts made more or less, what a mix holds, temperatures; the settings of an experiment |
 | `application/leaves`, `ui/leaf` | pages as data; the one painter of them; the desk over them |
 | `infrastructure/sources`, `photographs`, `answers`, `pace` | holding the data to its sources and making the photographs |
+| `domain/record`, `domain/hand`, `application/diary`, `infrastructure/records`, `infrastructure/strokes` | the reader's own entries: what one holds, its handwriting, its pages, its file and its copies |
 | `application/atlas`, `ui/atlas`, `ui/atlas/loop` | bookmarks, notes, moves, the head and foot of a page, the search, the run loop |
 | `ui/reader`, `infrastructure/shelf` | fetching, keeping and showing a Wikipedia article |
 | `infrastructure/launch`, `statefile`, `notebooks`, `awake`, `genicon`, `pngfile` | the start, the files kept, staying awake while fetching, the launcher icon, the pictures of the screens |
@@ -126,6 +139,7 @@ cannot be read are moved aside and kept.
 | The counts on the front page | counted from the data | written down | a chocolate added would make them wrong |
 | What has no photograph | a page laid out without one | an empty box or a picture of something else | a picture of something else is a wrong statement |
 | The settings of the experiments | a file of their own | the bookmarks' file | they outlive the app's run, whatever page it was left on |
+| A batch | keeps the recipe as it was on the day | a link to the recipe | the recipe can change afterwards |
 
 See [TESTING.md](TESTING.md) for the gate and what each suite proves;
 [DEVELOPMENT.md](DEVELOPMENT.md) says how to build it.

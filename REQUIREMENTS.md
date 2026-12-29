@@ -760,15 +760,15 @@ spoils: FR-068. The next is hot syrup: FR-070. The next is an allergen: the app 
 | FR-086 | `application`: `TestTheWorkedExamples`; `domain/measured`: `TestWithinAPiece` |
 | FR-087 | `application`: `TestTheWorkedExamples` |
 | FR-088 | `application`: `TestTheWorkedExamples`; the golden images of `cmd/screenshot`, each looked at beside its drawing |
-| FR-090 | phase 2, not built |
-| FR-091 | phase 2, not built |
-| FR-092 | phase 2, not built |
-| FR-093 | phase 2, not built |
-| FR-094 | phase 2, not built |
-| FR-095 | phase 2, not built |
-| FR-096 | phase 2, not built |
-| FR-097 | phase 2, not built |
-| FR-098 | phase 2, not built |
+| FR-090 | `application`: `TestATastingIsWrittenDown`, `TestTastingsAreSorted`; `tests/fit`: `TestEveryPageOfMineFits` |
+| FR-091 | `application`: `TestABlindTasting`, `TestTheNamesShowWhenAskedFor`, `TestHowManyAreTastedBlind`; `tests/fit`: `TestEveryPageOfMineFits` |
+| FR-092 | `application`: `TestEveryRecipeIsCopied`, `TestMyRecipesAndBatches`; common `application/diary`: `TestABatchOfARecipe`; `tests/fit`: `TestEveryPageOfMineFits` |
+| FR-093 | `application`: `TestMyRecipesAndBatches`; common `application/diary`: `TestCosts`; `tests/fit`: `TestEveryPageOfMineFits` |
+| FR-094 | `application`: `TestSideBySide`; common `application/diary`: `TestSideBySide`; `tests/fit`: `TestEveryPageOfMineFits` |
+| FR-095 | `application`: `TestWhatTheDiaryTells`; common `application/diary`: `TestACopy`, `TestBringingACopyIn`; common `infrastructure/records`: `TestCopies` |
+| FR-096 | `application`: `TestWhatTheDiaryTells`; common `infrastructure/records`: `TestCopiesThatAreBroken` |
+| FR-097 | `application`: `TestTheNotesGoWithTheEntry`; common `application/diary`: `TestDeleting` |
+| FR-098 | `application`: `TestWhatTheDiaryTells`; common `application/diary`: `TestASaveThatFails` |
 | NFR-SPEED-001 | `tests/speed`, run on the tablet |
 | NFR-START-001 | by hand on the tablet |
 | NFR-ACCURATE-001 | `cmd/packcacao` against the sources themselves |

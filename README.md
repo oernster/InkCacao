@@ -2,7 +2,7 @@
 
 From the cacao tree to the chocolate bar, for the eInk reMarkable Paper Pro device
 
-![The front page in landscape: the chocolate of the day beside the eleven subjects](docs/inkcacao-front-landscape.png)
+![The front page in landscape: the chocolate of the day beside the twelve subjects](docs/inkcacao-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
 tablet shows the [portrait page](docs/inkcacao-front-portrait.png).*
@@ -23,6 +23,10 @@ full articles is built in, so that part needs no network.
 Anyone with a reMarkable Paper Pro in developer mode, with xovi and AppLoad, who
 eats chocolate, drinks it, makes it or wonders where it comes from. A bar from the corner shop is as welcome as one from a
 single farm.
+
+![A tasting in landscape: its name typed, its maker written by hand, a rating of 5 and a wheel of taste words](docs/inkcacao-tasting-landscape.png)
+
+*My chocolate, with entries made up for the picture.*
 
 ## Who it is not for
 
@@ -46,6 +50,9 @@ single farm.
 - **History:** 119 dated moments, 29 people, 31 patents and 32 customs. Slavery, forced labour and child labour are told plainly.
 - **Laboratory:** a recipe made more or less, the make-up of a mix, cocoa percentage, ganache, theobromine and caffeine in a piece,
   temperature.
+- **My chocolate:** a diary of your own. Write down what you taste by hand or by keys, with taste words, a rating and where the cacao grew.
+  Taste blind: the names stay covered until the last piece has a rating or you ask. Keep your own recipes and batches, what a batch cost and two or three side by side.
+  One button writes a copy of it all on the tablet; it can be brought in again.
 - **Chocolate of the day** on the front page.
 - **Find** any of them by name, accents or not.
 - **Notes by hand** about any one of them.
@@ -57,6 +64,9 @@ single farm.
 Every page says what stands behind it: Sources, Measured, Worked out or Schematic. What no source gives is
 written "not known". A study's figures are those of its own beans or bars, not of yours. Foods of two tables never stand side by side. InkCacao
 does not hold every chocolate, recipe or custom.
+
+What you write in My chocolate is yours: InkCacao marks it so, does not check it and keeps it until you delete it. A copy of it
+holds no page of Notes.
 
 It asks for no account and uses no AI. Nothing leaves the tablet but the
 requests for an article you ask to read. Each names the app, its version and

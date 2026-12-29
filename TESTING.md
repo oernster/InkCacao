@@ -51,14 +51,16 @@ and `mixed`: the worked examples of REQUIREMENTS.md.
 
 `internal/application`: every page that a tap leads to is there; the worked examples of the laboratory; every sentence has its
 source; every food table has its terms; the warnings on hot syrup, chilling and raw egg stand where they belong; labour can be chosen in
-the timeline and is told in its country; the chocolate of the day, each of them once before any comes again.
+the timeline and is told in its country; the chocolate of the day, each of them once before any comes again. For My chocolate it taps, writes
+and types as a reader would: a tasting, a blind tasting with its names covered, recipes, batches, side by side and a copy out and in.
 
 `internal/infrastructure/packed`: what is built in reads back whole and as many of each as there should be; every
 photograph is there in both sizes; damaged data is refused, each kind of damage by a planted fault.
 
 `tests/fit` starts at the front page of every day and goes everywhere a tap leads, in both layouts: nothing may be cut or
 lie on anything else, the fonts must hold every letter, every button must be large enough for a finger and must lead
-somewhere, no two ways on a page may go by one name and Back must be there. What the loop does for every such app is
+somewhere, no two ways on a page may go by one name and Back must be there. The pages of My chocolate
+are walked in seven states: just begun, full, covered and shown, with short names and with very long ones. What the loop does for every such app is
 tested in reMarkablePro-common.
 
 `cmd/screenshot` compares the screens in both layouts with their golden images. Plain

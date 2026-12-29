@@ -19,21 +19,25 @@ import (
 	"remarkablepro-common/ui/screens"
 
 	"inkcacao"
-	"inkcacao/internal/application"
 	"inkcacao/internal/infrastructure/packed"
 	"inkcacao/internal/ui/shot"
 )
 
 func main() {
 	out := flag.String("out", ".", "the folder the pictures are written to")
+	day := flag.String("day", "", "the day they are drawn as on, such as 2026-12-28; today without one")
 	flag.Parse()
-	if err := run(*out); err != nil {
+	if err := run(*out, *day); err != nil {
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}
 }
 
-func run(out string) error {
+func run(out, day string) error {
+	today, err := clock.On(day)
+	if err != nil {
+		return err
+	}
 	about, err := screens.NewAbout(inkcacao.Manifest, inkcacao.Logo)
 	if err != nil {
 		return fmt.Errorf("about: %w", err)
@@ -42,8 +46,7 @@ func run(out string) error {
 	if err != nil {
 		return err
 	}
-	book := application.New(held, clock.Today)
-	shots, err := shot.Draw(book, shot.All(book), about, atlas.Pictures{Read: packed.Picture, Log: log.Default()}, log.Default())
+	shots, err := shot.Draw(held, today, about, atlas.Pictures{Read: packed.Picture, Log: log.Default()}, log.Default())
 	if err != nil {
 		return err
 	}

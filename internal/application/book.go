@@ -1,13 +1,10 @@
-// Package application is what InkCacao tells: a book of eleven subjects over what is built in, each subject in
+// Package application is what InkCacao tells: a book of twelve subjects over what is built in, each subject in
 // files of its own.
 package application
 
 import (
-	"slices"
-	"strconv"
-	"strings"
-
 	"remarkablepro-common/application/compendium"
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/domain/almanac"
 	"remarkablepro-common/domain/countries"
@@ -39,6 +36,7 @@ const (
 	Workshop
 	History
 	Laboratory
+	Mine
 )
 
 // The sorts of the things.
@@ -105,11 +103,14 @@ type Book struct {
 	history *compendium.History
 	lab     *compendium.Laboratory
 	today   func() dates.Date
+	chance  func(n int) []int
+	mine    *diary.Diary
 }
 
-// New is the app over what is built in; today is the tablet's clock.
-func New(held Held, today func() dates.Date) *Book {
-	b := &Book{Held: held, today: today}
+// New is the app over what is built in, with what keeps the reader's own pages; chance has the numbers from 0
+// up to n in some order.
+func New(held Held, keeps diary.Deps, chance func(n int) []int) *Book {
+	b := &Book{Held: held, today: keeps.Today, chance: chance}
 	b.pages = compendium.Pages{Of: held.Almanac, Rooms: rooms}
 	h := b.told()
 	b.pages.Homes = h.Stands()
@@ -119,6 +120,7 @@ func New(held Held, today func() dates.Date) *Book {
 	h.Pages = b.pages
 	b.history = h.Opened()
 	b.lab = b.laboratory()
+	b.mine = b.diary(keeps)
 	return b
 }
 
@@ -172,7 +174,7 @@ var homes = map[string]compendium.Home{
 	custom:             home("the custom", History, customView, "Customs", leaves.At(History, customsView, "")),
 }
 
-var subjects = []string{"World", "Plant", "Pod to bar", "Chocolate", "Drinks", "Crystals", "Science", "Theobromine", "Workshop", "History", "Laboratory"}
+var subjects = []string{"World", "Plant", "Pod to bar", "Chocolate", "Drinks", "Crystals", "Science", "Theobromine", "Workshop", "History", "Laboratory", "My chocolate"}
 
 // Subjects are the names of the subjects.
 func (*Book) Subjects() []string { return subjects }
@@ -232,6 +234,8 @@ func (b *Book) leaf(at leaves.Link, d leaves.Reckoner) (leaves.Leaf, bool) {
 		return b.past(at)
 	case Laboratory:
 		return b.experiments(at, d)
+	case Mine:
+		return b.ours(at)
 	}
 	return leaves.Leaf{}, false
 }
@@ -253,6 +257,9 @@ var alone = map[leaves.Subject][]string{
 
 // Entries are what Find finds under a subject (FR-014).
 func (b *Book) Entries(of leaves.Subject) []leaves.Entry {
+	if of == Mine {
+		return b.mine.Entries()
+	}
 	out := leaves.PagesOf(b, of, alone[of]...)
 	if of == Theobromine {
 		return append(out, b.foodEntries()...)
@@ -307,68 +314,4 @@ func (b *Book) own(sort string, of *almanac.Thing, beside []*almanac.Thing, out 
 // list is a page of things as rows.
 func (b *Book) list(title, sort string, of []*almanac.Thing, from int, middle leaves.Button, over ...leaves.Block) leaves.Leaf {
 	return compendium.List{Title: title, Credit: "Words: " + wiki + ". " + eachOwn, Rows: b.pages.Rows(sort, of), Wide: 14, Tall: 14, Over: over, Middle: middle}.Leaf(from)
-}
-
-// both are the blocks of a page that has the same in one column of the landscape layout as in the portrait
-// one.
-func both(of leaves.Leaf, blocks ...leaves.Block) leaves.Leaf {
-	of.Wide, of.Tall = []leaves.Column{{Share: 1, Blocks: blocks}}, blocks
-	return of
-}
-
-// beside is a page of two columns, which the portrait layout has one over the other.
-func beside(of leaves.Leaf, share float64, left, right []leaves.Block) leaves.Leaf {
-	of.Wide = []leaves.Column{{Share: share, Blocks: left}, {Share: 1, Blocks: right}}
-	of.Tall = flat(left, right)
-	return of
-}
-
-func flat(of ...[]leaves.Block) (out []leaves.Block) {
-	for _, b := range of {
-		out = append(out, b...)
-	}
-	return out
-}
-
-// pair is two columns within a page.
-func pair(share float64, left, right []leaves.Block) leaves.Split {
-	return leaves.Split{Parts: []leaves.Column{{Share: share, Blocks: left}, {Share: 1, Blocks: right}}}
-}
-
-// says is some words of the app's own, whole.
-func says(words ...string) leaves.Say { return leaves.Say{Words: words, Whole: true} }
-
-// aside is a remark of the app's own.
-func aside(words string) leaves.Say {
-	return leaves.Say{Words: []string{words}, Whole: true, Looks: leaves.Slanted}
-}
-
-func bar(title, right string) leaves.Bar { return leaves.Bar{Title: title, Right: right} }
-
-func figure(n int) string { return strconv.Itoa(n) }
-
-func count(n int, what string) string { return figure(n) + " " + what }
-
-func capital(s string) string { return strings.ToUpper(s[:1]) + s[1:] }
-
-// factOf is a fact of a thing by its name; empty where it has none.
-func factOf(t *almanac.Thing, name string) string {
-	i := slices.IndexFunc(t.Facts, func(f told.Fact) bool { return f.Name == name })
-	if i < 0 {
-		return ""
-	}
-	return t.Facts[i].Value
-}
-
-// notKnown stands for whatever no source gives (FR-005).
-const notKnown = "not known"
-
-// chosen is a button that puts a dial.
-func chosen(label, dial string, to int) leaves.Button {
-	return leaves.Button{Label: label, Act: leaves.Put(leaves.Preset{Dial: dial, To: to})}
-}
-
-// upTo is a dial from 0 to a last one, by steps of one.
-func upTo(last int) dials.Dial {
-	return dials.Dial{Most: last, Per: 1, Taps: [][2]int{{max(last, 1), 1}}}
 }

@@ -8,7 +8,6 @@ import (
 
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/domain/almanac"
-	"remarkablepro-common/domain/dates"
 	"remarkablepro-common/domain/dials"
 	"remarkablepro-common/domain/told"
 	"remarkablepro-common/testkit/leafkit"
@@ -107,11 +106,11 @@ func TestEveryPageIsThere(t *testing.T) {
 	leafkit.Walk{Book: testkit.Book(), Least: leastPages}.Everywhere(t)
 }
 
-// FR-001, FR-019: eleven subjects under what is of the day, which is another one every day until each has come once.
+// FR-001, FR-019: twelve subjects under what is of the day, which is another one every day until each has come once.
 func TestTheFrontPage(t *testing.T) {
 	t.Parallel()
 	front := testkit.Book().Front()
-	if len(front.Tiles) != 11 || len(testkit.Book().Subjects()) != 11 {
+	if len(front.Tiles) != 12 || len(testkit.Book().Subjects()) != 12 {
 		t.Errorf("%d tiles", len(front.Tiles))
 	}
 	for i, tile := range front.Tiles {
@@ -228,6 +227,6 @@ func TestEverySentenceHasItsSource(t *testing.T) {
 func drawnWith(change func(*application.Held), at leaves.Link) string {
 	h := testkit.Fresh()
 	change(&h)
-	of, has := application.New(h, func() dates.Date { return testkit.Today }).Leaf(at, nil)
+	of, has := testkit.Over(h, testkit.Written{}).Leaf(at, nil)
 	return fmt.Sprint(has, " ", leafkit.Of(of).Says())
 }

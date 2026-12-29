@@ -10,7 +10,7 @@ import (
 // fromYear and toYear are the years between which the front page marks the moments.
 const fromYear, toYear = 1500, 2000
 
-// Front is the chocolate of the day over the eleven subjects (FR-001, FR-002).
+// Front is the chocolate of the day over the twelve subjects (FR-001, FR-002).
 func (b *Book) Front() leaves.Front {
 	ref, of := b.pages.Daily(b.today(), kind, product, sweet, drink, tool, custom)
 	face := func(sort, id string) leaves.Drawing { return b.pages.Beside(b.one(sort, id).Photographs[0]) }
@@ -33,7 +33,7 @@ func (b *Book) Front() leaves.Front {
 	}{
 		{count(len(fills), "countries"), mini}, {b.many(species, "species"), b.pages.Beside(flowerShot)}, {b.many(step, "steps"), face(step, "s-dry")}, {count(len(b.all(kind))-len(b.Almanac.Group(kind, notByLaw)), "kinds"), face(kind, "dark")},
 		{b.many(drink, "drinks"), face(drink, "hotchocolate")}, {"six forms", packedFat}, {"seven groups", compendium.Flask}, {count(len(b.Figures), "foods"), b.shape("theobromine")},
-		{count(len(b.Almanac.Recipes.All()), "recipes"), face(sweet, "truffle")}, {count(len(b.Almanac.Moments.All()), "moments"), b.history.Ticks(fromYear, toYear)}, {"six experiments", bar70},
+		{count(len(b.Almanac.Recipes.All()), "recipes"), face(sweet, "truffle")}, {count(len(b.Almanac.Moments.All()), "moments"), b.history.Ticks(fromYear, toYear)}, {"six experiments", bar70}, {"yours to write", leaves.Slip("tasted today", "berries, honey", "a clean snap")},
 	} {
 		f.Tiles = append(f.Tiles, leaves.Tile{Name: subjects[i], Count: d.count, Draw: d.draw})
 	}

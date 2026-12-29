@@ -22,7 +22,7 @@ const leastPages = 1000
 // FR-005, FR-015, FR-018, NFR-TEXT-001: every page in both layouts holds its words, none is a dead end and
 // nothing leads to nowhere.
 func TestEveryPageFits(t *testing.T) {
-	leafkit.Crawl{Book: testkit.Book(), Name: application.Name, Motto: application.Motto, Kinds: []string{"Sources", "Measured", "Worked out", "Schematic"}, Least: leastPages, Fronts: testkit.Fronts()}.Everywhere(t)
+	leafkit.Crawl{Book: testkit.Book(), Name: application.Name, Motto: application.Motto, Kinds: []string{"Sources", "Measured", "Worked out", "Schematic", "Yours"}, Least: leastPages, Fronts: testkit.Fronts()}.Everywhere(t)
 }
 
 // FR-004: what About says of the app and its sources ends above Back, with a blank strip between them.
