@@ -10,7 +10,7 @@ import (
 // fromYear and toYear are the years between which the front page marks the moments.
 const fromYear, toYear = 1500, 2000
 
-// Front is the chocolate of the day over the twelve subjects (FR-001, FR-002).
+// Front is the chocolate of the day over the twelve subjects (FR-001, FR-019).
 func (b *Book) Front() leaves.Front {
 	ref, of := b.pages.Daily(b.today(), kind, product, sweet, drink, tool, custom)
 	face := func(sort, id string) leaves.Drawing { return b.pages.Beside(b.one(sort, id).Photographs[0]) }

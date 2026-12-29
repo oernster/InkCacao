@@ -687,7 +687,7 @@ spoils: FR-068. The next is hot syrup: FR-070. The next is an allergen: the app 
 |---|---|
 | FR-001 | `cmd/screenshot`: `TestTheScreensMatchTheirGoldens`; `application`: `TestTheFrontPage` |
 | FR-002 | the golden images of `cmd/screenshot`, each looked at beside its drawing |
-| FR-003 | `cmd/screenshot`: `TestTheScreensMatchTheirGoldens`; the golden images of `cmd/screenshot`, each looked at beside its drawing |
+| FR-003 | `cmd/screenshot`: `TestTheScreensMatchTheirGoldens`; the golden images of `cmd/screenshot`, each looked at beside its drawing; `application`: `TestEverySentenceHasItsSource` |
 | FR-004 | `application`: `TestEveryPageIsThere`; `tests/fit`: `TestAboutEndsAboveBack` |
 | FR-005 | `application`: `TestEveryPageIsThere`, `TestOneCountry`, `TestALandWithLittle`; `tests/fit`: `TestEveryPageFits` |
 | FR-006 | `application/leaves`: `TestBookmarks` and the `ui/atlas/loop` tests, in reMarkablePro-common |
@@ -774,7 +774,7 @@ spoils: FR-068. The next is hot syrup: FR-070. The next is an allergen: the app 
 | NFR-START-001 | by hand on the tablet |
 | NFR-ACCURATE-001 | `cmd/packcacao` against the sources themselves |
 | NFR-ACCURATE-002 | `application`: `TestTheReferenceCases`; `domain/measured`: `TestWithinAPiece`; `domain/mixed`: `TestCocoaPercentage` |
-| NFR-DIGITS-001 | `application`: `TestEverySentenceHasItsSource` |
+| NFR-DIGITS-001 | the `application/leaves` tests, in reMarkablePro-common (`TestNumbers`) |
 | NFR-GEOMETRY-001 | `domain/machines`: `TestNoPartLiesOverAnother` |
 | NFR-COLOUR-001 | `application`: `TestEveryPageIsThere` |
 | NFR-COLOUR-002 | the `ui/theme` tests, in reMarkablePro-common |

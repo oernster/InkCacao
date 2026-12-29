@@ -204,7 +204,7 @@ func TestNoSuchPage(t *testing.T) {
 	}
 }
 
-// FR-011, NFR-DIGITS-001: every sentence says whose it is.
+// FR-003, FR-011: every sentence says whose it is.
 func TestEverySentenceHasItsSource(t *testing.T) {
 	t.Parallel()
 	for _, one := range testkit.Held().Almanac.Things {
