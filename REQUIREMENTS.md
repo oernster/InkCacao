@@ -200,7 +200,8 @@ opens on. Until it is closed, the choices made and the settings of each experime
 Acceptance: set the cream to 200 g, go to the front page, open the experiment: it is still 200.
 
 **FR-010 Corner menu** (Must, phase 1)
-InkCacao shall offer in the shared corner menu: About these figures, About, Licence, Close InkCacao and Back.
+InkCacao shall offer in the shared corner menu, which opens over the page showing: Back, About these figures, About,
+Licence and Close InkCacao.
 Acceptance: Close returns to the tablet's interface.
 
 **FR-011 Words shown** (Must, phase 1)
