@@ -68,7 +68,7 @@ does not hold every chocolate, recipe or custom.
 What you write in My chocolate is yours: InkCacao marks it so, does not check it and keeps it until you delete it. A copy of it
 holds no page of Notes.
 
-It asks for no account and uses no AI. Nothing leaves the tablet but the
+It asks for no account and has no active AI in the software. Nothing leaves the tablet but the
 requests for an article you ask to read. Each names the app, its version and
 this page, as Wikipedia asks.
 
